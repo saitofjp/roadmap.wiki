@@ -85,7 +85,7 @@
   * 監視
   * 障害対応
 * [[Software Requirements]]
-* [[Project Management]]
+* [[Project/Product Management]]
 * [[Culture]]
   * Team
   * 学習
