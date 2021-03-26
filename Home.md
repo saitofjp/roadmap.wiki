@@ -3,12 +3,8 @@
 ## はじめに 
 
 * はじまりのはじまり 
-  *  学習の仕方
-  *  プログラミン言語
-  *  Web Development 
-  *  Developments Environmentsを一つ
-  *  ソフトウェア開発プロセス
-  *  Software Runtime Enviroment
+  *  学習に大事なこと
+  *  ロードマップ
 * 中級
   * 中級などない
 
