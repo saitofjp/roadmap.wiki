@@ -1,6 +1,6 @@
 # Roadmap to become a professional Software Engineer in 2021
 
-## はじめに p
+## はじめに 
 
 * はじまりのはじまり 
   *  学習の仕方
