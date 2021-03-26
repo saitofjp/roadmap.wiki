@@ -25,12 +25,9 @@
   * Android/iPhone
   * Web Design
 * [[Developments Environments]]
-  * Documentation
-    * 1枚必要
-  * コミュニケーション 
+  * Documentation/コミュニケーション
   * タスク/issues管理
   * バージョン管理
-    * GitHub
   * パッケージングとBuild
   * テスト
 * [[Developments Process]]
