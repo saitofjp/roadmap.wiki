@@ -64,8 +64,8 @@
  * Azure/GCP 
 * [[DBMS]]
 * [[機械学習]]
-* [[XX Architecture]]
-  * システム設計 ここ
+* [[xx Architecture]]
+  * システムアーキテクチャデザイン ここ
   * Software Architecture 
     * PofEAA
 	*  マイクロサービス
