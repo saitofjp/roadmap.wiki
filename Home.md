@@ -10,8 +10,7 @@
 * Modern xx in 2021
   * マイクロサービス (祝10周年)
 * プログラミング言語
-  * [[パラダイム]]
-    * 次世代 
+  * [[パラダイムと次世代]]
   * [[Java]]
   * JavaScript With TypeScript
 * Web Developments
