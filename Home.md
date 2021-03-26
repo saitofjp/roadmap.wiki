@@ -1,10 +1,9 @@
 # Roadmap to become a professional Software Engineer in 2021
 
-## はじめに 
+## はじまりのはじまり  
 
-* はじまりのはじまり 
-  *  学習に大切なこと
-  *  ロードマップをドライブ
+*  学習に大切なこと
+*  ロードマップをドライブ
 
 ## Index
 
