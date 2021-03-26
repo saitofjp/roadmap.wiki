@@ -25,7 +25,7 @@
   * Android/iPhone
   * Web Design
 * [[Developments Environments]]
-  * Documentation/コミュニケーション
+  * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * バージョン管理
   * パッケージングとBuild
