@@ -20,6 +20,8 @@
   * Webの基本
   * [[Frontend]]
   * [[Backend]]
+  * [[Android/iPhone]]
+  * [[Web Design]]
 * [[Developments Environments]]
   * Documentation
     * 1枚必要
