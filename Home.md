@@ -31,6 +31,7 @@
   * パッケージングとBuild
   * テスト
 * [[Developments Process]]
+　* 方法論
   * アジャイル開発
   * ウォーターフォール
   * CI/CD
