@@ -45,9 +45,10 @@
   * コンテナ
   * クラスター
   * セキュリティ
-* AWS P
+* [[AWS]]
   * 学習の仕方 
   * IAM
+  * Wel アーキ
   * VPC/Network
   * Runtime Environments
   * CI/CD
@@ -55,11 +56,11 @@
   * ストレージ
   * 統合/メッセージング	
   * 解析系
-* その他クラウド
+* [[その他クラウド]]
  * Azure/GCP 
-* DBMS
-* 機械学習
-* Architecture
+* [[DBMS]]
+* [[機械学習]]
+* [[Architecture]]
   * システム設計 ここ
   * Software Architecture 
     * PofEAA
@@ -81,11 +82,11 @@
   * 障害対応
 * [[Software Requirements]]
 * [[Project Management]]
-* Culture
+* [[Culture]]
   * Team
   * 学習
   * ファシリテーション
-* IT/Business
+* [[IT/Business]]
   * IOT
   * RPA
   * DX
