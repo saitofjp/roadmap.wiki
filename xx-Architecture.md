@@ -1,11 +1,11 @@
   * システムアーキテクチャデザイン ここ
-  * Software Architecture 
-    * PofEAA
 	*  マイクロサービス
 	*  分散トランザクション
 	* 非同期/イベント駆動
 	*  CQRS/イベントソーシング
 	*  BASE/CAP
+  * Software Architecture 
+    * PofEAA
     *  MVC
   * Software開発方法論
     * ドメイン駆動設計
