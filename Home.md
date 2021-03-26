@@ -10,15 +10,15 @@
 * Modern xx in 2021
   * マイクロサービス (祝10周年)
 * プログラミング言語
-  * パラダイム P
+  * [[パラダイム]]
     * 次世代 
-  * Java　P
-  * JavaScript Wiht TypeScript
-* Web Developments p
-　* Webの基本 
-  * Frontend P
-  * Backend P
-* Developments Environments P
+  * [[Java]]
+  * JavaScript With TypeScript
+* Web Developments
+  * [[Webの基本]]
+  * [[Frontend]]
+  * [[Backend]]
+* [[Developments Environments]]
   * Documentation
     * 1枚必要
   * コミュニケーション 
@@ -27,7 +27,7 @@
     * GitHub
   * パッケージングとBuild
   * テスト
-* ソフトウェア開発プロセス p
+* [[Developments Process]]
   * 方法論
     * アジャイル開発
       * スクラム
@@ -37,7 +37,7 @@
     * Jenkins
   * 本番適用
    * 負荷試験 
-* Software Runtime Enviroment p
+* [[Runtime Environments]]
   * OSとネットワーク
   * クラウド
   * コンテナ
@@ -47,7 +47,7 @@
   * 学習の仕方 
   * IAM
   * VPC/Network
-  * Runtime Envirometns
+  * Runtime Environments
   * CI/CD
   * 監視/ログ
   * ストレージ
@@ -57,9 +57,9 @@
  * Azure/GCP 
 * DBMS
 * 機械学習
-* Architecture p
+* Architecture
   * システム設計 ここ
-  * Software Architecure 
+  * Software Architecture 
     * PofEAA
 	*  マイクロサービス
 	*  分散トランザクション
@@ -73,18 +73,17 @@
 	* オブジェクト指向設計
   * コンピュータアーキテクチャ
   * 計算機科学
-* System Operation p
+* [[System Operation]]
   * IoC 
   * 監視
   * 障害対応
-* Software Requirements p
-* ファシリテーション
-  * Project Management
-  * いつかどこかｄ 
-* Culture  p
+* [[Software Requirements]]
+* [[Project Management]]
+* Culture
   * Team
   * 学習
-* IT/Bussiness
+  * ファシリテーション
+* IT/Business
   * IOT
   * RPA
   * DX
