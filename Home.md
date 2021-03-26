@@ -58,6 +58,7 @@
 * [[DBMS]]
 * [[機械学習]]
 * [[xx Architecture]]
+  * 非機能要件
   * Software Architecture 
   * Software 開発方法論
   * コンピュータアーキテクチャ
@@ -66,7 +67,9 @@
   * 監視
   * 障害対応
 * [[Software Requirements]]
+  * 要求/要件
 * [[Project/Product Management]]
+  * Project/Product
 * [[Culture]]
   * Team
   * 学習
