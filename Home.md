@@ -24,7 +24,6 @@
   * [[Frontend]]
   * [[Backend]]
   * Android/iPhone
-  * Web Design
 * [[Developments Environments]]
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
