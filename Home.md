@@ -17,6 +17,7 @@
 * [[プログラミング言語]]
   * パラダイム/次世代
   * [[Java]]
+  * [[Python]]
   * JavaScript With TypeScript
 * [[Web Developments]]
   * Webの基本
