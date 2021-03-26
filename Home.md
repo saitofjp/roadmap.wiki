@@ -31,15 +31,10 @@
   * パッケージングとBuild
   * テスト
 * [[Developments Process]]
-  * 方法論
   * アジャイル開発
-    * スクラム
   * ウォーターフォール
-    * OSS
   * CI/CD
-    * Jenkins
   * 本番適用
-   * 負荷試験 
 * [[Runtime Environments]]
   * OSとネットワーク
   * クラウド
