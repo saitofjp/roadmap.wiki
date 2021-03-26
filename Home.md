@@ -58,7 +58,6 @@
 * [[DBMS]]
 * [[機械学習]]
 * [[xx Architecture]]
-  * システムアーキテクチャデザイン
   * Software Architecture 
   * Software 開発方法論
   * コンピュータアーキテクチャ
