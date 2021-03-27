@@ -58,7 +58,6 @@
 * [[その他クラウド]]
  * Azure/GCP 
 * [[DBMS]]
-* [[機械学習]]
 * [[xx Architecture]]
   * 非機能要件
   * Software Architecture 
@@ -76,6 +75,7 @@
   * Team
   * 学習
   * ファシリテーション
+* [[機械学習]]
 * [[IT/Business]]
   * IOT
   * RPA
