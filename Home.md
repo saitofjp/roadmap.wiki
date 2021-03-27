@@ -44,6 +44,11 @@
   * コンテナ
   * クラスター
   * セキュリティ
+* [[計算機科学]]
+* [[xx Architecture]]
+  * 非機能要件
+  * Software Architecture 
+  * Software 開発方法論
 * [[AWS]]
   * 学習の仕方 
   * IAM
@@ -58,15 +63,10 @@
 * [[その他クラウド]]
   * Azure/GCP 
 * [[DBMS]]
-* [[xx Architecture]]
-  * 非機能要件
-  * Software Architecture 
-  * Software 開発方法論
 * [[System Operation]]
   * IoC 
   * 監視
   * 障害対応
-* [[計算機科学]]
 * [[Software Requirements]]
   * 要求/要件
 * [[Project/Product Management]]
