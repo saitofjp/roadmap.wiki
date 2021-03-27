@@ -11,12 +11,12 @@
 	* 非同期/イベント駆動
 	*  CQRS/イベントソーシング
 	*  BASE/CAP
+
   * Software Architecture 
     * PofEAA
     *  MVC
+
   * Software開発方法論
     * ドメイン駆動設計
 	* テスト駆動開発
 	* オブジェクト指向設計
-  * コンピュータアーキテクチャ
-    * 計算機科学
