@@ -38,13 +38,13 @@
   * CI/CD
   * テスト
   * 本番適用
+* [[計算機科学]]
 * [[Runtime Environments]]
   * OSとネットワーク
   * クラウド
   * コンテナ
   * クラスター
   * セキュリティ
-* [[計算機科学]]
 * [[xx Architecture]]
   * 非機能要件
   * Software Architecture 
