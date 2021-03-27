@@ -22,6 +22,7 @@
   * JavaScript With TypeScript
 * [[Web Developments]]
   * Webの基本
+　* Web Design
   * Frontend
   * Backend
   * Android/iPhone
