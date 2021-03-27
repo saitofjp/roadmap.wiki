@@ -16,13 +16,13 @@
   * マイクロサービス (祝10周年)
 * [[プログラミング言語]]
   * パラダイム/次世代
-  * [[Java]]
-  * [[Python]]
+  * Java
+  * Python
   * JavaScript With TypeScript
 * [[Web Developments]]
   * Webの基本
-  * [[Frontend]]
-  * [[Backend]]
+  * Frontend
+  * Backend
   * Android/iPhone
 * [[Developments Environments]]
   * Documentation/コミュニケーション Tool
