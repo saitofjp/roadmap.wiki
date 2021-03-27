@@ -51,15 +51,10 @@
   * Software 開発方法論
 * [[AWS]]
   * 学習の仕方 
-  * IAM
   * Wel アーキ
   * VPC/Network
-  * Runtime Environments
-  * CI/CD
-  * 監視/ログ
   * ストレージ
   * 統合/メッセージング	
-  * 解析系
 * [[その他クラウド]]
   * Azure/GCP 
 * [[DBMS]]
