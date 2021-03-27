@@ -56,17 +56,17 @@
   * 統合/メッセージング	
   * 解析系
 * [[その他クラウド]]
- * Azure/GCP 
+  * Azure/GCP 
 * [[DBMS]]
 * [[xx Architecture]]
   * 非機能要件
   * Software Architecture 
   * Software 開発方法論
-  * コンピュータアーキテクチャ
 * [[System Operation]]
   * IoC 
   * 監視
   * 障害対応
+* [[計算機科学]]
 * [[Software Requirements]]
   * 要求/要件
 * [[Project/Product Management]]
