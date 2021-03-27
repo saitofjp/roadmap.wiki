@@ -31,12 +31,12 @@
   * タスク/issues管理
   * バージョン管理
   * パッケージングとBuild
-  * テスト
 * [[Developments Process]]
   * 方法論
   * アジャイル開発
   * ウォーターフォール
   * CI/CD
+  * テスト
   * 本番適用
 * [[Runtime Environments]]
   * OSとネットワーク
