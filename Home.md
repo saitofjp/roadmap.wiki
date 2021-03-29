@@ -59,6 +59,7 @@
   * Software 開発方法論
 * [[Requirements]]
   * 要求/要件
+  * 設計
 * [[Project/Product Management]]
   * Project/Product
 * [[Culture]]
