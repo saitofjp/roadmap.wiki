@@ -23,6 +23,8 @@
   * Software Architecture 
     * PofEAA
     *  MVC
+    * アナリシスパターン
+    * デザインパターン
 
   * Software開発方法論
     * ドメイン駆動設計
