@@ -32,6 +32,7 @@
   * タスク/issues管理
   * バージョン管理
   * パッケージングとBuild
+  * OSS/ライセンス/標準化団体
 * [[Developments Process]]
   * 方法論
   * アジャイル開発
@@ -47,6 +48,7 @@
   * サーバレス
 * [[Operation]]
   * IoC 
+  * 変更管理
   * 監視
   * 障害対応
 * [[Computer Science]]
@@ -57,7 +59,6 @@
   * ラムダ計算
 * [[Architecture]]
   * セキュリティ
-  * 標準化団体と記法
   * 非機能要件
   * System Architecture 
   * Software Architecture 
