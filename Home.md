@@ -87,6 +87,7 @@
 * [[Data Analysis]]
   * Machine Learning
   * Batch/Stream Processing
+  * Image processing
 * [[IT/Business]]
   * IOT
   * RPA
