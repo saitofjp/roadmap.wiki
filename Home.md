@@ -31,8 +31,9 @@
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * バージョン管理
-  * テスト/デバッグ/リファクタリング
+  * SSH/Shell
   * パッケージングとBuild
+  * テスト/デバッグ/リファクタリング
   * OSS/ライセンス/標準化団体
   * プログラマが知るべきxxのこと
 * [[Developments Process]]
@@ -43,7 +44,7 @@
   * 本番適用
 * [[Runtime Environments]]
   * OSとネットワーク
-  * Linux/SSH/サーバー構築
+  * Linux/サーバー構築
   * コンテナ
   * クラスター
   * クラウド
