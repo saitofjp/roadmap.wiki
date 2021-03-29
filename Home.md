@@ -64,8 +64,9 @@
 * [[Architecture]]
   * セキュリティ
   * 非機能要件
+  * Developments Principles 
   * System Architecture 
-  * Software Architecture 
+  * Software Architecture
   * Software 開発方法論
 * [[Requirements]]
   * 要求/要件
