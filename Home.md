@@ -38,6 +38,7 @@
   * ウォーターフォール
   * CI/CD
   * テスト
+　* デバッグ
   * 本番適用
 * [[Runtime Environments]]
   * OSとネットワーク
