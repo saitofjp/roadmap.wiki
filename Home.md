@@ -18,9 +18,8 @@
 * [[Programming Language]]
   * パラダイム/次世代
   * Fortran/C
-  * Java
-  * Python
-  * TypeScript
+  * Java/Python/TypeScript
+  * データ記述言語
 * [[Web Developments]]
   * Webの基本
   * Web Design
