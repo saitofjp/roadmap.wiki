@@ -80,8 +80,8 @@
   * Azure
   * GCP 
 * [[DBMS]]
-  * DBMS色々
-  * SQL(DDL/DML)
+  * DBMS基本/色々
+　* 関係データベース
   * ACID特性
   * テーブル設計
 * [[Data Analysis]]
