@@ -29,6 +29,7 @@
 
 ## プログラミング言語
 
+  * Fortran/C
   * [[Java]]
   * [[Python]]
   * [[PHP]]
