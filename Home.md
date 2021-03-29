@@ -22,7 +22,7 @@
   * JavaScript With TypeScript
 * [[Web Developments]]
   * Webの基本
-　* Web Design
+  * Web Design
   * Frontend
   * Backend
   * Android/iPhone
@@ -39,7 +39,7 @@
   * テスト
   * 本番適用
 * [[計算機科学]]
-　* 論理/集合
+  * 論理/集合
   * アルゴリズム
   * データ構造
   * ラムダ計算
@@ -53,15 +53,6 @@
   * 非機能要件
   * System Architecture 
   * Software 開発方法論
-* [[AWS]]
-  * 学習の仕方 
-  * Wel アーキ
-  * VPC/Network
-  * ストレージ
-  * 統合/メッセージング	
-* [[その他クラウド]]
-  * Azure/GCP 
-* [[DBMS]]
 * [[Operation]]
   * IoC 
   * 監視
@@ -74,6 +65,15 @@
   * Team
   * 学習
   * ファシリテーション
+* [[AWS]]
+  * 学習の仕方 
+  * Wel アーキ
+  * VPC/Network
+  * ストレージ
+  * 統合/メッセージング	
+* [[その他クラウド]]
+  * Azure/GCP 
+* [[DBMS]]
 * [[機械学習]]
 * [[IT/Business]]
   * IOT
