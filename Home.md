@@ -23,6 +23,7 @@
 * [[Web Developments]]
   * Webの基本
   * Web Appの基本
+  * Web セキュリティ
   * Web Design
   * Frontend
   * Backend
@@ -61,7 +62,6 @@
   * データ構造
   * ラムダ計算
 * [[Architecture]]
-  * セキュリティ
   * 非機能要件
   * System Architecture 
   * Software Architecture 
