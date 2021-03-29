@@ -9,3 +9,5 @@
 * SRE
 * CORS
 * Semntic Versinong
+* PWA
+* https://github.com/kamranahmedse/developer-roadmap
