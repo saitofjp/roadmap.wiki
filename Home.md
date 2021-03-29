@@ -81,7 +81,7 @@
   * GCP 
 * [[DBMS]]
   * DBMS基本/色々
-　* 関係データベース
+  * 関係データベース
   * ACID特性
   * テーブル設計
 * [[Data Analysis]]
