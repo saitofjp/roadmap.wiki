@@ -12,3 +12,7 @@
 * PWA
 * https://github.com/kamranahmedse/developer-roadmap
 * https://en.wikipedia.org/wiki/Software_development_process
+*   多言語 ユニコード
+
+
+ 文字コード/正規表現 とか基本計をどっかにまとめたい　Developenviroments?
