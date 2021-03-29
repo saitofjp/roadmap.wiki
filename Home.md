@@ -67,14 +67,15 @@
   * ファシリテーション
 * [[AWS]]
   * 学習の仕方 
-  * Wel アーキ
+  * Well-Architected
   * VPC/Network
   * ストレージ
   * 統合/メッセージング	
-* [[その他クラウド]]
-  * Azure/GCP 
+* [[Cloud Service Providers]]
+  * Azure
+  * GCP 
 * [[DBMS]]
-* [[機械学習]]
+* [[Machine Learning]]
 * [[IT/Business]]
   * IOT
   * RPA
