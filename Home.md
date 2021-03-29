@@ -17,6 +17,7 @@
   * 継続出来るようにする(!= 継続する)
 * [[Programming Language]]
   * パラダイム/次世代
+  * Fortran/C
   * Java
   * Python
   * JavaScript With TypeScript
