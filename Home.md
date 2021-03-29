@@ -49,7 +49,7 @@
   * コンテナ
   * クラスター
   * セキュリティ
-* [[Software/System Architecture]]
+* [[Architecture]]
   * 非機能要件
   * System Architecture 
   * Software 開発方法論
@@ -62,11 +62,11 @@
 * [[その他クラウド]]
   * Azure/GCP 
 * [[DBMS]]
-* [[System Operation]]
+* [[Operation]]
   * IoC 
   * 監視
   * 障害対応
-* [[Software Requirements]]
+* [[Requirements]]
   * 要求/要件
 * [[Project/Product Management]]
   * Project/Product
