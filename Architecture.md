@@ -4,9 +4,15 @@
 * [[セキュリティ]]
   * 個人情報保護
 * 非機能要件
-  * 文字コードと多言語 ユニコード
 
 
+
+  * セキュリティ
+  * 非機能要件
+  * Developments Principles 
+  * System Design
+  * Software Architecture
+  * Software 開発方法論
 
 ## 
 
