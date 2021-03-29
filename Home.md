@@ -24,7 +24,7 @@
   * Git
   * SSH/Shell
   * 正規表現/文字コード
-  * 心構え
+  * Mindset/心構え
   * プログラマが知るべきxxのこと
 * [[Web Developments]]
   * Webの基本
