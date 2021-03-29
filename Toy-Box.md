@@ -11,3 +11,4 @@
 * Semntic Versinong
 * PWA
 * https://github.com/kamranahmedse/developer-roadmap
+* https://en.wikipedia.org/wiki/Software_development_process
