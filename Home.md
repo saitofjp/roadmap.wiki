@@ -83,6 +83,7 @@
   * テーブル設計
 * [[Data Analysis]]
   * Machine Learning
+  * Batch/Stream Processing
 * [[IT/Business]]
   * IOT
   * RPA
