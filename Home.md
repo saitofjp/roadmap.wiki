@@ -15,7 +15,7 @@
   * きちんと理解する
   * 刺激を受ける
   * 継続出来るようにする(!= 継続する)
-* [[Programming Languages]]
+* [[Programming Language]]
   * パラダイム/次世代
   * Java
   * Python
