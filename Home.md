@@ -20,7 +20,7 @@
   * Fortran/C
   * Java
   * Python
-  * JavaScript With TypeScript
+  * TypeScript
 * [[Web Developments]]
   * Webの基本
   * Web Design
