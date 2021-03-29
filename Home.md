@@ -77,6 +77,9 @@
   * Azure
   * GCP 
 * [[DBMS]]
+  * DBMS色々
+  * SQL(DDL/DML)
+  * ACID特性
 * [[Data Analysis]]
   * Machine Learning
 * [[IT/Business]]
