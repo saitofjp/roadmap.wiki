@@ -38,7 +38,7 @@
   * CI/CD
   * テスト
   * 本番適用
-* [[Computer science]]
+* [[Computer Science]]
   * 論理/集合
   * アルゴリズム
   * データ構造
