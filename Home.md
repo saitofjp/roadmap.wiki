@@ -20,6 +20,10 @@
   * Fortran/C
   * Java/Python/TypeScript
   * データ記述言語
+* [[Basic Developments]]
+  * Git/Svn
+  * SSH/Shell
+  * 正規表現/文字コード
 * [[Web Developments]]
   * Webの基本
   * Web Appの基本
@@ -31,7 +35,6 @@
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * バージョン管理
-  * SSH/Shell
   * パッケージングとBuild
   * OSS/ライセンス/標準化団体
   * プログラマが知るべきxxのこと
