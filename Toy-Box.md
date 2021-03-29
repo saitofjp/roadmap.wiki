@@ -71,3 +71,37 @@ Web
         
         インターフェース(外部仕様)を記述するのに使われる言語
 ```
+```
+ライセンス
+
+GPL
+
+BSD
+
+LGPL
+
+
+コピーレフト
+
+ライセンス種別
+コピーレフトの考えが導入されているライセンスには以下のようなものがある。
+
+GNU General Public License - GNU の一般的ライセンス 
+GNU Lesser General Public License - GNU の弱い一般的ライセンス 
+Mozilla Public License - Mozillaプロジェクトのライセンス 
+フリーソフトウェアライセンス 
+コピーレフトではないフリーソフトウェアライセンスの例としては以下の物がある。
+
+Q Public License - Qtに適用されたライセンス 
+X11 License 
+BSD License 
+また、コピーレフトの概念をプログラム以外のものに適用しているライセンスには以下の
+ようなものがある。
+
+Open Content License 
+GNU Free Documentation License - ウィキペディアに適用されている 
+
+クリエイティブ・コモンズ
+
+mitライセンス
+```
