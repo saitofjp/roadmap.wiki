@@ -41,7 +41,7 @@
   * ウォーターフォール
   * テスト/デバッグ/リファクタリング
   * CI/CD
-  * 本番適用
+  * Production Readiness
 * [[Runtime Environments]]
   * OSとネットワーク
   * Linux/サーバー構築
