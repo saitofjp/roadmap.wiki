@@ -43,7 +43,7 @@
   * クラウド
   * コンテナ
   * クラスター
-  * セキュリティ
+  * サーバレス
 * [[Operation]]
   * IoC 
   * 監視
@@ -54,6 +54,7 @@
   * データ構造
   * ラムダ計算
 * [[Architecture]]
+  * セキュリティ
   * 非機能要件
   * System Architecture 
   * Software Architecture 
