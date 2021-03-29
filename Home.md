@@ -31,6 +31,7 @@
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * バージョン管理
+  * テスト/デバッグ/リファクタリング
   * パッケージングとBuild
   * OSS/ライセンス/標準化団体
 * [[Developments Process]]
@@ -38,7 +39,6 @@
   * アジャイル開発
   * ウォーターフォール
   * CI/CD
-  * テスト/デバッグ
   * 本番適用
 * [[Runtime Environments]]
   * OSとネットワーク
