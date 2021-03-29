@@ -43,10 +43,10 @@
   * 本番適用
 * [[Runtime Environments]]
   * OSとネットワーク
-　* Linux/SSH
-  * クラウド
+  * Linux/SSH/サーバー構築
   * コンテナ
   * クラスター
+  * クラウド
   * サーバレス
 * [[Operation]]
   * IoC 
