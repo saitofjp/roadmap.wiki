@@ -74,7 +74,7 @@
   * VPC/Network
   * ストレージ
   * 統合/メッセージング	
-* [[Cloud Service Providers]]
+* [[Cloud Providers]]
   * Azure
   * GCP 
 * [[DBMS]]
