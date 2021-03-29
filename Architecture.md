@@ -15,6 +15,7 @@
 	* 非同期/イベント駆動
 	*  CQRS/イベントソーシング
 	*  BASE/CAP
+        * SOA（サービス指向アーキテクチャ）
 
   * Software Architecture 
     * PofEAA
