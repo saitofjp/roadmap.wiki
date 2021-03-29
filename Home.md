@@ -38,25 +38,25 @@
   * CI/CD
   * テスト
   * 本番適用
-* [[Computer Science]]
-  * 論理/集合
-  * アルゴリズム
-  * データ構造
-  * ラムダ計算
 * [[Runtime Environments]]
   * OSとネットワーク
   * クラウド
   * コンテナ
   * クラスター
   * セキュリティ
-* [[Architecture]]
-  * 非機能要件
-  * System Architecture 
-  * Software 開発方法論
 * [[Operation]]
   * IoC 
   * 監視
   * 障害対応
+* [[Computer Science]]
+  * 論理/集合
+  * アルゴリズム
+  * データ構造
+  * ラムダ計算
+* [[Architecture]]
+  * 非機能要件
+  * System Architecture 
+  * Software 開発方法論
 * [[Requirements]]
   * 要求/要件
 * [[Project/Product Management]]
