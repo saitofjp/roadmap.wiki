@@ -49,9 +49,9 @@
   * コンテナ
   * クラスター
   * セキュリティ
-* [[xx Architecture]]
+* [[Software/System Architecture]]
   * 非機能要件
-  * Software Architecture 
+  * System Architecture 
   * Software 開発方法論
 * [[AWS]]
   * 学習の仕方 
