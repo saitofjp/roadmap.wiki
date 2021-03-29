@@ -24,6 +24,7 @@
   * Git/Svn
   * SSH/Shell
   * 正規表現/文字コード
+  * プログラマが知るべきxxのこと
 * [[Web Developments]]
   * Webの基本
   * Web Appの基本
@@ -37,7 +38,6 @@
   * バージョン管理
   * パッケージングとBuild
   * OSS/ライセンス/標準化団体
-  * プログラマが知るべきxxのこと
 * [[Developments Process]]
   * 方法論
   * アジャイル開発
