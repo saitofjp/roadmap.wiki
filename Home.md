@@ -56,7 +56,7 @@
 * [[Architecture]]
   * 非機能要件
   * System Architecture 
-　* Software Architecture 
+  * Software Architecture 
   * Software 開発方法論
 * [[Requirements]]
   * 要求/要件
