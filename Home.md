@@ -20,7 +20,7 @@
   * Fortran/C
   * Java/Python/TypeScript
   * データ記述言語
-* [[Common Skills]]
+* [[Common Skills(仮)]]
   * Git/Svn
   * SSH/Shell
   * 正規表現/文字コード
