@@ -20,10 +20,11 @@
   * Fortran/C
   * Java/Python/TypeScript
   * データ記述言語
-* [[Common Skills(仮)]]
-  * Git/Svn
+* [[Basic Knowledge/Skills/Abilities]]
+  * Git
   * SSH/Shell
   * 正規表現/文字コード
+  * 心構え
   * プログラマが知るべきxxのこと
 * [[Web Developments]]
   * Webの基本
