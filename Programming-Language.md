@@ -33,6 +33,7 @@
   * [[Python]]
   * [[PHP]]
   * JavaScript With TypeScript
+  * 番外 正規表現
 
 ## プログラムはなぜ動くのか
 
