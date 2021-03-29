@@ -80,6 +80,7 @@
   * DBMS色々
   * SQL(DDL/DML)
   * ACID特性
+  * テーブル設計
 * [[Data Analysis]]
   * Machine Learning
 * [[IT/Business]]
