@@ -77,7 +77,8 @@
   * Azure
   * GCP 
 * [[DBMS]]
-* [[Machine Learning]]
+* [[Data Analysis]]
+  * Machine Learning
 * [[IT/Business]]
   * IOT
   * RPA
