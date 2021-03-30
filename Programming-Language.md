@@ -3,10 +3,9 @@
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムと概念を知る
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) デザインパターンなどのSoftware Architecture [[Architecture]]
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語の存在
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[Computer Science]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか @see [[Computer Science]]
 
 ## プログラミング言語
 
