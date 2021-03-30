@@ -26,6 +26,8 @@
 
 ## パラダイムと概念
 
+一つのプログラミング言語を習得してく中で自然とだいたい分かる。
+
 ### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * 式と文
@@ -42,7 +44,7 @@
 ### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
   * リアクティブプログラミング/アクターモデル
-  * 純粋関数型言語 
+  * 純粋関数型言語のフィードバック
     * 型システム/型推論
 
 ## その他の言語
