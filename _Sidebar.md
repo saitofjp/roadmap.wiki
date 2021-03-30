@@ -10,7 +10,7 @@
 * [[Runtime Environments]]
 * [[Operations]]
 * [[Computer Science]]
-* [[Architecture]]
+* [[Architectures]]
 * [[Requirements]]
 * [[Project/Product Management]]
 * [[Culture]]
