@@ -7,9 +7,7 @@
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[雑な計算機科学]]
 
-## 一覧
-
-### プログラミング言語
+## プログラミング言語
 
   * Fortran/C
   * [[Java]]
@@ -17,29 +15,31 @@
   * [[PHP]]
   * JavaScript With TypeScript
 
-### 次世代
+## 次世代
 
   * GO
   * Kotolin
   * Scala w
   * Rust
 
-### パラダイム
+## パラダイム
+
+### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * 構造化プログラミング
   * オブジェクト指向プログラミング
   * 関数型プログラミング
-    * クロージャ/高階関数
+    * クロージャ/高階関数　![Good to know](https://shields.io/badge/-Good%20to%20know-success)
   * 宣言型/命令型
 
--- must ↑ --
+### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
   * 型システム
   * 型推論
   * アスペクト志向
   * JIT
 
-### その他の言語
+## その他の言語
 
 * データ記述言語
   * SGML -> HTML,XML
