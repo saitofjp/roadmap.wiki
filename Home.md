@@ -73,7 +73,7 @@
   * Developments Principles 
 * [[Requirements]]
   * 要求/要件
-  * 設計
+  * 設計/仕様
 * [[Project/Product Management]]
   * Project/Product
   * PMBOK
