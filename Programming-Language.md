@@ -2,7 +2,8 @@
 ## Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムと概念を知る
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 概念としてプログラミン言語を理解する
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語の存在
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか @see [[Computer Science]]
@@ -25,20 +26,21 @@
 * Scala(永遠の次世代w)
 * Rust
 
-## パラダイムと概念
+## プログラミング言語の概念
 
 プログラミング言語は互いに影響を与えながら成長しているので、一つを熟知することことで習得が容易になる。
 逆に言うと、軽い感じでやってると切り替えの学習コストが高いまま。
 
+* 高級言語と機械語 @see [[Computer Science]]
+* 基本データ型とbyte表現
+* 式と文と値/宣言と定義
+* 参照/スコープ
+* マルチスレッド
+
+## パラダイム
 
 ### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
-  * プログラミング言語の概念
-    * 高級言語と機械語 @see [[Computer Science]]
-    * 基本データ型のbit表現
-    * 式と文と値/宣言と定義
-    * 参照/スコープ
-    * マルチスレッド
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
   * デザインパターン
