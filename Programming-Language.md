@@ -52,7 +52,7 @@
 ### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
   * イベント駆動プログラミング
-  * 非同期処理/NIO(None Blocking IO)
+  * 非同期処理/NIO(Non Blocking IO)
     * async/リアクティブプログラミング/アクターモデル/
   * 純粋関数型言語のパラダイム
     * 型システム/型推論
