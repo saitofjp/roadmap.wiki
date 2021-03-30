@@ -1,6 +1,6 @@
 ## Index
 
-* Modern xx in 2021
+* [[Modern xx in 2021]]
 * [[学習に大切なこと]]
 * [[Programming Language]]
 * [[Basic Knowledge/Skills/Abilities]]
