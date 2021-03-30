@@ -1,4 +1,6 @@
 
+## 概要
+
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つの言語は熟知する
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 次世代系を一つは触る
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
@@ -6,7 +8,7 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[雑な計算機科学]]
 
 
-## プログラミング言語
+### プログラミング言語
 
   * Fortran/C
   * [[Java]]
@@ -15,14 +17,14 @@
   * JavaScript With TypeScript
 
 
-## 次世代
+### 次世代
 
   * GO
   * Kotolin
   * Scala w
   * Rust
 
-## パラダイム
+### パラダイム
 
   * 構造化プログラミング
   * オブジェクト指向
@@ -36,9 +38,8 @@
   * 型推論
   * アスペクト志向
 
-## その他の言語
+### その他の言語
 
 * データ記述言語
-
-* XML
-* SVG
+  * XML
+  * SVG
