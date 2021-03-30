@@ -9,3 +9,57 @@
   * ストレージ
   * 統合/メッセージング	
   * 解析系
+
+```
+```
+AWS VPC/nework	
+	ALB
+	Route53
+	VPC
+	NATとか難しいやつ
+	
+AWS 実行環境	
+	EC2 
+	ECS
+	EKS
+	Lambda
+	
+AWS CI/CD	
+	CodeBuild/Pipline
+	CodeDeploy
+	CloudFormation
+	
+AWS 監視/ログ	
+	CouldWatch/Logs
+	X-Ray
+	
+AWS 統合/メッセージング	
+	SNS
+	SQS
+	APIGateway
+	Kinesis
+	Step Functions
+	CloudFront
+	
+AWS ストレージ	
+	S3
+	S3 Glacier
+	DynamoDB
+	Memcached
+	Redis
+	RDS
+	Aurora
+	ElasticSearch
+	KMS
+	
+AWS解析系	
+	Glue
+	SageMaker
+	Atena
+	EMR
+	
+AWS他	
+	IAM
+	IoT
+	Organization
+```
