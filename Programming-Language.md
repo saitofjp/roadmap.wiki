@@ -1,7 +1,3 @@
-## 概要
-
-## ロードマップ
-
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つの言語は熟知する
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 
