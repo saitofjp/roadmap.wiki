@@ -1,5 +1,5 @@
 
-## Map
+## 概要
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つの言語は熟知する
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 次世代系を一つは触る
@@ -7,7 +7,7 @@
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語 
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[雑な計算機科学]]
 
-## Item
+## 一覧
 
 ### プログラミング言語
 
