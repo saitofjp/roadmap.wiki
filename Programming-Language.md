@@ -32,14 +32,14 @@
   * オブジェクト指向プログラミング
   * 関数型プログラミング
     * クロージャ/高階関数　![Good to know](https://shields.io/badge/-Good%20to%20know-success)
-  * 宣言型/命令型
+  * イベント駆動プログラミング
+  * 宣言型/命令型プログラミング
 
 ### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
+  * リアクティブプログラミング/アクターモデル
   * 純粋関数型言語 
-  * 型システム
-  * 型推論
-
+    * 型システム/型推論
 
 ## その他の言語
 
