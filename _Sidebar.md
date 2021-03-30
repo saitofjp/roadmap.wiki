@@ -8,7 +8,7 @@
 * [[Developments Environments]]
 * [[Developments Process]]
 * [[Runtime Environments]]
-* [[Operation]]
+* [[Operations]]
 * [[Computer Science]]
 * [[Architecture]]
 * [[Requirements]]
