@@ -1,14 +1,12 @@
+## 概要
+
 ## ロードマップ
 
-* 最低一つの言語は、
-* `next` プログラムがどう動くかするとバグも怖くないかも。
 
-
-### 一つの言語をマスターすることの大事さ
-
-### 手続き型言語と宣言型言語
-
-安全性の重視
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つの言語は熟知する
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラムはなぜ動くか [[雑な計算機科学]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) だげほげ
 
 
 ## パラダイム
@@ -20,14 +18,10 @@
   * 宣言型/命令型
   * JIT
   * 型システム
-
-他言葉
-
-* 関数型プログラミング/高階関数
-* クロージャ
-* 型推論
-* アスペクト志向
-
+　* 関数型プログラミング/高階関数
+  * クロージャ
+  * 型推論
+  * アスペクト志向
 
 ## 次世代
 
@@ -51,10 +45,3 @@
 
 * XML
 * SVG
-
-## プログラムはなぜ動くのか
-
-次のステップ
-
-* [[雑な計算機科学]]
-
