@@ -18,19 +18,8 @@
 * サーキットブレイカー
 
 
-## スキルシートの目次の原本
 ```
 		
-言語・ライブラリ	
-	Java
-	Java Stream
-	Kotlin
-	Scala
-	Python
-	Go
-	JavaScript
-	TypeScript
-	VBA
 	
 Web/AP サーバ	
 	HTTP1.1
@@ -45,9 +34,6 @@ Web/AP サーバ
 	Rest/Restful
 	OAS
 	
-DBMS	
-	SQL
-	テーブル設計
 	
 セキュリティ	
 	ネットワーク他下位層
