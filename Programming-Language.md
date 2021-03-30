@@ -32,8 +32,7 @@
 ### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * プログラミング言語の概念
-    * 高級言語と機械語 see [[Computer Science]]
-
+    * 高級言語と機械語 @see [[Computer Science]]
     * 基本データ型
     * 式と文と値
     * 宣言と定義
@@ -42,7 +41,7 @@
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
   * デザインパターン
-    * ソフトウェパターン [[Architecture]] 
+    * ソフトウェパターン @see [[Architecture]] 
   * 軽量プログラミング言語(インタプリタとコンパイラ)
   * 関数型プログラミング
     * クロージャ/高階関数
