@@ -16,10 +16,9 @@
   * 刺激を受ける
   * 継続出来るようにする(!= 継続する)
 * [[Programming Language]]
-  * パラダイム/次世代
-  * Fortran/C
   * Java/Python/TypeScript
-  * データ記述言語
+  * パラダイムと概念
+  * 次世代の言語
 * [[Basic Knowledge/Skills/Abilities]]
   * Git
   * SSH/Shell
