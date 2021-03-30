@@ -38,6 +38,7 @@
     * スコープ
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
+  * デザインパターン(ソフトウェパターン[[Architecture]])
   * 関数型プログラミング
     * クロージャ/高階関数　![Good to know](https://shields.io/badge/-Good%20to%20know-success)
   * イベント駆動プログラミング
