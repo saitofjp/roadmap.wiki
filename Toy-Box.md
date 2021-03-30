@@ -86,7 +86,7 @@ Azure
 	PofEAA
 	マイクロサービス
 	分散トランザクション
-	非同期/イベント駆動
+	イベント駆動
 	CQRS/イベントソーシング
 	BASE/CAP
 	
@@ -94,8 +94,6 @@ Azure
 	ドメイン駆動設計
 	テスト駆動開発
 	オブジェクト指向設計
-	関数型言語
-	型システム
 	MVC
 言語・ライブラリ	
 	Java
@@ -134,9 +132,6 @@ DBMS
 	システムテスト
 	E2E
 	
-負荷試験	
-	locust
-	jmeter
 	
 パッケージ・ビルドツール	ant
 	maven
@@ -145,8 +140,6 @@ DBMS
 コンテナ管理	docker
 	k8s
 	
-バージョン管理	svn
-	git
 	
 IoC	cfn
 	Terraform
@@ -175,10 +168,6 @@ OS	Windows
 	Linux
 	WindowsServer
 	CPU/メモリ/スレッド
-	
-専門	
-	
-	
 	
 機械学習	
 	Python分析用途
