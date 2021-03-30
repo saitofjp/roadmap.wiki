@@ -34,10 +34,10 @@
 
 ### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
+  * 純粋関数型言語 
   * 型システム
   * 型推論
-  * アスペクト志向
-  * JIT
+
 
 ## その他の言語
 
