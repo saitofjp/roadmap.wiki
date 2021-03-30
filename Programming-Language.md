@@ -8,8 +8,8 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語の存在
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
-* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る @see [[Architecture]]
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか @see [[Computer Science]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architecture]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 ## プログラミング言語
 
@@ -31,7 +31,7 @@
 
 ## 概念
 
-* 高級言語と機械語 @see [[Computer Science]]
+* 高級言語と機械語 🌱[[Computer Science]]
 * 基本データ型/コレクション型
 * 式と文と値/宣言と定義
 * 参照/スコープ
@@ -45,7 +45,7 @@
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
   * デザインパターン
-    * ソフトウェパターン @see [[Architecture]] 
+    * ソフトウェパターン 🌱[[Architecture]] 
   * 軽量プログラミング言語(インタプリタとコンパイラ)
   * 関数型プログラミング
     * クロージャ/高階関数
@@ -56,7 +56,7 @@
   * イベント駆動プログラミング
   * 非同期処理/NIO(Non Blocking IO)
     * async/リアクティブプログラミング/アクターモデル/
-  * データ解析用途ライブラリ @see [[Data Analysis]]
+  * データ解析用途ライブラリ 🌱[[Data Analysis]]
   * 純粋関数型言語のパラダイム
     * 型システム/型推論
 
