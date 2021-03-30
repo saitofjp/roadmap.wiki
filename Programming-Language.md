@@ -2,8 +2,8 @@
 ## Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 次世代系の言語は一つ触る
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 次世代系の言語は一つ触る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[Computer Science]]
 
@@ -17,10 +17,12 @@
 
 ## 次世代
 
-  * GO
-  * Kotolin
-  * Scala w
-  * Rust
+特徴は、モダンなオブジェクト指向プログラミング,関数型言語との記述レベルでの統合,安全性と信頼性。
+
+* GO
+* Kotolin
+* Scala(永遠の次世代w)
+* Rust
 
 ## パラダイム
 
