@@ -2,7 +2,7 @@
 ## Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムと概念を知る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 次世代系の言語を触る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語の存在
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[Computer Science]]
@@ -24,11 +24,15 @@
 * Scala(永遠の次世代w)
 * Rust
 
-## パラダイム
+## パラダイムと概念
 
 ### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
-  * 構造化プログラミング
+  * 式と文
+  * 宣言と定義
+  * 参照
+  * スコープ
+  * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
   * 関数型プログラミング
     * クロージャ/高階関数　![Good to know](https://shields.io/badge/-Good%20to%20know-success)
