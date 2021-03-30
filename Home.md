@@ -26,8 +26,7 @@
   * マインドセット
   * プログラマが知るべきxxのこと
 * [[Web Developments]]
-  * Webの基本
-  * Web Appの基本
+  * Web/WebAppの基本
   * Web Design
   * Frontend
   * Backend
