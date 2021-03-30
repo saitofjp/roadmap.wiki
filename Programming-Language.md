@@ -32,8 +32,9 @@
 ### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * プログラミング言語の概念
-    * 高級言語と機械語
-    * データ型
+    * 高級言語と機械語 see [[Computer Science]]
+
+    * 基本データ型
     * 式と文と値
     * 宣言と定義
     * 参照
