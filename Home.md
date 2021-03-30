@@ -57,6 +57,7 @@
   * 変更管理
   * 監視
   * 障害対応
+  * DevOps/SRE
 * [[Computer Science]]
   * 論理/集合
   * コンピュータアーキテクチャ/History
