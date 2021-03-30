@@ -64,7 +64,7 @@
   * アルゴリズム/計算量
   * データ構造
   * ラムダ計算
-* [[Architecture]]
+* [[Architectures]]
   * セキュリティ
   * 非機能要件
   * System Design
