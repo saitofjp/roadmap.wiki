@@ -39,9 +39,9 @@
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
   * デザインパターン
-  * ソフトウェパターン[[Architecture]]
+    * ソフトウェパターン[[Architecture]]
   * 関数型プログラミング
-    * クロージャ/高階関数　![Good to know](https://shields.io/badge/-Good%20to%20know-success)
+    * クロージャ/高階関数
   * 宣言型/命令型プログラミング
 
 ### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
