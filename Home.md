@@ -17,8 +17,8 @@
   * 継続出来るようにする(!= 継続する)
 * [[Programming Language]]
   * Java/Python/TypeScript
-  * パラダイムと概念
-  * 次世代の言語
+  * 概念/パラダイム
+  * 次世代
 * [[Basic Knowledge/Skills/Abilities]]
   * Git
   * SSH/Shell
