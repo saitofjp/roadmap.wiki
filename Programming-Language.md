@@ -5,7 +5,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 次世代系の言語は一つ触る
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[雑な計算機科学]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか [[Computer Science]]
 
 ## プログラミング言語
 
