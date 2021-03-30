@@ -14,12 +14,8 @@
 * https://en.wikipedia.org/wiki/Software_development_process
 * アスペクト志向
 * JIT
-
-
- 文字コード/正規表現 とか基本計をどっかにまとめたい　Developenviroments?
-
-バックプレッシャーサーキットブレイカー
-
+* バックプレッシャー
+* サーキットブレイカー
 
 
 ## スキルシートの目次の原本
