@@ -38,7 +38,7 @@
 
 ## パラダイム
 
-### パラダイム ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
+### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
@@ -49,7 +49,7 @@
     * クロージャ/高階関数
   * 宣言型/命令型プログラミング
 
-### パラダイム ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
+### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
   * イベント駆動プログラミング
   * 非同期処理/NIO(Non Blocking IO)
