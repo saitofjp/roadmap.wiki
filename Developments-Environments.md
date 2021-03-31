@@ -20,6 +20,7 @@
 * GoogleDrive
 * Slack
 * Wikiの１枚のページ
+* ChangeLog形式
 
 ## タスク/issues管理
 
