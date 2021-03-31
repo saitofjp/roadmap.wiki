@@ -1,6 +1,6 @@
 
 * Windowsプログラミング
-  * 32api/com/.net/wpf
+  * 32api/com/.net/wpf/wsh
 * Java Beans
 * ECMAScript
 * フレームワーク
@@ -18,7 +18,8 @@
 * JIT
 * バックプレッシャー
 * サーキットブレイカー
-
+* ChangeLog形式
+* コンピュータグラフィックス
 
 ```
 	
