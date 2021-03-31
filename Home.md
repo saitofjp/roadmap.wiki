@@ -25,40 +25,40 @@
   * 正規表現/文字コード/日付時刻/データ表現
   * マインドセット
   * プログラマが知るべきxxのこと
-* [[Web Developments]]
+* 🚧 [[Web Developments]]
   * Web/WebAppの基本
   * Web Design
   * Frontend
   * Backend
   * Android/iPhone
-* [[Developments Environments]]
+* 🚧 [[Developments Environments]]
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * コーディングスタイル
   * バージョン管理
   * パッケージングとBuild
   * OSS/ライセンス/標準化団体
-* [[Developments Process]]
+* 🚧 [[Developments Process]]
   * 方法論
   * アジャイル開発
   * ウォーターフォール
   * テスト/デバッグ/リファクタリング
   * CI/CD
   * Production Readiness
-* [[Runtime Environments]]
+* 🚧 [[Runtime Environments]]
   * OSとネットワーク
   * Linux/サーバー構築
   * コンテナ
   * クラスター
   * クラウド
   * サーバレス
-* [[Operations]]
+* 🚧 [[Operations]]
   * IoC 
   * 変更管理
   * 監視
   * 障害対応
   * DevOps/SRE
-* [[Computer Science]]
+* 🚧 [[Computer Science]]
   * 論理/集合
   * 暗号
   * コンピュータアーキテクチャ/History
@@ -66,44 +66,44 @@
   * アルゴリズム/計算量
   * データ構造
   * ラムダ計算
-* [[Architectures]]
+* 🚧 [[Architectures]]
   * セキュリティ
   * 非機能要件
   * System Design
   * Software Architecture
   * Developments Methodology
   * Developments Principles 
-* [[Requirements]]
+* 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
   * ドキュメント
-* [[Project/Product Management]]
+* 🚧 [[Project/Product Management]]
   * Project/Product
   * PMBOK
-* [[Culture]]
+* 🚧 [[Culture]]
   * Team
   * 学習
   * ファシリテーション
-* [[AWS]]
+* 🚧 [[AWS]]
   * 学習の仕方 
   * Well-Architected
   * VPC/Network
   * ストレージ
   * 統合/メッセージング	
-* [[Cloud Providers]]
+* 🚧 [[Cloud Providers]]
   * Azure
   * GCP 
-* [[DBMS]]
+* 🚧 [[DBMS]]
   * DBMS基本/色々
   * 関係データベース
   * ACID特性
   * テーブル設計
-* [[Data Analysis]]
+* 🚧 [[Data Analysis]]
   * Machine Learning
   * Batch/Stream Processing
   * Image processing
-* [[IT/Business]]
+* 🚧 [[IT/Business]]
   * IOT
   * RPA
   * DX
-* [[Toy Box]]
+* 🚧 [[Toy Box]]
