@@ -2,7 +2,7 @@
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Git　
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Linux/GNU/SSH
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
@@ -22,7 +22,7 @@
 * ブランチモデル
   * git-flow/github-flow
 
-## Linux/GNU/SSH
+## GNU/Linux/SSH
 
 コンピュータとお話するのに必要
 
