@@ -20,7 +20,7 @@
 * MIME
 * Webブラウザ
 * DNS
-* Internet work
+* Internet work 名前解決 Webページのリクエスト
 
 ## WebAppの基本
 
