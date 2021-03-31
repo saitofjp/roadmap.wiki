@@ -1,30 +1,40 @@
-* 暗号化
-* 電子メール
-* Telnet
 * 汎用(機)系とは、
 * オフシェア開発
-* SaaS,XaaS
 * Windowsプログラミング
   * 32api/com/.net/wpf/wsh
 * Java Beans
 * ECMAScript
-* アナリシスパターン
-* UML
-* MDA
 * ERP
-* プレゼンテーションパターン MVM
-* プログラマが知るべき97のことhttps://xn--97-273ae6a4irb6e2hsoiozc2g4b8082p.com/
 * マーティンファウラー
 * SRE
 * JIT
 * https://en.wikipedia.org/wiki/Software_development_process
-* バックプレッシャー
-* サーキットブレイカー
-* ChangeLog形式
 * コンピュータグラフィックス
-* ポーリング
-* ペイロード
 * rxjava
 * akka
+
+## アーキ
+
 * アスペクト志向
+* バックプレッシャー
+* サーキットブレイカー
+* プレゼンテーションパターン MVM
+* アナリシスパターン
+* MDA
+* SaaS,XaaS
+
+## 設計
+* UML
+
+
+## ネットワーク
+
 * ネットワーク・バイト・オーダー
+* 暗号化
+* 電子メール
+* Telnet
+
+## 色んな用語
+
+* ポーリング
+* ペイロード
