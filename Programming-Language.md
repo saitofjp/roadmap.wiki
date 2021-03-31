@@ -74,7 +74,7 @@ SVGは画像であり画像じゃない。
 #### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
   * イベント駆動プログラミング
-  * 非同期処理/NIO(Non Blocking IO)
+  * 並列処理/非同期処理/NIO(Non Blocking IO)
     * async/リアクティブプログラミング/アクターモデル/
   * データ解析用途ライブラリ 🌱[[Data Analysis]]
   * 純粋関数型言語のパラダイム
