@@ -7,7 +7,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/ライセンス/標準化団体
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/標準化団体
 * ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークを掘り下げる 🌱[[Runtime Environments]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) コンピュータアーキテクチャって勉強不足ですよね 🌱[[Computer Science]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 🌱[[Culture]]
