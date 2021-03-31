@@ -4,9 +4,9 @@
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) その他の言語
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 概念を理解する
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パラダイムを知る
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
@@ -28,6 +28,22 @@
 * Kotolin
 * Scala(永遠の次世代w)
 * Rust
+
+## その他の言語
+
+SVGは画像であり画像じゃない。
+
+### データ記述言語
+
+  * マークアップ言語
+    * SGML -> HTML,XML 
+    * スタイルシート言語
+      * CSS 
+    * スキーマ言語
+      * DTD
+  * データ・シリアライゼーション
+    * JSON/YAML
+    * SVG
 
 ## 概念
 
@@ -64,21 +80,6 @@
 
 この辺り、ソフトウェアアーキテクチャとすげーかぶりそう
 
-## その他の言語
-
-SVGは画像であり画像じゃない。
-
-### データ記述言語
-
-  * マークアップ言語
-    * SGML -> HTML,XML 
-    * スタイルシート言語
-      * CSS 
-    * スキーマ言語
-      * DTD
-  * データ・シリアライゼーション
-    * JSON/YAML
-    * SVG
 
 ### 他
 
