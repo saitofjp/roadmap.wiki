@@ -66,7 +66,7 @@
   * ソースコード公開義務とサーバサイド
 * OSS
   * どうしてOSSを使うのは安全なの？
-　* CONTRIBUTING.md
+  * CONTRIBUTING.md
 * 標準化団体
   * W3C/WHATWG
   * ISO/JIS/ANSI/IEEE
