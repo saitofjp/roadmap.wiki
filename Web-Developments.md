@@ -10,12 +10,15 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 
-## WWW
+## WWW/HTTP
 
 * WWWW
+
 * HTTP
   * HTTP Messagesの構造
 * URI
+* MIME
+* Semantic Web/Web2.0
 
 ## WebAppの基本
 
