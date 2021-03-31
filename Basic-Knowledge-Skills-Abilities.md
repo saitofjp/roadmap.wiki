@@ -3,7 +3,7 @@
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) バージョン管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/プリミティブなデータ型
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/データ表現
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセットもmustな時代
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
 * ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークを掘り下げる 🌱[[Runtime Environments]]
@@ -40,7 +40,7 @@
   * ポートフォワーディング
   * ハンドシェイク
 
-## 正規表現/文字コード/日付時刻/プリミティブなデータ型
+## 正規表現/文字コード/日付時刻/データ表現
 
 コンピュータアーキテクチャに近い日常。情報処理試験やっておこう
 
@@ -54,7 +54,7 @@
     * Linux Time
     * UTC
     * iso8601
-  * プリミティブなデータ型
+  * プリミティブなデータ表現
     * データ型の範囲(long/unsigned)
     * 浮動小数点と誤差
 
