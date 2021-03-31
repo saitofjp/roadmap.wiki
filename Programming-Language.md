@@ -19,6 +19,7 @@
   * [[Python]]
   * [[PHP]]
   * JavaScript With TypeScript
+  * Windowsプログラミング
 
 ## 次世代
 
