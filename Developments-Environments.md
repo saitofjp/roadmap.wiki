@@ -1,3 +1,9 @@
+* Documentation/コミュニケーション Tool
+* タスク/issues管理
+* コーディングスタイル
+* GitHub/コードレビュー/PR
+* パッケージングとBuild
+
 
 * ブランチモデル
   * git-flow/github-flow
