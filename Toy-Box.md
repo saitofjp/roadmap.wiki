@@ -41,18 +41,9 @@
 	ユニットテスト
 	システムテスト
 	E2E
+
 	
-コンテナ管理	docker
-	k8s
-	
-	
-IaC	cfn
-	Terraform
-	
-監視	
-	分散トレーシング
-	Datadog
-	Splunk
+
 	
 開発手法	アジャイル開発
 	スクラム
@@ -62,13 +53,8 @@ IaC	cfn
 	OSS
 	DevOps
 	SRE
+	
 
-	
-	
-OS	Windows
-	Linux
-	WindowsServer
-	CPU/メモリ/スレッド
 	
 機械学習	
 	Python分析用途
