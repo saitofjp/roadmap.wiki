@@ -81,7 +81,7 @@
 じゃないとリーナスおじさんになっちゃうよ。
 
   * プログラマーの三大美徳
-  * HRT
+  * HRT with OMOTENASHI -> 謙虚（Humility）尊敬（Respect）信頼（Trust）
   * リーナスおじさんと行動規範
 
 ## プログラマが知るべきxxのこと
