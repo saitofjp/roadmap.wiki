@@ -1,7 +1,7 @@
 
 ## 🗺 Roadmap
 
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Git　
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) バージョン管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/プリミティブなデータ型
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセットもmustな時代
@@ -13,16 +13,17 @@
 ## バージョン管理
 
 費やす時間が長いので、一回は適切に学ぼう。
-コミットの繋がりって何あたり知ると自由自在に。
+コミットの繋がりって何あたり知ると自由自在に動き回れるように。
 
 * git
   * 使い方
   * ブランチとコミットの理解
   * remote/localeの理解
-  * 分散バージョン管理
   * commitの構造/改ざんを防ぐ仕組み
 * ブランチモデル
   * git-flow/github-flow
+* コミットの単位とメッセージ
+ * 作業ログではない
 
 ## GNU/Linux/SSH
 
