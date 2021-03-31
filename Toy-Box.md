@@ -42,11 +42,6 @@
 	システムテスト
 	E2E
 	
-	
-パッケージ・ビルドツール	ant
-	maven
-	gradle
-	
 コンテナ管理	docker
 	k8s
 	
@@ -67,12 +62,8 @@ IoC	cfn
 	OSS
 	DevOps
 	SRE
+
 	
-開発支援	Github
-	JIRA
-	Confluence
-	GoogleDrive
-	Slack
 	
 OS	Windows
 	Linux
