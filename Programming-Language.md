@@ -19,7 +19,6 @@
   * [[Python]]
   * [[PHP]]
   * JavaScript With TypeScript
-  * Windowsプログラミング
 
 ## 次世代
 
@@ -61,6 +60,7 @@
   * データ解析用途ライブラリ 🌱[[Data Analysis]]
   * 純粋関数型言語のパラダイム
     * 型システム/型推論
+  * Windowsプログラミング
 
 この辺り、ソフトウェアアーキテクチャとすげーかぶりそう
 
