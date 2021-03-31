@@ -28,6 +28,8 @@
 * ポーリング
 * ペイロード
 * ネットワーク・バイト・オーダー
+* rxjava
+* akka
 
 
 
@@ -61,10 +63,7 @@
 	Jupyternotebook
 	ML
 	
-非同期処理系	
-	NIO処理系
-	rxjava
-	akka
+
 ```
 
 
