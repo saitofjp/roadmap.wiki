@@ -8,7 +8,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
-* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architecture]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 ## プログラミング言語
@@ -45,7 +45,7 @@
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
   * デザインパターン
-    * ソフトウェパターン 🌱[[Architecture]] 
+    * ソフトウェパターン 🌱[[Architectures]] 
   * 軽量プログラミング言語(インタプリタとコンパイラ)
   * 関数型プログラミング
     * クロージャ/高階関数
