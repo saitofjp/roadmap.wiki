@@ -14,11 +14,24 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 🌱[[Culture]]
 
 ## Documentation/コミュニケーション Tool
+
+	JIRA
+	Confluence
+	GoogleDrive
+	Slack
+* Wikiの１枚のページ
+
 ## タスク/issues管理
+
+課題管理
+
 ## 開発環境/フレームワーク
 SDK
 
 ## コーディングスタイル
+
+コーディングスタイル
+
 ## GitHub/コードレビュー/PR
 
 * ブランチモデル
@@ -30,21 +43,13 @@ SDK
 
 ## パッケージングとBuild
 
+GCC
+ant
+	maven
+	gradle
 コンパイラ
 デバッガ
 
-```
-パッケージ・ビルドツール	ant
-	maven
-	gradle
-	
-	
-開発支援	Github
-	JIRA
-	Confluence
-	GoogleDrive
-	Slack
-```
 
 
 
