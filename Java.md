@@ -15,4 +15,8 @@
 JavaEE	
 	Spring
 	Microprofile
+* Java Beans
+* rxjava
+* akka
+
 	
