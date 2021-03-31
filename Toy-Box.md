@@ -8,7 +8,6 @@
   * 32api/com/.net/wpf/wsh
 * Java Beans
 * ECMAScript
-* フレームワーク
 * アナリシスパターン
 * UML
 * MDA
@@ -18,15 +17,14 @@
 * マーティンファウラー
 * SRE
 * JIT
-
 * https://en.wikipedia.org/wiki/Software_development_process
-* アスペクト志向
 * バックプレッシャー
 * サーキットブレイカー
 * ChangeLog形式
 * コンピュータグラフィックス
 * ポーリング
 * ペイロード
-* ネットワーク・バイト・オーダー
 * rxjava
 * akka
+* アスペクト志向
+* ネットワーク・バイト・オーダー
