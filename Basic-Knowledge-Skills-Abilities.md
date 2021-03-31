@@ -20,10 +20,6 @@
   * ブランチとコミットの理解
   * remote/localeの理解
   * commitの構造/改ざんを防ぐ仕組み
-* ブランチモデル
-  * git-flow/github-flow
-* コミットの単位とメッセージ
-  * 作業ログではない
 
 ## GNU/Linux/SSHの基本操作
 
