@@ -4,7 +4,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) バージョン管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/データ表現
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセットもmustな時代
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
 * ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークを掘り下げる 🌱[[Runtime Environments]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) コンピュータアーキテクチャって勉強不足ですよね 🌱[[Computer Science]]
