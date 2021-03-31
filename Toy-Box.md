@@ -1,11 +1,8 @@
 * 汎用(機)系とは、
 * オフシェア開発
 * ERP
-* Java Beans
 * JIT
 * コンピュータグラフィックス
-* rxjava
-* akka
 * Windowsプログラミング
   * 32api/com/.net/wpf/wsh
 * ECMAScript
