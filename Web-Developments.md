@@ -1,20 +1,37 @@
 
+## 🗺 Roadmap
+
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 概念を理解する
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
+* ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
+* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
+
 
 ## Webの基本
 
-
-Web
+* WWWW
+* HTTP
 * URI
 * HTTP
 
-ネットワークの基本
-
-## Webアプリの基本
+## WebAppの基本
 
 セッション
 クッキー
 フォーム
 
-## バックエンド
 
+## Web Design
+
+## Frontend
+## Backend
+## Android/iPhone
+
+
+## 他
+
+ネットワークの基本
 * XML-RPC
