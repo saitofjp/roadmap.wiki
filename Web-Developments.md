@@ -25,17 +25,24 @@
 
 * CGIは仕様
 * セッション
-* クッキー
-* フォーム
+* クッキー/secure
+* フォーム/バリデーション
 * Webブラウザ
 
 
 ## Web Design
 
-## Frontend/Backend
+## [[Frontend]]
 
-* [[Frontend]]
-* [[Backend]]
+ [[Frontend]]
+*
+* 
+
+## Backend
+
+[[Backend]]
+* サービス間の通信
+* 負荷分散
 
 ## Android/iPhone
 
@@ -60,3 +67,4 @@
 * CORS
 * PWA
 * https://github.com/kamranahmedse/developer-roadmap
+* サービス間の通信
