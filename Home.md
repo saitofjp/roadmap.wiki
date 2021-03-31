@@ -34,6 +34,7 @@
 * [[Developments Environments]]
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
+　* コーディングスタイル
   * バージョン管理
   * パッケージングとBuild
   * OSS/ライセンス/標準化団体
