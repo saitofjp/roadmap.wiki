@@ -14,8 +14,8 @@
 
 * WWWW
 * HTTP
+  * HTTP Messagesの構造
 * URI
-* HTTP
 
 ## WebAppの基本
 
