@@ -26,10 +26,12 @@
 
 ## Web Design
 
-## Frontend
-## Backend
-## Android/iPhone
+## Frontend/Backend
 
+[[Frontend]]
+[[Backend]]
+
+## Android/iPhone
 
 ## 他
 
