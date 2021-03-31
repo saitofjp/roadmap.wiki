@@ -17,10 +17,10 @@
 * プログラマが知るべき97のことhttps://xn--97-273ae6a4irb6e2hsoiozc2g4b8082p.com/
 * マーティンファウラー
 * SRE
-* Semntic Versinong
+* JIT
+
 * https://en.wikipedia.org/wiki/Software_development_process
 * アスペクト志向
-* JIT
 * バックプレッシャー
 * サーキットブレイカー
 * ChangeLog形式
@@ -30,23 +30,3 @@
 * ネットワーク・バイト・オーダー
 * rxjava
 * akka
-
-
-
-```
-	
-セキュリティ	
-	ネットワーク他下位層
-	Webアプリ
-	
-
-	SRE
-	
-
-	
-
-	
-
-```
-
-
