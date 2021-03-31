@@ -15,10 +15,10 @@
 
 ## Documentation/コミュニケーション Tool
 
-	JIRA
-	Confluence
-	GoogleDrive
-	Slack
+* JIRA
+* Confluence
+* GoogleDrive
+* Slack
 * Wikiの１枚のページ
 
 ## タスク/issues管理
@@ -27,6 +27,8 @@
 
 ## 開発環境/フレームワーク
 SDK
+* フレームワーク
+
 
 ## コーディングスタイル
 
