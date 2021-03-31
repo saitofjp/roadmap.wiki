@@ -49,7 +49,7 @@
     * ユニコード/UTF-8
     * 文字参照と実体参照(HTML)
   * 日付時刻
-    * Linux Time
+    * UNIX time
     * UTC
     * iso8601
   * プリミティブなデータ表現
