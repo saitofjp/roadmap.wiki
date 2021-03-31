@@ -13,13 +13,11 @@
 ## WWW/HTTP
 
 * WWWW
-
 * HTTP
   * HTTP Messagesの構造
 * URI
-* MIME
 * Semantic Web/Web2.0
-* 文字参照と実体参照
+* MIME
 
 ## WebAppの基本
 
