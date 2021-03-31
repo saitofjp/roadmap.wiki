@@ -23,6 +23,7 @@
   * Git
   * GNU/Linux/SSHの基本操作
   * 正規表現/文字コード/日付時刻/データ表現
+  * OSS/ライセンス/標準化団体
   * マインドセット
   * プログラマが知るべきxxのこと
 * 🚧 [[Web Developments]]
@@ -35,9 +36,8 @@
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * コーディングスタイル
-  * バージョン管理
+  * GitHub/コードレビュー/PR
   * パッケージングとBuild
-  * OSS/ライセンス/標準化団体
 * 🚧 [[Developments Process]]
   * 方法論
   * アジャイル開発
