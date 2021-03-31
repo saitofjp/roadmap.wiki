@@ -32,17 +32,14 @@
 
 ## Web Design
 
-## [[Frontend]]
+## Frontend/Backend
 
- [[Frontend]]
-*
-* 
-
-## Backend
-
-[[Backend]]
-* サービス間の通信
-* 負荷分散
+* [[Frontend]]
+  *
+  * 
+* [[Backend]]
+  * サービス間の通信
+  * 負荷分散
 
 ## Android/iPhone
 
