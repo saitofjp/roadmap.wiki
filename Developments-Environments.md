@@ -36,6 +36,7 @@ SDK
 
 * ブランチモデル
   * git-flow/github-flow
+  * Semntic Versinong
 * コミットの単位とメッセージ
   * 作業ログではない
 * コードレビュー
