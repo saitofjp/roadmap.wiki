@@ -34,10 +34,9 @@
 SVGは画像であり画像じゃない。
 
 * データ記述言語
-  * マークアップ言語
-    * SGML -> HTML,XML 
-    * スタイルシート言語 ->  CSS 
-    * スキーマ言語 -> DTD
+  * マークアップ言語 -> SGM, HTML, XML 
+    * スタイルシート言語 ->  CSS, XSLT
+    * スキーマ言語 -> DTD(DOCTYPE)
   * データ・シリアライゼーション
     * JSON/YAML
     * SVG
