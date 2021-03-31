@@ -37,3 +37,18 @@
 
 ネットワークの基本
 * XML-RPC
+
+* 	HTTP1.1
+* 	HTTP2
+* 	Apache
+* 	nginx
+* 	Tomcat
+* 	Jax-RS/サーブレット
+* 	GraphQL
+* 	gRPC
+* 	python/goサーバー
+* 	Rest/Restful
+* 	OAS
+* 『RESTful Java with JAX-RS』
+* HTML5
+* CORS
