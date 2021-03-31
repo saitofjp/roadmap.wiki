@@ -1,4 +1,7 @@
 
+* 汎用(機)系とは、
+* オフシェア開発
+* SaaS,XaaS
 * Windowsプログラミング
   * 32api/com/.net/wpf/wsh
 * Java Beans
