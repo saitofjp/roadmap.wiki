@@ -1,16 +1,11 @@
 
 
 * ERP
-* 『RESTful Java with JAX-RS』
-* HTML5
 * プレゼンテーションパターン MVM
 * プログラマが知るべき97のことhttps://xn--97-273ae6a4irb6e2hsoiozc2g4b8082p.com/
 * マーティンファウラー
 * SRE
-* CORS
 * Semntic Versinong
-* PWA
-* https://github.com/kamranahmedse/developer-roadmap
 * https://en.wikipedia.org/wiki/Software_development_process
 * アスペクト志向
 * JIT
@@ -19,21 +14,6 @@
 
 
 ```
-		
-	
-Web/AP サーバ	
-	HTTP1.1
-	HTTP2
-	Apache
-	nginx
-	Tomcat
-	Jax-RS/サーブレット
-	GraphQL
-	gRPC
-	python/goサーバー
-	Rest/Restful
-	OAS
-	
 	
 セキュリティ	
 	ネットワーク他下位層
@@ -85,21 +65,6 @@ OS	Windows
 	Python分析用途
 	Jupyternotebook
 	ML
-JavaEE	
-	Spring
-	Microprofile
-	
-	
-フロントエンド	
-	React
-	React Redux
-	React Saga
-	Vue
-	node.js/npm
-	Ecma最新仕様
-	HTML5
-	CSS
-	UI/UX
 	
 非同期処理系	
 	NIO処理系
