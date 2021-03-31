@@ -5,7 +5,9 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/データ表現
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/ライセンス/標準化団体
 * ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークを掘り下げる 🌱[[Runtime Environments]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) コンピュータアーキテクチャって勉強不足ですよね 🌱[[Computer Science]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 🌱[[Culture]]
@@ -54,7 +56,23 @@
     * データ型の範囲(long/unsigned)
     * 浮動小数点と誤差
 
-## OSS/ライセンス/標準化団体
+## ライセンス/OSS/標準化団体
+
+ライセンスがなきゃ自動車にも乗れない。
+
+* ライセンス
+  * GPL/LGPL
+  * BSD/Apache License/MIT
+  * ソースコード公開義務とサーバサイド
+* OSS
+  * どうしてOSSを使うのは安全なの？
+* 標準化団体と記法
+  * W3C/WHATWG
+  * ISO/JIS/ANSI/IEEE
+  * RFCや勧告
+    * BNF バッカス・ナウア記法
+　* 企業との関係
+   * 標準化を作るサイドの争い
 
 ## マインドセット
 
