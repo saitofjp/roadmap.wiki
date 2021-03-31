@@ -1,21 +1,29 @@
 * 汎用(機)系とは、
 * オフシェア開発
-* Windowsプログラミング
-  * 32api/com/.net/wpf/wsh
-* Java Beans
-* ECMAScript
 * ERP
-* マーティンファウラー
-* SRE
+
+* Java Beans
 * JIT
-* https://en.wikipedia.org/wiki/Software_development_process
 * コンピュータグラフィックス
 * rxjava
 * akka
+* Windowsプログラミング
+  * 32api/com/.net/wpf/wsh
+* ECMAScript
+* https://en.wikipedia.org/wiki/Software_development_process
+
+## Opes
+
+* SRE
 
 
 
+## 人物
 
+* アンダース・ヘルスバーグ
+* ゲイツ
+* マーティンファウラー
+* Rails
 
 ## ネットワーク
 
