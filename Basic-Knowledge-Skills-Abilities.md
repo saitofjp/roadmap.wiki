@@ -3,9 +3,9 @@
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) バージョン管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/データ表現
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 正規表現/文字コード/日付時刻/データ表現
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/標準化団体
 * ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークを掘り下げる 🌱[[Runtime Environments]]
