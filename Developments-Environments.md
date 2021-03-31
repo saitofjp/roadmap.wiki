@@ -1,3 +1,10 @@
+
+* ブランチモデル
+  * git-flow/github-flow
+* コミットの単位とメッセージ
+  * 作業ログではない
+
+
 CONTRIBUTING
 
 
