@@ -3,10 +3,11 @@
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Git　
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
-* ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
-* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 正規表現/文字コード/日付時刻/プリミティブなデータ型
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセットもmustな時代
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
+* ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークとか 🌱[[Runtime Environments]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) コンピュータアーキテクチャ 🌱[[Computer Science]]
 
 ## バージョン管理
 
@@ -37,7 +38,7 @@
   * ポートフォワーディング
   * ハンドシェイク
 
-## 正規表現/文字コード/日付時刻
+## 正規表現/文字コード/日付時刻/プリミティブなデータ型
 
 コンピュータアーキテクチャに近い日常。情報処理試験やっておこう
 
