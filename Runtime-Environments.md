@@ -14,3 +14,15 @@
 
 
 Lv1から始めるWebサービスのインフラ構築
+
+
+```
+コンテナ管理	docker
+	k8s
+	
+	
+OS	Windows
+	Linux
+	WindowsServer
+	CPU/メモリ/スレッド
+```
