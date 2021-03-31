@@ -19,13 +19,13 @@
 * URI
 * MIME
 * Semantic Web/Web2.0
+* 文字参照と実体参照
 
 ## WebAppの基本
 
 * セッション
 * クッキー
 * フォーム
-
 
 ## Web Design
 
