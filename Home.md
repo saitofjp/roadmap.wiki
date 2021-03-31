@@ -59,6 +59,7 @@
   * DevOps/SRE
 * [[Computer Science]]
   * 論理/集合
+  * 暗号
   * コンピュータアーキテクチャ/History
   * プログラムはなぜ動くのか
   * アルゴリズム/計算量
