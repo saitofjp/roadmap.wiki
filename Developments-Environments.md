@@ -1,17 +1,20 @@
-* Documentation/コミュニケーション Tool
-* タスク/issues管理
-* コーディングスタイル
-* GitHub/コードレビュー/PR
-* パッケージングとBuild
+汚い部屋には住みたくない。
 
+## Documentation/コミュニケーション Tool
+## タスク/issues管理
+## コーディングスタイル
+## GitHub/コードレビュー/PR
 
 * ブランチモデル
   * git-flow/github-flow
 * コミットの単位とメッセージ
   * 作業ログではない
 
+## パッケージングとBuild
 
-CONTRIBUTING
+
+
+
 
 
 * 必要最低限になりがちだが、実は最も長く付き合う
