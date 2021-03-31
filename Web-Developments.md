@@ -10,7 +10,7 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 
-## Webの基本
+## WWW
 
 * WWWW
 * HTTP
