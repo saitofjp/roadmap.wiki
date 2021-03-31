@@ -46,7 +46,7 @@
 	k8s
 	
 	
-IoC	cfn
+IaC	cfn
 	Terraform
 	
 監視	
