@@ -26,18 +26,18 @@
   * OSS/ライセンス/標準化団体
   * マインドセット
   * プログラマが知るべきxxのこと
-* 🚧 [[Web Developments]]
-  * Web/WebAppの基本
-  * Web Design
-  * Frontend
-  * Backend
-  * Android/iPhone
 * 🚧 [[Developments Environments]]
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * コーディングスタイル
   * GitHub/コードレビュー/PR
   * パッケージングとBuild
+* 🚧 [[Web Developments]]
+  * Web/WebAppの基本
+  * Web Design
+  * Frontend
+  * Backend
+  * Android/iPhone
 * 🚧 [[Developments Process]]
   * 方法論
   * アジャイル開発
