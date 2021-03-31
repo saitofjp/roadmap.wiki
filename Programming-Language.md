@@ -57,6 +57,8 @@ SVGは画像であり画像じゃない。
 
 ## パラダイム
 
+ 関数型プログラミングまで、頑張ろう。
+
 #### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * 構造化プログラミング/構造化定理
