@@ -1,8 +1,8 @@
-## Get started
+## 🐣 Get started
 
 * [[ロードマップのロードマップ]]
 
-## Index
+## 🗺 Roadmap1
 
 * [[Modern 👶 in 2021]]
 * [[学習に大切なこと]]
@@ -13,6 +13,9 @@
 * [[Developments Process]]
 * [[Runtime Environments]]
 * [[Operations]]
+
+## 💼 Roadmp2
+
 * [[Computer Science]]
 * [[Architectures]]
 * [[Requirements]]
