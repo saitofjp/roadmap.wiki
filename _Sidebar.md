@@ -1,4 +1,5 @@
-* [[Home]]
+## Get started
+
 * [[ロードマップのロードマップ]]
 
 ## Index
