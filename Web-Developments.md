@@ -28,8 +28,8 @@
 
 ## Frontend/Backend
 
-[[Frontend]]
-[[Backend]]
+* [[Frontend]]
+* [[Backend]]
 
 ## Android/iPhone
 
