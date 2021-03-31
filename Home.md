@@ -21,8 +21,8 @@
   * 次世代
 * [[Basic Knowledge/Skills/Abilities]]
   * Git
-  * GNU/Linux/SSH
-  * 正規表現/文字コード/日付時刻
+  * GNU/Linux/SSHの基本操作
+  * 正規表現/文字コード/日付時刻/データ表現
   * マインドセット
   * プログラマが知るべきxxのこと
 * [[Web Developments]]
