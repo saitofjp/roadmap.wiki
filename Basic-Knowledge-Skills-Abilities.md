@@ -7,12 +7,61 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
-## Git
+## バージョン管理
 
-* Git
-* SSH/Shell
-* 正規表現/文字コード
-  * 文字参照と実体参照
-* 日付時刻
-* マインドセット
-* プログラマが知るべきxxのこと
+費やす時間が長いので、一回は適切に学ぼう。
+コミットの繋がりって何あたり知ると自由自在に。
+
+* git
+  * 使い方
+  * ブランチとコミットの理解
+  * remote/localeの理解
+  * 分散バージョン管理
+  * commitの構造/改ざんを防ぐ仕組み
+* ブランチモデル
+  * git-flow/github-flow
+
+## シェル/ターミナル
+
+
+* Linux/GNU Toolの基本的な使い方
+  * LPIC
+  * Bash
+  * Vim
+* SSH
+  * 使い方
+  * 公開鍵認証
+  * OpenSSH
+  * ポートフォワーディング
+  * ハンドシェイク
+
+## 正規表現/文字コード/日付時刻
+
+コンピュータアーキテクチャに近い日常
+
+  * 正規表現
+    * そもそも置き換えのツールじゃないことを理解
+  * 文字コード
+    * ASCII
+    * ユニコード/UTF-8
+    * 文字参照と実体参照(HTML)
+  * 日付時刻
+    * Linux Time
+    * UTC
+    * iso8601
+  * プリミティブなデータ型
+   * 浮動小数点と誤差
+
+## マインドセット
+
+個人として、プログラマーの三大美徳を大切にして、チームとしてHRTを大切に。
+じゃないとリーナスおじさんになっちゃうよ。
+
+  * プログラマーの三大美徳
+  * HRT
+  * リーナスおじさん
+
+## プログラマが知るべきxxのこと
+
+分からんのは開いて読みましょう。
+[プログラマが知るべき97のこと](https://xn--97-273ae6a4irb6e2hsoiozc2g4b8082p.com/)
