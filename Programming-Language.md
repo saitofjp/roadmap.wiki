@@ -4,8 +4,8 @@
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) その他の言語
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 概念を理解する
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パラダイムを知る
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 関数型プログラミングを理解する
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
