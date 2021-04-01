@@ -19,8 +19,8 @@
 * Confluence
 * GoogleDrive
 * Slack
-* Wikiの１枚のページ
 * ChangeLog形式
+* これだけは見ておくといい1ページ
 
 ## タスク/issues管理
 
