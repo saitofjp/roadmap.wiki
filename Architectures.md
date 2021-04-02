@@ -18,6 +18,8 @@
 
 The Twelve-Factor App 
 
+https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
+
   * システムアーキテクチャ
 	*  マイクロサービス
 	*  分散トランザクション
