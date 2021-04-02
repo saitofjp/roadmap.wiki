@@ -22,7 +22,7 @@
 * DNS
 * Internet work 名前解決 Webページのリクエスト
 
-## WebAppの基本
+## Web application 基本
 
 * CGIは仕様
 * セッション
