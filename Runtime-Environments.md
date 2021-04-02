@@ -1,6 +1,6 @@
 
 1. [[OSとネットワーク]]
-1. サーバー構築
+1. Linux/サーバー構築
 https://www.slideshare.net/itoyusaku/lv1web
 1. クラウド
 1. コンテナ
