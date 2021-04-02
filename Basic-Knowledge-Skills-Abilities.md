@@ -1,7 +1,7 @@
 
 ## 🗺 Roadmap
 
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) バージョン管理
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Git/バージョン管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) GNU/Linux/SSHの基本操作
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
@@ -12,7 +12,7 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) コンピュータアーキテクチャって勉強不足ですよね 🌱[[Computer Science]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 🌱[[Culture]]
 
-## バージョン管理
+## Git/バージョン管理
 
 費やす時間が長いので、一回は適切に学ぼう。
 コミットの繋がりって何あたり知ると自由自在に動き回れるように。
@@ -22,6 +22,9 @@
   * ブランチとコミットの理解
   * remote/localeの理解
   * commitの構造/改ざんを防ぐ仕組み
+
+
+svnはgitより簡単でめんどいだけ
 
 ## GNU/Linux/SSHの基本操作
 
