@@ -109,3 +109,5 @@ mvvm
 
 [Getter/Setterは悪だ。以上。 \| To Be Decided](https://www.kaitoy.xyz/2015/07/22/getters-setters-evil/)
 [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
+
+kj法
