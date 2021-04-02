@@ -16,9 +16,9 @@
 
 熟知ってリファレンス読み漁るぐらいはしよう。
 
-  * 🚧 [[Java]]
-  * [[Python]]
-  * [[PHP]]
+  * 🚧 🌾 [[Java]]
+  * 🚧 🌾 [[Python]]
+  * 🚧 🌾 [[PHP]]
   * JavaScript With TypeScript
   * Haskell
 
