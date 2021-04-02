@@ -1,3 +1,6 @@
+ソフトウェアが作られても動かす場所が必要です。クラウドによって最も変化のあった分野です。上司にきけばわかりますが、昔のサーバーは1台動いて1台寝てたんだよ。
+
+
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
