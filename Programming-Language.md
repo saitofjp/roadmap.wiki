@@ -20,6 +20,7 @@
   * [[Python]]
   * [[PHP]]
   * JavaScript With TypeScript
+  * Haskell
 
 ## 次世代
 
