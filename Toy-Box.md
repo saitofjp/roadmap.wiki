@@ -48,3 +48,15 @@ Principle of Programing
 
 Java7からJava16までの変遷。
 
+
+マスタリングTCP/IP 入門編 第5版
+Infrastructure as Code
+ポート番号
+コンピュータはなぜ動くのか　知っておきたいハードウエア＆ソフトウエアの基礎知識のレビュー
+
+アジャイルな本
+第６章　オートマトンと正規言語
+計算モデル
+
+Javaによる関数型プログラミング
+Effective
