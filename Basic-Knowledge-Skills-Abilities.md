@@ -1,3 +1,8 @@
+標準的な仕様や道具の使い方を知るというのは、巨人の肩の上に立つことそのものです。
+
+シンプルで分かりやすい設計や開発は、基礎工事がしっかりしている家と同じで、多少の無理な設計でもびくともしない頑丈になり、基礎が無い歪な設計や開発は、歪の上に歪を積み上げていきます。
+
+🤔 OS/ネットワークと基礎的なデータ構造は入れてもいいかも。
 
 ## 🗺 Roadmap
 
@@ -6,10 +11,10 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 正規表現/文字コード/日付時刻/データ表現 気持ちmust
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも理解しておく 🌱[[Runtime Environments]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) データ構造やアルゴリズムも基礎 🌱[[Computer Science]]
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/標準化団体
-* ![Possibility](https://shields.io/badge/-Possibility-informational) OSとかネットワークを掘り下げる 🌱[[Runtime Environments]]
-* ![Possibility](https://shields.io/badge/-Possibility-informational) コンピュータアーキテクチャって勉強不足ですよね 🌱[[Computer Science]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 🌱[[Culture]]
 
 ## Git/バージョン管理
@@ -55,9 +60,10 @@ svnはgitより簡単でめんどいだけ
     * UNIX time
     * UTC
     * iso8601
-  * プリミティブなデータ表現
+  * データ表現
     * データ型の範囲(long/unsigned)
     * 浮動小数点と誤差
+    * Base64
 
 ## ライセンス/OSS/標準化団体
 
