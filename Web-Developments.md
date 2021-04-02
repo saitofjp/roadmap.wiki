@@ -22,7 +22,7 @@
 * DNS
 * Internet work 名前解決 Webページのリクエスト
 
-## Web application 基本
+## Web Application
 
 様々な技術の集合体。明確な仕様が固まってるわけじゃない
 クライアントなんてとくに
@@ -35,14 +35,18 @@
 
 ## Web Design
 
-## Frontend/Backend
+## Frontend
 
-* [[Frontend]]
-  *
-  * 
-* [[Backend]]
-  * サービス間の通信
-  * 負荷分散
+🌾 [[Frontend]]
+*
+* 
+
+## Backend
+
+🌾 [[Backend]]
+
+* サービス間の通信
+* 負荷分散
 
 ## Android/iPhone
 
