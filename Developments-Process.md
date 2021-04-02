@@ -1,3 +1,11 @@
+## 🗺 Roadmap
+
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) sageage
+* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
+
+
 * ウォーターフォールは知識として必要
 * アジャイル開発は、マニュフェスト読むのが一番
 * CI/CD
@@ -37,3 +45,8 @@ xp
 	OSS
 	DevOps
 ```
+
+## 📜 Resources
+
+
+
