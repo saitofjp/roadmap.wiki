@@ -5,6 +5,19 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
+
+## 方法論
+
+## アジャイル開発
+
+## ウォーターフォール
+
+## テスト/デバッグ/リファクタリング
+
+## CI/CD
+
+## Production Readiness
+
 ## a
 
 * ウォーターフォールは知識として必要
