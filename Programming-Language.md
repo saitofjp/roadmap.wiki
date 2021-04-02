@@ -5,8 +5,9 @@
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 一つのプログラミング言語は熟知する
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 概念を理解する
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) パラダイムを知る1
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) その他の言語
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パラダイムを知る
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パラダイムを知る2
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 関数型プログラミングを理解する
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
@@ -56,11 +57,9 @@ SVGは画像であり画像じゃない。
 * マルチスレッド/プロセス
 * 例外/エラー処理
 
-## パラダイム
+## パラダイム ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
  関数型プログラミングまで、頑張ろう。
-
-#### ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
@@ -72,7 +71,7 @@ SVGは画像であり画像じゃない。
     * クロージャ/高階関数
   * 宣言型/命令型プログラミング
 
-#### ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
+## パラダイム  ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
   * イベント駆動プログラミング
   * 並列処理/非同期処理/NIO(Non Blocking IO)
