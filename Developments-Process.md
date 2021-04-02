@@ -1,3 +1,5 @@
+今の時代に、ウォーターフォールを学ぶ必要があるかと思われますが、ソフトウェア開発工程で何が必要かを、私達はこれらいかに軽量（アジャイル）に実現するかが腕の見せ所になります。
+
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
