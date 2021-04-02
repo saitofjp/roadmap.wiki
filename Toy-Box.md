@@ -75,3 +75,7 @@ http://kotas.hatenablog.jp/entry/2012/11/22/000046
 
 ざっくり、Webシステムの発展と最新状況 2021
 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items
+
+
+roadmapのhowtow
+https://www.youtube.com/watch?v=7_LPdttKXPc
