@@ -60,3 +60,5 @@ Infrastructure as Code
 
 Javaによる関数型プログラミング
 Effective
+
+Scala関数型デザイン&プログラミング
