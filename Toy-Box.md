@@ -106,3 +106,5 @@ https://higayasuo.hatenablog.com/entry/20080519/1211183826
 
 dci
 mvvm
+
+[Getter/Setterは悪だ。以上。 \| To Be Decided](https://www.kaitoy.xyz/2015/07/22/getters-setters-evil/)
