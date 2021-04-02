@@ -17,6 +17,11 @@ Packets, Routing
 * マーティンファウラー
 * Rails
 
+
+
+html5rockとなぜぶらうｚはうごくのか
+https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
+
 ## ネットワーク
 
 * ネットワーク・バイト・オーダー
