@@ -31,3 +31,20 @@ Packets, Routing
 
 
 * よくわかる認証と認可 OAuth
+
+
+オブジェクト指向エクササイズ
+
+
+本
+現場で役立つシステム設計の原則
+Clean Architecture
+ドメイン駆動設計 モデリング/実践ガイド
+ドメイン駆動設計入門
+
+Principle of Programing
+
+レガシーコードからの脱却
+
+Java7からJava16までの変遷。
+
