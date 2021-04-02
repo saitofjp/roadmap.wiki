@@ -30,7 +30,8 @@
   * GitHub/コードレビュー/PR
   * パッケージングとBuild
 * 🚧 [[Web Developments]]
-  * Web/WebAppの基本
+  * WWW/HTTP
+  * Web Application 基本
   * Web Design
   * Frontend
   * Backend
