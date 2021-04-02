@@ -79,3 +79,9 @@ https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf?utm_campaign=popular_items&
 
 roadmapのhowtow
 https://www.youtube.com/watch?v=7_LPdttKXPc
+
+
+テスト駆動開発 Kindle版
+リファクタリング 既存のコードを安全に改善する
+レガシーコードからの脱却
+実装パターン
