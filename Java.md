@@ -1,3 +1,6 @@
+http://www.ne.jp/asahi/hishidama/home/tech/java/index.html
+これ見ろ
+
 * Java とは
 * JDK/JRE
 * Javaのバージョン
