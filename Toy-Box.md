@@ -60,6 +60,13 @@ Infrastructure as Code
 
 Javaによる関数型プログラミング
 Effective
-
+javaのロガーが多すぎて訳が解らないので整理してみました
 Scala関数型デザイン&プログラミング
 RESTful Java with JAX-RS
+チームジャーニー（
+
+怖くないgit
+http://kotas.hatenablog.jp/entry/2012/11/22/000046
+
+ざっくり、Webシステムの発展と最新状況 2021
+https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items
