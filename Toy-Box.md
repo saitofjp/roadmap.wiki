@@ -111,3 +111,4 @@ mvvm
 [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
 
 kj法
+Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
