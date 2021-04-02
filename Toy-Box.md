@@ -99,3 +99,4 @@ SRE
 データ匿名化
 
 システムパフォーマンス
+object design
