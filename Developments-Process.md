@@ -5,6 +5,7 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
+## a
 
 * ウォーターフォールは知識として必要
 * アジャイル開発は、マニュフェスト読むのが一番
