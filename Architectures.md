@@ -63,3 +63,5 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 * アナリシスパターン
 * MDA
 * SaaS,XaaS
+
+* [実装パターン ケント・ベック](https://www.amazon.co.jp/dp/4894712873)
