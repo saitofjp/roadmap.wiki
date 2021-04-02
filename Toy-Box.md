@@ -100,3 +100,9 @@ SRE
 
 システムパフォーマンス
 object design
+
+
+https://higayasuo.hatenablog.com/entry/20080519/1211183826
+
+dci
+mvvm
