@@ -112,3 +112,5 @@ mvvm
 
 kj法
 Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
+
+blockchain
