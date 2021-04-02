@@ -1,3 +1,6 @@
+開発者の知らない分野ではなくなります。
+DevOpsというのは、両者の歩み寄りによって成立します。
+
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
