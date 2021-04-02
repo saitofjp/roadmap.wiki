@@ -4,7 +4,6 @@
 
 ## 🗺 Roadmap1
 
-* [[Modern 👶 in 2021]]
 * [[学習に大切なこと]]
 * [[Programming Language]]
 * [[Basic Knowledge/Skills/Abilities]]
@@ -16,6 +15,7 @@
 
 ## 💼 Roadmp2
 
+* [[Modern 👶 in 2021]]
 * [[Computer Science]]
 * [[Architectures]]
 * [[Requirements]]
