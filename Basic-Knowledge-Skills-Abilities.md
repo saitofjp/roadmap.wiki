@@ -90,7 +90,9 @@ svnはgitより簡単でめんどいだけ
 じゃないとリーナスおじさんになっちゃうよ。
 
   * プログラマーの三大美徳
-  * HRT with OMOTENASHI -> 謙虚（Humility）尊敬（Respect）信頼（Trust）
+    * 1.怠慢(Laziness) 2.短気(Impatience) 3.傲慢(Hubris)
+  * HRT with OMOTENASHI
+    * 謙虚（Humility）尊敬（Respect）信頼（Trust）
   * リーナスおじさんと行動規範
 
 ## プログラマが知るべきxxのこと
