@@ -37,8 +37,10 @@
   * Backend
   * Android/iPhone
 * 🚧 [[Quality/Security]]
-  * 品質属性/非機能要件
+  * 品質属性
+  * リーダブルコード
   * セキュリティ
+  * 非機能要件
 * 🚧 [[Developments Process]]
   * 方法論
   * アジャイル開発
