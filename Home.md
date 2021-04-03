@@ -56,6 +56,9 @@
   * 監視
   * 障害対応
   * DevOps/SRE
+* 🚧 [[Non-functional Requirement/Security]]
+  * セキュリティ
+  * 非機能要件
 
 ## 💼 Roadmp2
 
@@ -70,8 +73,6 @@
   * データ構造
   * ラムダ計算
 * 🚧 [[Architectures]]
-  * セキュリティ
-  * 非機能要件
   * Software Architecture
   * Enterprise Architecture
   * System Design
