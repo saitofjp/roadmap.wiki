@@ -25,7 +25,6 @@ https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 ## ネットワーク
 
 * ネットワーク・バイト・オーダー
-* 暗号化
 * 電子メール
 * Telnet
 
@@ -35,25 +34,16 @@ https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 * ペイロード
 
 
-* よくわかる認証と認可 OAuth
-
-
 * オブジェクト指向エクササイズ
 
 
-* 本
 * 現場で役立つシステム設計の原則
 * Clean Architecture
 * ドメイン駆動設計 モデリング/実践ガイド
 * ドメイン駆動設計入門
-
 * Principle of Programing
-
 * レガシーコードからの脱却
-
 * Java7からJava16までの変遷。
-
-
 * マスタリングTCP/IP 入門編 第5版
 * Infrastructure as Code
 * ポート番号
@@ -70,17 +60,9 @@ https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 * RESTful Java with JAX-RS
 * チームジャーニー（
 
-* 怖くないgit
-* http://kotas.hatenablog.jp/entry/2012/11/22/000046
-
-* ざっくり、Webシステムの発展と最新状況 2021
-* https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items
-
-
-* roadmapのhowtow
-* https://www.youtube.com/watch?v=7_LPdttKXPc
-
-
+* 怖くないgit http://kotas.hatenablog.jp/entry/2012/11/22/000046
+* ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items
+* roadmapのhowtow https://www.youtube.com/watch?v=7_LPdttKXPc
 * テスト駆動開発 Kindle版
 * リファクタリング 既存のコードを安全に改善する
 * レガシーコードからの脱却
@@ -96,17 +78,11 @@ https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 * スケーラブル
 * SRE
 * 分散デザインパターン
-* データ匿名化
-
 * システムパフォーマンス
 * object design
-
-
 * https://higayasuo.hatenablog.com/entry/20080519/1211183826
-
 * dci
 * mvvm
-
 * [Getter/Setterは悪だ。以上。 \| To Be Decided](https://www.kaitoy.xyz/2015/07/22/getters-setters-evil/)
 * [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
 
