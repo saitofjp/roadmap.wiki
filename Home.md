@@ -38,8 +38,8 @@
 * 🚧 [[Quality/Security]]
   * リーダブルコード
   * セキュリティ
-  * 品質属性
-  * 非機能要件
+  * 認証/認可
+  * 品質属性/非機能要件
   * SLA/SLO
 * 🚧 [[Developments Process]]
   * 方法論
