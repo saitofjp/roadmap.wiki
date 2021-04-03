@@ -8,27 +8,26 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
-## 📜 Resources
 
-
-
-
-1. [[OSとネットワーク]]
-1. Linux/サーバー構築
-https://www.slideshare.net/itoyusaku/lv1web
-1. クラウド
-1. コンテナ
-1. クラスター
-1. サーバレス
-
+## [[OSとネットワーク]]
 
 [[OSとネットワーク]]
 * OSの機能
 * OSの仕組み
 * ネットワーク
 
+## Linux/サーバー構築
+## クラウド
+## コンテナ
+## クラスター
+## サーバレス
 
-Lv1から始めるWebサービスのインフラ構築
+## 📜 Resources
+
+* [Lv1から始めるWebサービスのインフラ構築](https://www.slideshare.net/itoyusaku/lv1web)
+
+
+
 
 
 ```
