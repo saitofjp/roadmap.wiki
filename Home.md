@@ -72,9 +72,9 @@
 * 🚧 [[Architectures]]
   * セキュリティ
   * 非機能要件
-  * System Design
   * Software Architecture
   * Enterprise Architecture
+  * System Design
   * Development Methodology/Principles 
 * 🚧 [[Requirements]]
   * 要求/要件
