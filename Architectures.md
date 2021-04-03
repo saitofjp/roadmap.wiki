@@ -1,24 +1,31 @@
 たぶんこのページ太ります。
 
-## 
+## セキュリティ
 
 * [[セキュリティ]]
   * 個人情報保護
-* 非機能要件
+
+## 非機能要件
+
+* [[非機能要件]]
 
 
 
-  * セキュリティ
-  * 非機能要件
-  * Developments Principles 
-  * System Design
-  * Software Architecture
-  * Enterprise Software Architecture
-  * Software 開発方法論
+## Software Architecture
 
-## 
+* ソフトウェアパターン
+  * デザインパターン
+* プレゼンテーションアーキテクチャ
+  * MVC/MVVM/MVP
 
-The Twelve-Factor App 
+## Enterprise Software Architecture
+
+* PofEAA
+* アナリシスパターン
+
+## System Design
+
+DBとかリバプロも分散システム
 
 https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
@@ -30,26 +37,16 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 	*  BASE/CAP
         * SOA（サービス指向アーキテクチャ）
 
-  * Software Architecture 
-    * PofEAA
-    *  MVC
-    * アナリシスパターン
-    * デザインパターン
 
-  * Enterprizeアーキテクチャ
+## Development Methodology/Principles
 
-  * Software開発方法論
-    * ドメイン駆動設計
-	* テスト駆動開発
-	* オブジェクト指向設計
+ * The Twelve-Factor App 
+ * ドメイン駆動設計
+ * テスト駆動開発
+ * オブジェクト指向設計
 
 
-
-
-
-
-
-
+ 
 
 
 
