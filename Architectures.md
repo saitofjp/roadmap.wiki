@@ -13,6 +13,7 @@
   * Developments Principles 
   * System Design
   * Software Architecture
+  * Enterprise Software Architecture
   * Software 開発方法論
 
 ## 
@@ -21,7 +22,7 @@ The Twelve-Factor App
 
 https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
-  * システムアーキテクチャ
+  * 分散システムアーキテクチャ
 	*  マイクロサービス
 	*  分散トランザクション
 	* イベント駆動
@@ -34,6 +35,8 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
     *  MVC
     * アナリシスパターン
     * デザインパターン
+
+  * Enterprizeアーキテクチャ
 
   * Software開発方法論
     * ドメイン駆動設計
