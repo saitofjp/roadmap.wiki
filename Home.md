@@ -36,6 +36,9 @@
   * Frontend
   * Backend
   * Android/iPhone
+* 🚧 [[Non-functional Requirement/Security]]
+  * 非機能要件
+  * セキュリティ
 * 🚧 [[Developments Process]]
   * 方法論
   * アジャイル開発
@@ -56,9 +59,6 @@
   * 監視
   * 障害対応
   * DevOps/SRE
-* 🚧 [[Non-functional Requirement/Security]]
-  * セキュリティ
-  * 非機能要件
 
 ## 💼 Roadmp2
 
