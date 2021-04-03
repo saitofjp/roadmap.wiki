@@ -9,6 +9,7 @@
 * [[Basic Knowledge/Skills/Abilities]]
 * [[Developments Environments]]
 * [[Web Developments]]
+* [[Quality/Security]]
 * [[Developments Process]]
 * [[Runtime Environments]]
 * [[Operations]]
