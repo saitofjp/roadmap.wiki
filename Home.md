@@ -36,8 +36,8 @@
   * Frontend
   * Backend
   * Android/iPhone
-* 🚧 [[Non-functional Requirement/Security]]
-  * 非機能要件
+* 🚧 [[Quality/Security]]
+  * 品質属性/非機能要件
   * セキュリティ
 * 🚧 [[Developments Process]]
   * 方法論
