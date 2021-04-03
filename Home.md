@@ -74,9 +74,8 @@
   * 非機能要件
   * System Design
   * Software Architecture
-  * Enterprise Software Architecture
-  * Developments Methodology
-  * Developments Principles 
+  * Enterprise Architecture
+  * Development Methodology/Principles 
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
