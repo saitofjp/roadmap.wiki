@@ -37,9 +37,9 @@
   * Backend
   * Android/iPhone
 * 🚧 [[Quality/Security]]
-  * 品質属性
   * リーダブルコード
   * セキュリティ
+  * 品質属性
   * 非機能要件
   * SLA/SLO
 * 🚧 [[Developments Process]]
