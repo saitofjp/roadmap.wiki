@@ -41,6 +41,7 @@
   * リーダブルコード
   * セキュリティ
   * 非機能要件
+  * SLA/SLO
 * 🚧 [[Developments Process]]
   * 方法論
   * アジャイル開発
