@@ -1,24 +1,30 @@
 
-* オブジェクト指向エクササイズ
+
 * Java7からJava16までの変遷。
 * javaのロガーが多すぎて訳が解らないので整理してみました
-* 怖くないgit http://kotas.hatenablog.jp/entry/2012/11/22/000046
+
+## process
 
 * https://en.wikipedia.org/wiki/Software_development_process
-
 * Selenium
 * kanban
 * lean
 * kj法
 
+## アーキ
 * dci
 * [Getter/Setterは悪だ。以上。 \| To Be Decided](https://www.kaitoy.xyz/2015/07/22/getters-setters-evil/)
 * [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
 * Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
-
-* npm
-
 * crdt
+* https://higayasuo.hatenablog.com/entry/20080519/1211183826
+* オブジェクト指向エクササイズ
+
+## env
+* npm
+* 怖くないgit http://kotas.hatenablog.jp/entry/2012/11/22/000046
+
+## 他
 * 汎用(機)系とは、
 * オフシェア開発
 * ERP
@@ -28,7 +34,6 @@
 * Routing
 * オートマトンと正規言語
 * 計算モデル
-* https://higayasuo.hatenablog.com/entry/20080519/1211183826
 * blockchain
 * ポーリング
 * ペイロード
