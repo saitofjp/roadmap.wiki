@@ -26,6 +26,7 @@
   * Documentation/コミュニケーション Tool
   * タスク/issues管理
   * 開発環境/フレームワーク
+  * プログラミングスタイル/コーディングスタイル
   * GitHub/コードレビュー/PR
   * パッケージングとBuild
 * 🚧 [[Web Developments]]
