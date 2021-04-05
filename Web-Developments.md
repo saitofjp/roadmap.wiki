@@ -22,6 +22,12 @@ HTTP/1は、非常にシンプルな仕様です。ブラウザでインタラ�
 * Webブラウザ
 * DNS
 * Internet work 名前解決 Webページのリクエスト
+* ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
+* roadmapのhowtow https://www.youtube.com/watch?v=7_LPdttKXPc
+* ECMAScript
+html5rockとなぜぶらうｚはうごくのか
+https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
+
 
 ## Web Application
 
