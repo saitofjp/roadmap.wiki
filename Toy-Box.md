@@ -1,44 +1,42 @@
+
 * オブジェクト指向エクササイズ
 * Java7からJava16までの変遷。
 * javaのロガーが多すぎて訳が解らないので整理してみました
-
-* ポート番号
-* 第６章　オートマトンと正規言語
-* 計算モデル
-
 * 怖くないgit http://kotas.hatenablog.jp/entry/2012/11/22/000046
-* ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
-* roadmapのhowtow https://www.youtube.com/watch?v=7_LPdttKXPc
+
+* https://en.wikipedia.org/wiki/Software_development_process
 
 * Selenium
 * kanban
 * lean
-* スケーラブル
-* https://higayasuo.hatenablog.com/entry/20080519/1211183826
+* kj法
+
 * dci
-* mvvm
 * [Getter/Setterは悪だ。以上。 \| To Be Decided](https://www.kaitoy.xyz/2015/07/22/getters-setters-evil/)
 * [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
-* kj法
 * Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
-* blockchain
+
 * npm
+
 * crdt
 * 汎用(機)系とは、
 * オフシェア開発
 * ERP
 * JIT
 * コンピュータグラフィックス
-* Windowsプログラミング
-  * 32api/com/.net/wpf/wsh
 * Packets
 * Routing
+* オートマトンと正規言語
+* 計算モデル
+* https://higayasuo.hatenablog.com/entry/20080519/1211183826
+* blockchain
+* ポーリング
+* ペイロード
+* スケーラブル
+* Windowsプログラミング
+  * 32api/com/.net/wpf/wsh
 
 
-* ECMAScript
-html5rockとなぜぶらうｚはうごくのか
-https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
-* https://en.wikipedia.org/wiki/Software_development_process
 
 
 ## 人物
@@ -51,16 +49,8 @@ https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 
 
 
-## ネットワーク
 
-* ネットワーク・バイト・オーダー
-* 電子メール
-* Telnet
 
-## 色んな用語
-
-* ポーリング
-* ペイロード
 
 
 ## 本
