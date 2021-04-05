@@ -44,8 +44,9 @@
 
 * IntelliJ IDEAとVisual Studio Codeがだいたい人気
 * SDK/フレームワーク/ライブラリの違い
-
-## プログラミングスタイル/コーディングスタイル
+* プログラミングスタイル/コーディングスタイル
+  * コード解析/lint/pep8/findbugs/SonarQube
+  * フォーマッタ/コーディング標準
 
 ## GitHub/コードレビュー/PR
 
