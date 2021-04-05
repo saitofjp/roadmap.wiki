@@ -43,10 +43,10 @@
 ## 開発環境/フレームワーク
 
 * IntelliJ IDEAとVisual Studio Codeがだいたい人気
-* SDK/フレームワーク/ライブラリの違い
 * プログラミングスタイル/コーディングスタイル
   * コード解析/lint/pep8/findbugs/SonarQube
   * フォーマッタ/コーディング標準
+* SDK/フレームワーク/ライブラリの違い
 
 ## GitHub/コードレビュー/PR
 
