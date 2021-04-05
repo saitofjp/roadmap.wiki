@@ -74,7 +74,7 @@ svnはgitより簡単でめんどいだけ
   * BSD/Apache License/MIT
   * ソースコード公開義務とサーバサイド
 * OSS
-  * どうしてOSSを使うのは安全なの？
+  * どうしてOSSの利用は安全なの？
   * コミュニティの話/CONTRIBUTING.md
 * 標準化団体
   * W3C/WHATWG
