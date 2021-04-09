@@ -8,14 +8,6 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱 [[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱 [[Computer Science]]
 
-
-## OSとネットワーク
-
-🌱 [[OSとネットワーク]]
-* OSの機能
-* OSの仕組み
-* ネットワーク
-
 ## Linux/サーバー構築
 ## クラウド
 ## コンテナ
