@@ -10,17 +10,23 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 ## リーダブルコード
+
+とりあえず読め。
+
 ## セキュリティ
 
 個人情報保護
 匿名化
 暗号化
 
+体系的に
+
 ## 認証/認可
 
-OAuth
+OAuth2/OIDC
 
 ## 品質属性/非機能要件
-## SLA/SLO
+
+## SLI/SLA/SLO
 
 ## 📜 Resources
