@@ -1,4 +1,3 @@
-  * 分散システムアーキテクチャ
 	*  マイクロサービス
 	*  分散トランザクション
 	* イベント駆動
@@ -6,6 +5,10 @@
 	*  BASE/CAP
         * SOA（サービス指向アーキテクチャ）
 
-分散データ
-CloudNative
-Batch/Stream Processing
+* 分散データ
+* CloudNative
+* Batch/Stream Processing
+* バックプレッシャー
+* サーキットブレイカ
+
+分散システムのパターンのあれ
