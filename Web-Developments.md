@@ -106,3 +106,4 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * 『RESTful Java with JAX-RS』
 * ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
 * [リソースモデリングパターン](http://rest-pattern.hatenablog.com/)
+* [UI Design patterns](http://ui-patterns.com/patterns)
