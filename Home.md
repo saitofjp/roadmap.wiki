@@ -26,6 +26,7 @@
   * Communication/Documentation
   * タスク/issues管理
   * 開発環境/フレームワーク
+　* テスト/デバッグ/リファクタリング
   * ブランチモデル/コードレビュー/PR
   * パッケージマネージャ/ビルドツール
 * 🚧 [[Web Developments]]
@@ -44,7 +45,7 @@
   * 方法論
   * アジャイル開発
   * ウォーターフォール
-  * テスト/デバッグ/リファクタリング
+  * Test手法
   * CI/CD
   * Production Readiness
 * 🚧 [[Runtime Environments]]
