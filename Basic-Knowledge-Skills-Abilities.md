@@ -108,4 +108,4 @@ svnはgitより簡単でめんどいだけ
 * [怖くないgit](http://kotas.hatenablog.jp/entry/2012/11/22/000046)
 * [正規表現メモ](http://www.kt.rim.or.jp/~kbk/regex/regex.html)
 * [ライセンスの選択を恐れる必要はありません \- Qiita](https://qiita.com/tadsan/items/99d816e78ca429093b75#%E8%A3%9C%E8%B6%B32-%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
-* [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）｜TechRacho（テックラッチョ）〜エンジニアの「？」を「！」に〜｜BPS株式会社](https://techracho.bpsinc.jp/wp-content/uploads/2013/11/refactor.png)
+
