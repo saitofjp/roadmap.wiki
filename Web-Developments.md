@@ -34,7 +34,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTMLの解釈は
 
 
-## Web App Basic
+## Web Application
 
 様々な技術の集合体。明確な仕様が固まってるわけじゃない
 クライアントなんてとくに
@@ -44,11 +44,14 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * セッション
 * Web Formベース
   * フォーム/バリデーション
-* Web Apiベース
-  * Rest/Restful/GraphQL
 * Webセキュリティ
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
   * OWASP
+
+## Web Apis
+
+* Rest/Restful/GraphQL
+* サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
 
 ## Web Design/Direction
 
@@ -76,7 +79,6 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 🌾 [[Backend]]
 * Web+DBアプリケーション
 * セッションと認証/認可
-* サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
 * セキュリティ(ハッシュ/)
 * 分散システム　負荷分散/Cache/Queue/Micorporifle OAS
 
