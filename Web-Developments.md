@@ -77,10 +77,11 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 ## Backend
 
 🌾 [[Backend]]
-* Web+DBアプリケーション
+* Web三層システム/Web+DBアプリケーション
 * セッションと認証/認可
 * セキュリティ(ハッシュ/)
-* 分散システム　負荷分散/Cache/Queue/Micorporifle OAS
+* 分散システム
+  * 負荷分散/Cache/NoSQL/Queue/Micorporifle OAS
 
 ## Android/iPhone
 
@@ -90,8 +91,8 @@ iPhone
 
 ## Resources
 
-* 『RESTful Java with JAX-RS』
 * https://github.com/kamranahmedse/developer-roadmap
+* https://www.youtube.com/watch?v=7_LPdttKXPc roadmapから拝借
+* 『RESTful Java with JAX-RS』
 * ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
-* roadmapのhowtow https://www.youtube.com/watch?v=7_LPdttKXPc
 
