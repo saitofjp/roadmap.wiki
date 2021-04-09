@@ -13,6 +13,9 @@ Production Readinessという言葉を新たに利用してみました、まあ
 
 ## アジャイル開発
 
+* xp
+* アジャイル開発は、マニュフェスト読むのが一番
+
 ## ウォーターフォール
 
 ## テスト
@@ -22,44 +25,23 @@ Production Readinessという言葉を新たに利用してみました、まあ
 
 ## CI/CD
 
+  * Jenkins
+  
 ## Production Readiness
 
+ * 負荷試験 
 
 ## 📜 Resources
 
-
-## a
-
-* ウォーターフォールは知識として必要
-* アジャイル開発は、マニュフェスト読むのが一番
-* CI/CD
-* 本番適用という考え方
-
-## マニュフェストのいきさつ
-
-xp
-
-## 
-
-  * 方法論
-  * アジャイル開発
-    * スクラム
-  * ウォーターフォール
-  * CI/CD
-    * Jenkins
-  * 本番適用
-   * 負荷試験 
 
 
 ## process
 
 * https://en.wikipedia.org/wiki/Software_development_process
-* Selenium
 * kanban
 * lean
 ```
 	
-アジャイル開発
 	スクラム
 	Safe
 ```
