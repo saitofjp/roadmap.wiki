@@ -10,8 +10,8 @@
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パラダイムを知る2
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 関数型プログラミングを理解する
 * ![Possibility](https://shields.io/badge/-Possibility-informational) 次世代系の言語を触る
-* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャをさらに 💼[[Architectures]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 💼[[Computer Science]]
 
 ## プログラミング言語
 
