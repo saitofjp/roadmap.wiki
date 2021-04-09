@@ -12,7 +12,7 @@
 * Selenium
 * kanban
 * lean
-* kj法
+
 
 ## アーキ
 * dci
@@ -41,7 +41,7 @@
 * スケーラブル
 * Windowsプログラミング
   * 32api/com/.net/wpf/wsh
-
+* kj法
 
 
 
