@@ -48,7 +48,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
   * OWASP
 
-## Web Apis
+## Web API/Rest
 
 * Rest/Restful/GraphQL
 * 栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
