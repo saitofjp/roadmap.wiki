@@ -25,7 +25,6 @@
   * ブランチとコミットの理解
   * remote/localeの理解
   * commitの構造/改ざんを防ぐ仕組み
-  * merge/rebase
 
 svnはgitより簡単でめんどいだけ
 
