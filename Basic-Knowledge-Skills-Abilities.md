@@ -2,8 +2,6 @@
 
 シンプルで分かりやすいシステムは、基礎工事がしっかりしている家と同じで、多少の外圧程度ではびくともしないほど頑丈になり、基礎が無い歪なシステムは、歪を取り繕うために歪を積み上げていきます。
 
-🤔 OS/ネットワークと基礎的なデータ構造は入れてもいいかも。
-
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Git/バージョン管理
@@ -11,7 +9,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 正規表現/文字コード/日付時刻/データ表現 気持ちmust
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも理解しておく 🌱[[Runtime Environments]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも基礎 🌱[[OS/Networking]]
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) データ構造やアルゴリズムも基礎 🌱[[Computer Science]]
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/標準化団体
