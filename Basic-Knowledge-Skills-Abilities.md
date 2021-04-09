@@ -101,5 +101,6 @@ svnはgitより簡単でめんどいだけ
 
 ## 📜 Resources
 
+* [怖くないgit](http://kotas.hatenablog.jp/entry/2012/11/22/000046)
 * [正規表現メモ](http://www.kt.rim.or.jp/~kbk/regex/regex.html)
 
