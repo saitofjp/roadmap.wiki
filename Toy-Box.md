@@ -58,7 +58,6 @@
 * Clean Architecture
 * ドメイン駆動設計 モデリング/実践ガイド
 * ドメイン駆動設計入門
-* Principle of Programing
 * レガシーコードからの脱却
 * マスタリングTCP/IP 入門編 第5版
 * Infrastructure as Code
