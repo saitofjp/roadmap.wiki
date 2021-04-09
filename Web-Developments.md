@@ -65,18 +65,20 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTML/CSS
 * ECMAScript/JavaScript/Typescript
 * DOM/Ajax/HTML5
-* SPA
-* ビルドエコシステム
+* SPA/ViewFreamwork
+* ビルドツール
 * Node.js/NPM
 * PWA
+* Next Web/WebComponets
 
 ## Backend
 
 🌾 [[Backend]]
+* Web+DBアプリケーション
+* セッションと認証/認可
 * サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
-* 負荷分散
 * セキュリティ(ハッシュ/)
-* 分散システム Caache/Queue/Micorporifle OAS
+* 分散システム　負荷分散/Cache/Queue/Micorporifle OAS
 
 ## Android/iPhone
 
