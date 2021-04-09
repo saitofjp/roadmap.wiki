@@ -62,6 +62,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * UI/UX
 * Web Direction
   * 情報設計/サイトマップ/ワイヤーフレーム
+  * [［図解］Webサイト構築プロジェクト・ワークフロー ](https://xtech.nikkei.com/it/article/COLUMN/20090612/331860/)
 
 ## Frontend
 
@@ -106,8 +107,5 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * 『RESTful Java with JAX-RS』
 * ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
 * [リソースモデリングパターン](http://rest-pattern.hatenablog.com/)
-
-#### Web Design/Direction
 * [UI Design patterns](http://ui-patterns.com/patterns)
 * [色彩センスのいらない配色講座](https://www.slideshare.net/marippe/ss-9003317)
-* [［図解］Webサイト構築プロジェクト・ワークフロー ](https://xtech.nikkei.com/it/article/COLUMN/20090612/331860/)
