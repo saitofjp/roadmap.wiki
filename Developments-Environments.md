@@ -12,6 +12,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー/PR
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) フレームワーク/ライブラリ
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) デバッグ/リファクタリング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パッケージマネージャとビルドツール
 * ![Possibility](https://shields.io/badge/-Possibility-informational) アプリケーション基盤を作るには 🌱[[Architectures]]
 
@@ -108,9 +109,17 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
   * 横断的機能
   * 8:2の法則
 
-## デバッグ/リファクタリング
+## テスト/デバッグ/リファクタリング
 
-* 後で移動してくる
+* テスト色々
+  * UNIT
+  * IT
+  * E2E
+  * モック
+* デバッグ色々
+  * Plintln
+  * ブレイクポイント
+* リファクタリング 本をよんでおけ
 
 ## ブランチモデル/コードレビュー/PR
 
