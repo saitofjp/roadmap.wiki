@@ -175,5 +175,5 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 ## 📜 Resources
 
 * [nohello](https://sbmueller.github.io/nohello/)
-* [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）](https://techracho.bpsinc.jp/wp-content/uploads/2013/11/refactor.png)
+* [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）](https://techracho.bpsinc.jp/hachi8833/2021_01_07/14738)
 * [Git チームワークフロー: マージ \(merge\)、それともリベース \(rebase\) ? \- Atlassian Japan 公式ブログ \| アトラシアン株式会社](https://www.atlassian.com/ja/blog/author/npaolucci)
