@@ -74,6 +74,7 @@ svnはgitより簡単でめんどいだけ
 * OSS
   * どうしてOSSの利用は安全なの？
   * コミュニティの話/CONTRIBUTING.md
+  * UNIX思想とUNIX哲学
 * 標準化団体
   * W3C/WHATWG
   * ISO/JIS/ANSI/IEEE
