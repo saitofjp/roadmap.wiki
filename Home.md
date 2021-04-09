@@ -32,8 +32,7 @@
   * WWW/HTTP
   * Web Application
   * Web Design/Direction
-  * Frontend
-  * Backend
+  * Frontend/Backend
   * Android/iPhone
 * 🚧 [[Quality/Security]]
   * リーダブルコード
