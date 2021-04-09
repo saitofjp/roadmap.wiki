@@ -80,14 +80,14 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * Web三層システム/Web+DBアプリケーション
 * セッションと認証/認可
 * セキュリティ(ハッシュ/)
-* 分散システム
-  * 負荷分散/Cache/NoSQL/Queue/Micorporifle OAS
+* 負荷分散/分散システム
+  * Cache/NoSQL/Queue/Micorporifle OAS
 
 ## Android/iPhone
 
-Android
-iPhone
-クロス
+* Android
+* iPhone
+* クロスプラットフォーム
 
 ## Resources
 
