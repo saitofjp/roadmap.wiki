@@ -9,11 +9,11 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) マインドセット もmustな時代
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ライセンス NO MORE 映画泥棒
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 正規表現/文字コード/日付時刻/データ表現 気持ちmust
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも基礎 🌱[[OS/Networking]]
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) データ構造やアルゴリズムも基礎 🌱[[Computer Science]]
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) プログラマが知るべきxxのこと
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSS/標準化団体
-* ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 🌱[[Culture]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも基礎 💼[[OS/Networking]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) データ構造やアルゴリズムも基礎 💼[[Computer Science]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) むしろおじさんに大事 💼[[Culture]]
 
 ## Git/バージョン管理
 
