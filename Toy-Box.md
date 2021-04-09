@@ -6,12 +6,7 @@
 * 割れ窓理論
 * 見積もりのスコープ
 
-## process
 
-* https://en.wikipedia.org/wiki/Software_development_process
-* Selenium
-* kanban
-* lean
 
 
 ## アーキ
