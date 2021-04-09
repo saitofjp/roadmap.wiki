@@ -29,7 +29,7 @@
   * テスト/デバッグ/リファクタリング
   * ブランチモデル/コードレビュー/PR
   * パッケージマネージャ/ビルドツール
-* 🚧 [[Web Developments]]
+* ⛏️ [[Web Developments]]
   * WWW/HTTP
   * Web Application
   * Web API/Rest
