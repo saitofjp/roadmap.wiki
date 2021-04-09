@@ -40,9 +40,13 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 * CGIは仕様
 * セッション
-* クッキー/secure
-* フォーム/バリデーション
-
+* クッキー
+* Web Formベース
+  * フォーム/バリデーション
+* Web Apiベース
+  * Rest/Restful/GraphQL
+* Webセキュリティ
+  * CORS/XSS/CRF
 
 ## Web Design/Direction
 
@@ -52,10 +56,6 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * レスポンシブ/SEO/Webアクセシビリティ
 * UI/UX
 * Web Direction
-
-## WebApi
-
-* Rest/Restful/GraphQL
 
 ## Frontend
 
