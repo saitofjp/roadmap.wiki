@@ -22,4 +22,6 @@ JavaEE
 * rxjava
 * akka
 
+* Java7からJava16までの変遷。
+* javaのロガーが多すぎて訳が解らないので整理してみました
 	
