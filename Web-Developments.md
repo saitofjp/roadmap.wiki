@@ -43,7 +43,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * フォーム/バリデーション
 
 
-## Web Design
+## Web Design/Direction
+
 
 ## Frontend
 
