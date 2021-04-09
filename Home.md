@@ -73,7 +73,7 @@
   * アルゴリズム/計算量
   * データ構造
   * ラムダ計算
-* 🚧 [[OS/Network]]
+* 🚧 [[OS/Networking]]
   * OSの機能
   * コンピュータネットワーク
 * 🚧 [[Architectures]]
