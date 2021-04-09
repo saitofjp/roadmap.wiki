@@ -26,8 +26,8 @@
   * Communication/Documentation
   * タスク/issues管理
   * 開発環境/フレームワーク
-  * GitHub/コードレビュー/PR
-  * パッケージングとBuild
+  * ブランチモデル/コードレビュー/PR
+  * パッケージマネージャ/Build Tool
 * 🚧 [[Web Developments]]
   * WWW/HTTP
   * Web Application 基本
