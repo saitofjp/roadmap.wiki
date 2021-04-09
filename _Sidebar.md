@@ -18,6 +18,7 @@
 
 * [[Modern 👶 in 2021]]
 * [[Computer Science]]
+* [[OS/Networking]]
 * [[Architectures]]
 * [[Requirements]]
 * [[Project/Product Management]]
