@@ -10,9 +10,9 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) タスク/Issues管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー/PR
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) テスト/デバッグ/リファクタリング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) フレームワーク/ライブラリ
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) デバッグ/リファクタリング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パッケージマネージャとビルドツール
 * ![Possibility](https://shields.io/badge/-Possibility-informational) アプリケーション基盤を作るには 🌱[[Architectures]]
 
@@ -144,6 +144,7 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
   * git-flow/github-flow
   * Semntic Versinong
   * コンフリクト解消
+  * merge or rebase or squash merge
 * コードレビュー
   * レビュアーとレビュィーの受け取り方の違い
   * mustとgood
@@ -175,3 +176,4 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 
 * [nohello](https://sbmueller.github.io/nohello/)
 * [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）｜TechRacho（テックラッチョ）〜エンジニアの「？」を「！」に〜｜BPS株式会社](https://techracho.bpsinc.jp/wp-content/uploads/2013/11/refactor.png)
+* [Git チームワークフロー: マージ \(merge\)、それともリベース \(rebase\) ? \- Atlassian Japan 公式ブログ \| アトラシアン株式会社](https://www.atlassian.com/ja/blog/author/npaolucci)
