@@ -21,6 +21,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTP Messagesの構造
   * HTTP サーバー/apache/nginx
+  * HTTPS/SSL/TLS
 * Internet
   * DNS
   * How the Internet Works
@@ -47,6 +48,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * Rest/Restful/GraphQL
 * Webセキュリティ
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
+  * OWASP
 
 ## Web Design/Direction
 
@@ -71,10 +73,10 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 ## Backend
 
 🌾 [[Backend]]
-* サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRpx/GraphQL)
-* gRPC
+* サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
 * 負荷分散
-* Micorporifle OAS
+* セキュリティ(ハッシュ/)
+* 分散システム Caache/Queue/Micorporifle OAS
 
 ## Android/iPhone
 
