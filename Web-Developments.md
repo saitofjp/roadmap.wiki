@@ -22,10 +22,14 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * HTTP Messagesの構造
 * Internet
   * DNS
-  * Internet work
-* Webブラウザ
-  * のリクエスト
+  * How the Internet Works
 
+## Webブラウザはどう動くのか
+
+[How Browsers Work: Behind the scenes of modern web browsers \- HTML5 Rocks](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+* 名前解決はいつ？
+* CSS/JS/Imageの取得は?
+* HTMLの解釈は
 
 
 ## Web Application
