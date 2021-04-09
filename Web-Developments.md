@@ -20,6 +20,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTTP
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTP Messagesの構造
+  * HTTP サーバー/apache
 * Internet
   * DNS
   * How the Internet Works
@@ -32,7 +33,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTMLの解釈は
 
 
-## Web Application
+## Web App Basic
 
 様々な技術の集合体。明確な仕様が固まってるわけじゃない
 クライアントなんてとくに
@@ -45,17 +46,31 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## Web Design/Direction
 
+* Web Dseign三大要素
+  * レイアウト(と配置)/タイポグラフィ/Color
+* サイトマップ/ワイヤーフレーム
+* レスポンシブ/SEO/Webアクセシビリティ
+* UI/UX
+* Web Direction
+
+## WebApi
+
+* Rest/Restful/GraphQL
 
 ## Frontend
 
 🌾 [[Frontend]]
-*
-* 
+* HTML/CSS
+* ECMAScript/JavaScript/Typescript
+* DOM/Ajax/HTML5
+* SPA
+* ビルドエコシステム
+* Node.js/NPM
+* PWA/CORS
 
 ## Backend
 
 🌾 [[Backend]]
-
 * サービス間の通信
 * 負荷分散
 
@@ -63,28 +78,16 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## 他
 
-ネットワークの基本
-* XML-RPC
 
-* 	HTTP1.1
-* 	HTTP2
-* 	Apache
 * 	nginx
 * 	Tomcat
 * 	Jax-RS/サーブレット
-* 	GraphQL
+* XML-RPC
 * 	gRPC
 * 	python/goサーバー
-* 	Rest/Restful
 * 	OAS
 * 『RESTful Java with JAX-RS』
-* HTML5
-* CORS
-* PWA
 * https://github.com/kamranahmedse/developer-roadmap
-* サービス間の通信
 * ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
 * roadmapのhowtow https://www.youtube.com/watch?v=7_LPdttKXPc
-* ECMAScript
-html5rockとなぜぶらうｚはうごくのか
-https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
+
