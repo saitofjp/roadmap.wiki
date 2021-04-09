@@ -45,7 +45,7 @@
   * 方法論
   * アジャイル開発
   * ウォーターフォール
-  * Test手法
+  * テストプロセス
   * CI/CD
   * Production Readiness
 * 🚧 [[Runtime Environments]]
