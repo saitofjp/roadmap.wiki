@@ -86,4 +86,4 @@ SVGは画像であり画像じゃない。
 ## 📜 Resources
 
 * [新人プログラマに知っておいてもらいたい人類がオブジェクト指向を手に入れるまでの軌跡 \- Qiita](https://qiita.com/hirokidaichi/items/591ad96ab12938878fe1)
-* あとなんか
+* [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
