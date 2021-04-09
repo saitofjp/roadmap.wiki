@@ -83,6 +83,7 @@ SVGは画像であり画像じゃない。
     * 型システム/型推論
   * Windowsプログラミング
 
-## 📜 Resources
+## 🚧 📜 Resources
 
 * [新人プログラマに知っておいてもらいたい人類がオブジェクト指向を手に入れるまでの軌跡 \- Qiita](https://qiita.com/hirokidaichi/items/591ad96ab12938878fe1)
+* あとなんか
