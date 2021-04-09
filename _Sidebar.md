@@ -20,6 +20,7 @@
 * [[Computer Science]]
 * [[OS/Networking]]
 * [[Architectures]]
+* [[Distributed Systems]]
 * [[Requirements]]
 * [[Project/Product Management]]
 * [[Culture]]
