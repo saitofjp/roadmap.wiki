@@ -30,8 +30,8 @@
   * パッケージマネージャ/Build Tool
 * 🚧 [[Web Developments]]
   * WWW/HTTP
-  * Web Application 基本
-  * Web Design
+  * Web App基本
+  * Web Design/Direction
   * Frontend
   * Backend
   * Android/iPhone
