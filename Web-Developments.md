@@ -46,7 +46,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * Web Apiベース
   * Rest/Restful/GraphQL
 * Webセキュリティ
-  * CORS/XSS/CRF
+  * Same-origin policy/Content Security Policy/CORS/XSS/CRF
 
 ## Web Design/Direction
 
