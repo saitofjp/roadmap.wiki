@@ -23,7 +23,7 @@
   * マインドセット
   * プログラマが知るべきxxのこと
 * 🚧 [[Developments Environments]]
-  * Documentation/コミュニケーション Tool
+  * Communication/Documentation
   * タスク/issues管理
   * 開発環境/フレームワーク
   * GitHub/コードレビュー/PR
