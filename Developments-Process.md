@@ -44,7 +44,12 @@ xp
    * 負荷試験 
 
 
+## process
 
+* https://en.wikipedia.org/wiki/Software_development_process
+* Selenium
+* kanban
+* lean
 ```
 テスト	
 	ユニットテスト
