@@ -14,14 +14,18 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 ## WWW/HTTP
 
 * WWWW
+  * URI
+  * Mime
+  * Semantic Web/Web2.0
 * HTTP
+  * HTTP/1.1 HTTP/2 WebSocket
   * HTTP Messagesの構造
-* URI
-* Semantic Web/Web2.0
-* MIME
+* Internet
+  * DNS
+  * Internet work
 * Webブラウザ
-* DNS
-* Internet work 名前解決 Webページのリクエスト
+  * のリクエスト
+
 
 
 ## Web Application
