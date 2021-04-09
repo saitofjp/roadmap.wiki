@@ -27,7 +27,7 @@
   * タスク/issues管理
   * 開発環境/フレームワーク
   * ブランチモデル/コードレビュー/PR
-  * パッケージマネージャ/Build Tool
+  * パッケージマネージャ/ビルドツール
 * 🚧 [[Web Developments]]
   * WWW/HTTP
   * Web Application
