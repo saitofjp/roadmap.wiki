@@ -76,6 +76,10 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## Android/iPhone
 
+Android
+iPhone
+クロス
+
 ## 他
 
 
