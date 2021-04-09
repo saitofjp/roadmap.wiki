@@ -32,6 +32,7 @@
 * 🚧 [[Web Developments]]
   * WWW/HTTP
   * Web Application
+  * Web API/Rest
   * Web Design/Direction
   * Frontend/Backend
   * Android/iPhone
