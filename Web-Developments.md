@@ -70,9 +70,11 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * DOM/Ajax/HTML5
 * SPA/ViewFreamwork
 * ビルドツール
-* Node.js/NPM
-* PWA
-* Next Web/WebComponets
+  * Node.js/NPM
+* Next/Aarch
+  * JIT
+  * PWA
+  * WebComponets
 
 ## Backend
 
@@ -86,8 +88,14 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 ## Android/iPhone
 
 * Android
+  * 基本/JVM
+  * Activity/Fragments
+  * Android Compornents
 * iPhone
+  * 
 * クロスプラットフォーム
+  * ReactNative
+  * XMAIN
 
 ## Resources
 
