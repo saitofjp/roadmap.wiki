@@ -51,7 +51,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 ## Web Apis
 
 * Rest/Restful/GraphQL
-* サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
+* 栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
+  * [WebAPIのこれまでとこれから](https://www.slideshare.net/yohei/webapi-36871915)
 
 ## Web Design/Direction
 
