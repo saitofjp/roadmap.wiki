@@ -173,3 +173,4 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 ## 📜 Resources
 
 * [nohello](https://sbmueller.github.io/nohello/)
+* [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）｜TechRacho（テックラッチョ）〜エンジニアの「？」を「！」に〜｜BPS株式会社](https://techracho.bpsinc.jp/wp-content/uploads/2013/11/refactor.png)
