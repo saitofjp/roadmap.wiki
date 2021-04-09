@@ -70,18 +70,17 @@
   * 暗号
   * コンピュータアーキテクチャ/History
   * プログラムはなぜ動くのか
-  * ネットワーク2
   * アルゴリズム/計算量
   * データ構造
   * ラムダ計算
+* 🚧 [[OS/Network]]
+  * OSの機能
+  * コンピュータネットワーク
 * 🚧 [[Architectures]]
   * Software Architecture
   * Enterprise Architecture
   * System Design
   * Development Methodology/Principles 
-* 🚧 [[OS/Network]]
-  * OSの機能
-  * コンピュータネットワーク
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
