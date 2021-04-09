@@ -8,11 +8,12 @@
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Communication
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) タスク/Issues管理
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境/フレームワーク
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー/PR
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) フレームワーク/ライブラリ
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パッケージマネージャとビルドツール
-* ![Possibility](https://shields.io/badge/-Possibility-informational) フレームワークを作れるように 🌱[[Architectures]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) アプリケーション基盤を作るには 🌱[[Architectures]]
 
 ## Communication
 
@@ -76,7 +77,7 @@
   * リンクする
   * 参照回数が高いものはドキュメント化
 
-## 開発環境/コーディングスタイル/フレームワーク
+## 開発環境/コーディングスタイル/
 
 硬すぎる開発環境は、不便で。柔らかすぎる開発環境は、品質がカオスで。開発者のモチベーションを奪います。
 
@@ -88,8 +89,22 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 * プログラミングスタイル/コーディングスタイル
   * コード解析/lint/pep8/findbugs/SonarQube
   * フォーマッタ/コーディング標準
-* フレームワーク
+
+## フレームワーク/ライブラリ
+
+今日のソフトウェア開発で、アプリケーションフレームワークを利用しないことはほぼ無いでしょう。
+
+フレームワークは、そのまま使うことは少なく、プロジェクト環境に合わせ共通機能等を拡張したアプリケーション基盤として、独自のフレームワークを構築することが普通です。全くしてないプロジェクトと、独自がめちゃくちゃ多いプロジェクトは、だいたい品質がやばい。
+
+フレームワークを熟知してる/アプリケーション基盤を準備出来るエンジニアはだいたい能力が高く重視されます。というか面談でだいたいきくわ。
+
+* フレームワーク代表的なの知っておく
+* 違い
   * SDK/フレームワーク/ライブラリの違い
+* アプリケーション基盤として必要なモノ
+  * コンフィグレーション
+  * 共通機能
+  * 横断的機能
   * 8:2の法則
 
 ## ブランチモデル/コードレビュー/PR
