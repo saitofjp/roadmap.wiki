@@ -82,7 +82,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 🌾 [[Backend]]
 * Web三層システム/Web+DBアプリケーション
 * Web MVC/Web Framework
-* セッションと認証/認可
+* セッションと認証/認可 非公開URL/ワンタイムURL
 * セキュリティ(ハッシュ/)
 * 負荷分散/分散システム
   * Cache/NoSQL/Queue/Micorporifle OAS
@@ -107,3 +107,4 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
 * [リソースモデリングパターン](http://rest-pattern.hatenablog.com/)
 * [UI Design patterns](http://ui-patterns.com/patterns)
+* [色彩センスのいらない配色講座](https://www.slideshare.net/marippe/ss-9003317)
