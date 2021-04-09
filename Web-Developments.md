@@ -20,7 +20,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTTP
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTP Messagesの構造
-  * HTTP サーバー/apache
+  * HTTP サーバー/apache/nginx
 * Internet
   * DNS
   * How the Internet Works
@@ -66,13 +66,15 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * SPA
 * ビルドエコシステム
 * Node.js/NPM
-* PWA/CORS
+* PWA
 
 ## Backend
 
 🌾 [[Backend]]
-* サービス間の通信
+* サービス間の通信栄枯盛衰(SOAP/XML-RPC/REST/gRpx/GraphQL)
+* gRPC
 * 負荷分散
+* Micorporifle OAS
 
 ## Android/iPhone
 
@@ -80,16 +82,8 @@ Android
 iPhone
 クロス
 
-## 他
+## Resources
 
-
-* 	nginx
-* 	Tomcat
-* 	Jax-RS/サーブレット
-* XML-RPC
-* 	gRPC
-* 	python/goサーバー
-* 	OAS
 * 『RESTful Java with JAX-RS』
 * https://github.com/kamranahmedse/developer-roadmap
 * ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
