@@ -21,6 +21,10 @@ Production Readinessという言葉を新たに利用してみました、まあ
 
 ## Production Readiness
 
+
+## 📜 Resources
+
+
 ## a
 
 * ウォーターフォールは知識として必要
@@ -67,8 +71,6 @@ xp
 	OSS
 	DevOps
 ```
-
-## 📜 Resources
 
 
 
