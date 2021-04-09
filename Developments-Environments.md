@@ -128,6 +128,7 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 　* コードのにおい
   * 技術的負債
   * 凝集度
+  * Fat Controller / Fat model
   * さらに詳しく 💼[[Architectures]]
   * 本をよんでおけ
 
