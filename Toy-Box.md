@@ -1,26 +1,26 @@
 
 
 * ドッグフーディング
-* 見積もりのスコープ
 * HATEOS
 
 
 ## アーキ
 * dci
 * crdt
-
 * Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
 * https://higayasuo.hatenablog.com/entry/20080519/1211183826
 * オブジェクト指向エクササイズ
 * 技術的負債
-* コードの臭い
 * 凝集度
 * ポーリング
+* スケーラブル
 
+## ビジネス
+* オフシェア開発
+* 汎用(機)系とは、
+* 見積もりのスコープ
 
 ## 他
-* 汎用(機)系とは、
-* オフシェア開発
 * ERP
 * JIT
 * コンピュータグラフィックス
@@ -28,7 +28,6 @@
 * 計算モデル
 * blockchain
 * ペイロード
-* スケーラブル
 * Windowsプログラミング
   * 32api/com/.net/wpf/wsh
 * kj法
@@ -37,7 +36,6 @@
 
 * Packets
 * Routing
-
 
 ## 人物
 
@@ -64,21 +62,22 @@
 * Infrastructure as Code
 * コンピュータはなぜ動くのか　知っておきたいハードウエア＆ソフトウエアの基礎知識のレビュー
 * アジャイルな本
-* Javaによる関数型プログラミング
 * Effective
-* Scala関数型デザイン&プログラミング
 * RESTful Java with JAX-RS
 * チームジャーニー（
 * テスト駆動開発 Kindle版
-* リファクタリング 既存のコードを安全に改善する
 * レガシーコードからの脱却
 * 実装パターン
-* Webを支える技術
 * ユースケース駆動
 * オブジェクトデザイン
 * アジャイルソフトウェ要求
-* リーダブルコード
 * SRE
 * 分散デザインパターン
 * システムパフォーマンス
 * object design
+
+* リファクタリング 既存のコードを安全に改善する
+* Webを支える技術
+* リーダブルコード
+* Javaによる関数型プログラミング
+* Scala関数型デザイン&プログラミング
