@@ -13,19 +13,10 @@
 * PofEAA
 * アナリシスパターン
 
-## (Distributed) System Design
+##  System Design
 
-DBとかリバプロも分散システム
 
 https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
-
-  * 分散システムアーキテクチャ
-	*  マイクロサービス
-	*  分散トランザクション
-	* イベント駆動
-	*  CQRS/イベントソーシング
-	*  BASE/CAP
-        * SOA（サービス指向アーキテクチャ）
 
 
 ## Development Methodology/Principles
