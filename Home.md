@@ -83,9 +83,9 @@
   * System Design
   * Development Methodology/Principles 
 * 🚧 [[Distributed Systems]]
-  * Stream Platform
   * Microservices
   * CloudNative 
+  * Batch/Stream Processing
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
@@ -113,7 +113,7 @@
   * テーブル設計
 * 🚧 [[Data Analysis]]
   * Machine Learning
-  * Batch/Stream Processing
+  * DWH / Data Lake
   * Image processing
 * 🚧 [[IT/Business]]
   * IOT
