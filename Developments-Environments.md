@@ -6,8 +6,12 @@
 
 ## 🗺 Roadmap
 
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) sageage
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Communication
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) タスク/Issues管理
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境/フレームワーク
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー/PR
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パッケージマネージャとビルドツール
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
