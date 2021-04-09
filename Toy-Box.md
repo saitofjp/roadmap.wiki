@@ -23,9 +23,7 @@
 * https://higayasuo.hatenablog.com/entry/20080519/1211183826
 * オブジェクト指向エクササイズ
 
-## env
-* npm
-* 怖くないgit http://kotas.hatenablog.jp/entry/2012/11/22/000046
+
 
 ## 他
 * 汎用(機)系とは、
