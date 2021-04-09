@@ -82,6 +82,10 @@
   * Enterprise Architecture
   * System Design
   * Development Methodology/Principles 
+* 🚧 [[Distributed Systems]]
+  * Stream Platform
+  * Microservices
+  * CloudNative 
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
