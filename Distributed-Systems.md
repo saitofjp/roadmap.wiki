@@ -5,3 +5,7 @@
 	*  CQRS/イベントソーシング
 	*  BASE/CAP
         * SOA（サービス指向アーキテクチャ）
+
+分散データ
+CloudNative
+Batch/Stream Processing
