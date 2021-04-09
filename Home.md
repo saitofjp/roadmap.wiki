@@ -83,7 +83,7 @@
   * System Design
   * Development Methodology/Principles 
 * 🚧 [[Distributed Systems]]
-  * Microservices
+  * Microservices/SOA
   * CloudNative 
   * Batch/Stream Processing
 * 🚧 [[Requirements]]
