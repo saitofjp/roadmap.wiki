@@ -49,7 +49,6 @@
   * CI/CD
   * Production Readiness
 * 🚧 [[Runtime Environments]]
-  * OSとネットワーク
   * Linux/サーバー構築
   * コンテナ
   * クラスター
@@ -80,6 +79,9 @@
   * Enterprise Architecture
   * System Design
   * Development Methodology/Principles 
+* 🚧 [[OS/Network]]
+  * OSの機能
+  * コンピュータネットワーク
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
