@@ -118,7 +118,7 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 * テスト色々
   * Unit Test
   * IT / Compornet Test
-  * E2E
+  * E2E / Selenium
   * モック/Sutb
 * デバッグ色々
   * Plint
