@@ -42,7 +42,7 @@
   * 認証/認可
   * 品質属性/非機能要件
   * SLA/SLO
-* 🚧 [[Developments Process]]
+* 🚧 [[Development Process]]
   * 方法論
   * アジャイル開発
   * ウォーターフォール
