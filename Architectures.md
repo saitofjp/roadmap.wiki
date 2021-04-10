@@ -39,8 +39,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 ## toy box
 
 * アスペクト志向
-* バックプレッシャー
-* サーキットブレイカー
+
 * プレゼンテーションパターン MVM
 * アナリシスパターン
 * MDA
