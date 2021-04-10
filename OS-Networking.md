@@ -20,8 +20,7 @@ BIOS/ブートローダ
 
 OSI/LAN/WAN
 イーサネットとTCP/IP
-名前解決
-Webページのリクエスト
+DNS 詳細 名前解決
 WANのアクセス回線
 Windowsネットワーク
 
