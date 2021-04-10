@@ -9,9 +9,18 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱 [[Computer Science]]
 
 ## Linux/サーバー構築
-## クラウド
+## 冗⻑化/クラスタ
+
+* ⼆重化
+* 冗⻑化
+  * ホットスタンバイとコールドスタンバイ
+* クラスタ
+  * HTクラスタ
+  * スケーラブルなクラスタ 
+
 ## コンテナ
-## クラスター
+## コンテナオーケストレーション
+## クラウド
 ## サーバレス
 
 ## 📜 Resources
