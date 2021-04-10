@@ -18,8 +18,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * Mime
   * Semantic Web/Web2.0
 * HTTP
-  * HTTP/1.1 HTTP/2 WebSocket
   * HTTP Messagesの構造
+  　* HTTPは、非常にシンプルなテキストプロトコル
+  * HTTP/1.1 HTTP/2 WebSocket
   * HTTP サーバー/apache/nginx
   * HTTPS/SSL/TLS
 * Internet
@@ -39,11 +40,13 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 様々な技術の集合体。明確な仕様が固まってるわけじゃない
 クライアントなんてとくに
 
-* CGIは仕様
+* 仕様としてのCGI
 * クッキー
   * セッション
-* Web Formベース
+* Web Formベースのアプリ
   * フォーム/バリデーション
+  * multipart/form-data 
+  * submitとブラウザバック
 * Webセキュリティ
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
   * OWASP
@@ -70,10 +73,10 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTML/CSS
 * ECMAScript/JavaScript/Typescript
 * DOM/Ajax/HTML5
-* SPA/ViewFreamwork
+* SPA/View lib
 * ビルドツール
   * Node.js/NPM
-* Next/Aarch
+* Next
   * JIT
   * PWA
   * WebComponets
