@@ -22,7 +22,7 @@
   * OSS/ライセンス/標準化団体
   * マインドセット
   * プログラマが知るべきxxのこと
-* [[Developments Environments]]
+* [[Development Environments]]
   * Communication/Documentation
   * タスク/issues管理
   * 開発環境/フレームワーク
