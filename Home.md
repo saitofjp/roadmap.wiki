@@ -119,5 +119,5 @@
   * IOT
   * RPA
   * DX
-　* Blockchain
+  * Blockchain
 * 🚧 [[Toy Box]]
