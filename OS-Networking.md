@@ -40,3 +40,8 @@ VPN
 
 * Packets
 * Routing
+
+OS	Windows
+	Linux
+	WindowsServer
+	CPU/メモリ/スレッド
