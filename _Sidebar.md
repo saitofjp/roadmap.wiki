@@ -7,7 +7,7 @@
 * [[学習に大切なこと]]
 * [[Programming Language]]
 * [[Basic Knowledge/Skills/Abilities]]
-* [[Developments Environments]]
+* [[Development Environments]]
 * [[Web Developments]]
 * [[Quality/Security]]
 * [[Development Process]]
