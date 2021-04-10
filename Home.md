@@ -87,6 +87,7 @@
   * Microservices/SOA
   * CloudNative 
   * Batch/Stream Processing
+  * NoSQL
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
