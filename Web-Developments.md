@@ -53,7 +53,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## Web API/Rest
 
-* Rest/Restful/GraphQL
+* Rest/Restful
+* HATEOAS
 * 栄枯盛衰(SOAP/XML-RPC/REST/gRPC/GraphQL)
   * [WebAPIのこれまでとこれから](https://www.slideshare.net/yohei/webapi-36871915)
 
