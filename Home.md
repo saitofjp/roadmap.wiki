@@ -51,9 +51,9 @@
   * Production Readiness
 * 🚧 [[Runtime Environments]]
   * Linux/サーバー構築
-  * コンテナ
-  * クラスター
-  * クラウド
+  * 冗⻑化/クラスタ
+  * コンテナ/コンテナオーケストレーション
+  * クラウド/オンプレミス
   * サーバレス
 * 🚧 [[Operations]]
   * プロビジョニング/IaC
