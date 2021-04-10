@@ -9,9 +9,16 @@ DevOpsというのは、両者の歩み寄りによって成立します。
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 ## プロビジョニング/IaC
+
 ## 変更管理
+
+デプロイ
+
 ## 監視
 ## 障害対応
+
+* 障害調査
+
 ## DevOps/SRE
 
 ## 📜 Resources
