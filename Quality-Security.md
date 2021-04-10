@@ -54,8 +54,6 @@ OAuth2/OIDC
 * エラー設計
  * 管理者に連絡が必要なエラー
 
-## SLI/SLA/SLO
-
 ## 性能テスト/負荷テスト
 
 * スループット
@@ -64,5 +62,8 @@ OAuth2/OIDC
 * 耐久テスト
 
 詳解パフォーマンス
+
+## SLI/SLA/SLO
+
 
 ## 📜 Resources
