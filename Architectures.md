@@ -17,6 +17,7 @@
 
 
 https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
+* ポーリング
 
 
 ## Development Methodology/Principles
