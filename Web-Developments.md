@@ -11,6 +11,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
+
+* Webを支える技術の目次を
+
 ## WWW/HTTP
 
 * WWWW
