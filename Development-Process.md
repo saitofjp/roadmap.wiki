@@ -24,11 +24,9 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 * 受入テスト/負荷テスト/運用テスト
 * テストエンジニア
 
-## CI
+## CI/CD
 
   * Jenkins
-
-## CD
 
   
 ## Production Readiness
