@@ -111,7 +111,7 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 フレームワークは、プロジェクト環境に合わせて拡張したアプリケーション基盤として、ある程度独自のフレームワーキングさせることが多いです。というか、全くしてないプロジェクトと、独自がめちゃくちゃ多いプロジェクトは、だいたい品質がやばい。また、フレームワークを熟知してる/アプリケーション基盤を準備系系のあるエンジニアはだいたい能力が高いです。というか面談でだいたいきくわ。
 
 
-## 🚧 テスト/デバッグ/リファクタリング
+## テスト/デバッグ/リファクタリング
 
 単体テスト等の開発フェーズに紐づくテストは 🗺 [[Developments Process]]
 
@@ -126,12 +126,10 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
   * スレッド/ヒープダンプ/プロファイラ
   * メモリリーク/デッドロック
 * リファクタリング
+  * [リファクタリング：プログラムの体質改善テクニック](https://www.ogis-ri.co.jp/otc/hiroba/OoBook/Refactoring/Refactoring.html)をとりあえず
   * コードのにおい
-  * 技術的負債
-  * 凝集度
   * Fat Controller / Fat model
-  * さらに詳しく 💼[[Architectures]]
-  * 本をよんでおけ
+  * さらに詳しく 💼[[Architectures]] 技術的負債, 凝集度
 
 ## ブランチモデル/コードレビュー/PR
 
@@ -178,3 +176,4 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 * [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）](https://techracho.bpsinc.jp/hachi8833/2021_01_07/14738)
 * [Git チームワークフロー: マージ \(merge\)、それともリベース \(rebase\) ? \- Atlassian Japan 公式ブログ \| アトラシアン株式会社](https://www.atlassian.com/ja/blog/author/npaolucci)
 * [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/)
+* [リファクタリング：プログラムの体質改善テクニック](https://www.ogis-ri.co.jp/otc/hiroba/OoBook/Refactoring/Refactoring.html)
