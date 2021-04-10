@@ -98,7 +98,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * Activity/Fragments
   * Android Compornents
 * iPhone
-  * 
+  * Swift/Objective-C 
 * クロスプラットフォーム
   * ReactNative
   * XMAIN
