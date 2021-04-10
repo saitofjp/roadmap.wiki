@@ -1,6 +1,6 @@
 今の時代に、ウォーターフォールを学ぶ必要があるかと思われますが、ソフトウェア開発工程で何が必要かを、私達はこれらいかに軽量（アジャイル）に実現するかが腕の見せ所になります。
 
-Production Readinessという言葉を新たに利用してみました、まあ意味的には、そのままです。従来開発者が立ち入らない世界
+Production Readinessは、最近使われ始めました。まあ意味的には、そのままです。従来開発者が立ち入らない世界
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
