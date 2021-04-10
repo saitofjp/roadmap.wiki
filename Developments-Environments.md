@@ -10,7 +10,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) タスク/Issues管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー/PR
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) テスト/デバッグ/リファクタリング
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 自動テスト/デバッグ/リファクタリング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) フレームワーク/ライブラリ
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パッケージマネージャとビルドツール
@@ -115,16 +115,16 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 
 単体テスト等の開発フェーズに紐づくテストは 🗺 [[Developments Process]]
 
-* テスト色々
-  * Unit Test
-  * IT / Compornet Test
+* 自動テスト
+  * xUnit Test
+  * Integration Test / Component Test / Contract Test
   * E2E / Selenium
-  * モック/Sutb
+  * Mock / Stub /Spy
 * デバッグ色々
-  * Plint
-  * ロギング
+  * デバッグコード(printf/ログ)
   * ブレイクポイント
-  * メモリダンプ/メモリリーク
+  * スレッド/ヒープダンプ/プロファイラ
+  * メモリリーク/デッドロック
 * リファクタリング
   * コードのにおい
   * 技術的負債
@@ -177,3 +177,4 @@ IDEの使いこなしは、開発の速度に直結します。5分と1日の差
 * [nohello](https://sbmueller.github.io/nohello/)
 * [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）](https://techracho.bpsinc.jp/hachi8833/2021_01_07/14738)
 * [Git チームワークフロー: マージ \(merge\)、それともリベース \(rebase\) ? \- Atlassian Japan 公式ブログ \| アトラシアン株式会社](https://www.atlassian.com/ja/blog/author/npaolucci)
+* [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/)
