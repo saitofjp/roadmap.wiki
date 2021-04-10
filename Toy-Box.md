@@ -1,9 +1,6 @@
-* blockchain
-* Windowsプログラミング
-  * 32api/com/.net/wpf/wsh
 * kj法
 * ドッグフーディング
-
+* ポストモーテム
 
 
 ## コンピュータサイエンス
@@ -15,13 +12,14 @@
 
 ## アーキ
 * dci
-* crdt
 * Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
 * https://higayasuo.hatenablog.com/entry/20080519/1211183826
 * オブジェクト指向エクササイズ
 * 技術的負債
 * 凝集度
-* スケーラブル
+
+## 分散アーキ
+* crdt
 
 ## ビジネス
 * オフシェア開発
@@ -45,7 +43,10 @@
 
 
 
-
+## 微妙なとこにいるやつら
+* blockchain
+* Windowsプログラミング
+  * 32api/com/.net/wpf/wsh
 
 ## 本
 
