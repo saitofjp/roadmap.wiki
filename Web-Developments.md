@@ -14,20 +14,19 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## WWW/HTTP
 
-* Webを支える技術の目次を
-
+* Webを支える技術
 * WWWW
   * URI
-  * Mime
-  * Semantic Web/Web2.0
+  * MIme/Semantic Web/Web2.0
 * HTTP
-  * HTTP Messagesの構造
-  * HTTPは、非常にシンプルなテキストプロトコル
+  * HTTP非常にシンプルなテキストプロトコル
   * HTTP/1.1 HTTP/2 WebSocket
-  * method/header/status
+  * HTTP Messagesの構造
+    * method/header/status
   * HTTP サーバー/apache/nginx
   * HTTPS/SSL/TLS
-* Internet
+* Internet/Network
+  * TCP/IP とレイヤ
   * DNS
   * How the Internet Works
 
