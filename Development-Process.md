@@ -33,7 +33,6 @@ Production Readinessは、最近使われ始めました。まあ意味的には
   
 ## Production Readiness
 
- * 負荷試験 
 
 ## 📜 Resources
 
