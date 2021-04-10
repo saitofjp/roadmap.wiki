@@ -12,9 +12,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
 
-* Webを支える技術の目次を
-
 ## WWW/HTTP
+
+* Webを支える技術の目次を
 
 * WWWW
   * URI
@@ -22,8 +22,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * Semantic Web/Web2.0
 * HTTP
   * HTTP Messagesの構造
-  　* HTTPは、非常にシンプルなテキストプロトコル
+  * HTTPは、非常にシンプルなテキストプロトコル
   * HTTP/1.1 HTTP/2 WebSocket
+  * method/header/status
   * HTTP サーバー/apache/nginx
   * HTTPS/SSL/TLS
 * Internet
