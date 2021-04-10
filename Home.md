@@ -37,12 +37,12 @@
   * Frontend/Backend
   * Android/iPhone
 * 🚧 [[Quality/Security]]
+  * 品質属性/非機能要件
   * リーダブルコード
   * セキュリティ
   * 認証/認可
-  * 品質属性/非機能要件
-  * SLA/SLO
   * 性能/負荷テスト
+  * SLA/SLO
 * 🚧 [[Development Process]]
   * 方法論
   * アジャイル開発
