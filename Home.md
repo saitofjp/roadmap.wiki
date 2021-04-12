@@ -41,6 +41,7 @@
   * リーダブルコード
   * セキュリティ
   * 認証/認可
+  * Scalability/Availability
   * 性能/負荷
   * SLA/SLO
 * 🚧 [[Development Process]]
@@ -60,7 +61,7 @@
   * 構成管理/IaC
   * 変更/リリース管理
   * 監視
-  * インシデント/問題管理
+  * インシデント
   * DevOps/SRE
 
 ## 💼 Roadmp2
