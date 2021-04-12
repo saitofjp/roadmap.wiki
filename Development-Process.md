@@ -19,6 +19,7 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 * CI
 * BBD
 * https://en.wikipedia.org/wiki/Software_development_process
+* SAFe
 
 ## アジャイル開発
 
