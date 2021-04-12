@@ -32,6 +32,7 @@ DevOpsというのは、両者の歩み寄りによって成立します。
 
 
 
+https://ja.wikipedia.org/wiki/Information_Technology_Infrastructure_Library
 
 インフラ系技術の流れ
 https://mizzy.org/blog/2013/10/29/1/
