@@ -63,9 +63,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * Method / Status / Headersが重要に
   * 冪等性/ステートレス 
 * 栄枯盛衰(SOAP/XML-RPC/REST/OAS)
-  * [WebAPIのこれまでとこれから](https://www.slideshare.net/yohei/webapi-36871915)
+  * [WebAPIのこれまでとこれから](https://www.slideshare.net/yohei/webapi-36871915) その後OASが流行る
   * 重厚な仕様 -> 自由な仕様 -> 自由なまま厳密化？ は、結構繰り返されるアーキの変異
-* OAS/GraphQL
+* OAS/GraphQL/gRPC
 
 ## Web Design/Direction
 
