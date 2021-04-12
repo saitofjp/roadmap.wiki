@@ -60,6 +60,8 @@ OAuth2/OIDC
 
 ## 性能/負荷テスト
 
+Scalability
+
 * スループット
 * 応答時間
 * 限界テスト
@@ -68,6 +70,6 @@ OAuth2/OIDC
 詳解パフォーマンス
 
 ## SLI/SLA/SLO
-
+Availability
 
 ## 📜 Resources
