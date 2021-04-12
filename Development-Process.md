@@ -11,6 +11,15 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 ## 方法論
 
+
+* ウォーターフォール
+* Iterative and incremental 
+* Rapid/Spiral/RUP
+* アジャイル開発
+* CI
+* BBD
+* https://en.wikipedia.org/wiki/Software_development_process
+
 ## アジャイル開発
 
 * xp
