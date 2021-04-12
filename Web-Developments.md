@@ -14,7 +14,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## WWW/HTTP
 
-* [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 読むでも可
+* [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 読むで可
   * 少しだけ古い。HTTP/2無い OASとかその辺りも欲しくなる。
   * microformats/Atom辺りは、もう飛ばしても
 * WWWW
@@ -56,7 +56,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## Web API/Rest
 
-[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3)で良いんじゃないかな
+まずは[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 。さらにOAS/GraphQL
 
 * Rest/Restful
   * HATEOAS
@@ -65,6 +65,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * 栄枯盛衰(SOAP/XML-RPC/REST/OAS)
   * [WebAPIのこれまでとこれから](https://www.slideshare.net/yohei/webapi-36871915)
   * 重厚な仕様 -> 自由な仕様 -> 自由なまま厳密化？ は、結構繰り返されるアーキの変異
+* OAS/GraphQL
 
 ## Web Design/Direction
 
