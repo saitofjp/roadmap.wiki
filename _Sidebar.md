@@ -23,7 +23,7 @@
 * [[Distributed Systems]]
 * [[Requirements]]
 * [[Project/Product Management]]
-* [[Culture]]
+* [[Team/Culture]]
 * [[AWS]]
 * [[Cloud Providers]]
 * [[DBMS]]
