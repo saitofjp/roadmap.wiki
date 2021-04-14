@@ -53,6 +53,7 @@
 ペネトレーションテスト 脆弱性診断
 
 OWASP
+Same-origin policy/Content Security Policy/
 
 ## 認証/認可
 
