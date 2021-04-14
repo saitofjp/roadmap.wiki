@@ -25,3 +25,32 @@ JavaEE
 * Java7からJava16までの変遷。
 * javaのロガーが多すぎて訳が解らないので整理してみました
 	
+
+
+
+```
+java
+	言語仕様
+		スレッド
+		オブジェクト指向
+		Stream&FunctionalInterface
+		JavaÁÂڎ(Hishidama's Java Memo)
+		コレクション
+		UUID
+		ジェネリクス
+	JVM
+		GC
+	Web
+		認証
+		セキュリティ
+	DBMS
+		ROM
+	Testing
+	ビルド環境
+	Modan
+		microprofile
+	応用
+		JavaEE
+		j2eeパターン
+		設計原則
+```
