@@ -6,7 +6,14 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## 🗺 Roadmap
 
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)  WWW/HTTP
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 書籍がお勧め
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Web Application
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Frontend/Backend/Mobileどれか
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Webブラウザはどう動くのか
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Web API/RESTful
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Web Design/Direction
+
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) sageage
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
@@ -24,6 +31,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTPS SSL/TLS なぜいる？
 * HTML/CSS
+  * HTML/CSSの基礎
   * HTMLの構造
   * XHML(構造/参照)
   * HTML5
@@ -34,12 +42,12 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## 書籍がお勧め
 
-  * 📜[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
-    * 少しだけ古い。HTTP/2無い
-    * microformats/Atom辺りは、もう飛ばしても
-  * 📜[Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
-    * 歴史と体系的で↑より新しめ。http/3もいる。sampleがgo
-    * ある程度の理解がある人は、この本で語彙が一気に広がる。
+* 📜[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
+  * 少しだけ古い。HTTP/2無い
+  * microformats/Atom辺りは、もう飛ばしても
+* 📜[Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
+  * 歴史と体系的で↑より新しめ。http/3もいる。sampleがgo
+  * ある程度の理解がある人は、この本で語彙が一気に広がる。
 
 ## Webブラウザはどう動くのか
 
@@ -104,11 +112,9 @@ OAS/gRPC/GraphQL 等の新しい変化も。
 ## Frontend
 
 * HTML
-  * 基礎
   * DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
 * CSS
-  * 基礎
   * マージン/ブロック
   * Modern CSS
 * Ajax/SPA
@@ -152,7 +158,7 @@ breakdown 🌾 [[Frontend]]
 
 breakdown 🌾 [[Backend]]
 
-## ⛏️ Android/iPhone
+## ⛏️ Mobile(Android/iPhone)
 
 * Android
   * 基本/JVM
