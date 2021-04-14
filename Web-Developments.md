@@ -30,7 +30,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * Internet/Network
   * TCP/IP と レイヤ -> さらに詳しく 💼(OS/Networking)
   * DNS
-  * How the Internet Works
+  * [How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXP)
 
 ## 書籍がお勧め
 
@@ -119,10 +119,15 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 ## Backend
 
 🌾 [[Backend]]
-* Web三層システム/Web+DBアプリケーション
-* Web MVC/Web Framework
-* セッションと認証/認可 非公開URL/ワンタイムURL
-* セキュリティ(ハッシュ/)
+* Web三層システム
+  * Web+DBアプリケーション
+* Web Framework
+  * Web MVC
+  * 📜[JavaによるRESTfulシステム構築](https://www.oreilly.co.jp/books/9784873114675/) javaでやるならとりあえずこれ
+* セッションと認証/認可
+  * 非公開URL/ワンタイムURL
+* セキュリティ
+  * ハッシュ
 * 負荷分散/分散システム
   * Cache/NoSQL/Queue/Micorporifle OAS
 
@@ -140,11 +145,9 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 
 ## 📜 Resources
 
-* [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
 * https://github.com/kamranahmedse/developer-roadmap
-* https://www.youtube.com/watch?v=7_LPdttKXPc roadmapから拝借
-* 『RESTful Java with JAX-RS』
-* ざっくり、Webシステムの発展と最新状況 2021 https://qiita.com/y_catch/items/1597a9a2ac2f7c8c43bf
+
+* [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
 * [リソースモデリングパターン](http://rest-pattern.hatenablog.com/)
 * [UI Design patterns](http://ui-patterns.com/patterns)
 * [色彩センスのいらない配色講座](https://www.slideshare.net/marippe/ss-9003317)
