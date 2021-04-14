@@ -28,9 +28,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * XHML(構造/参照)
   * HTML5
 * Internet/Network
+  * [How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXPc)
   * TCP/IP と レイヤ -> さらに詳しく 💼(OS/Networking)
   * DNS
-  * [How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXPc)
 
 ## 書籍がお勧め
 
