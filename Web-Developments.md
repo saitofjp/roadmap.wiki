@@ -24,8 +24,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
   * MIMEタイプ / Semantic Web / Web2.0
 * HTTP
   * HTTP 非常にシンプルなテキストベースプロトコル (TCPとか比べると)
-    * HTTP Messagesの構造
-    * HTTP サーバー/apache/nginx
+  * HTTP Messagesの構造
+  * HTTP サーバー/apache/nginx
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTPS SSL/TLS なぜいる？
 * HTML/CSS
