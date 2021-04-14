@@ -13,11 +13,9 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Webブラウザはどう動くのか
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Web API/RESTful
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Web Design/Direction
-
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) sageage
-* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
-
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) セキュリティとの戦い 🗺[[Quality/Security]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 💼[[DBMS]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも基礎 💼[[OS/Networking]]
 
 ## WWW/HTTP
 
