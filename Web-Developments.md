@@ -14,26 +14,28 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## WWW/HTTP
 
-* 網羅的には書籍がお勧め
-  * [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
-    * 少しだけ古い。HTTP/2無い
-    * microformats/Atom辺りは、もう飛ばしても
-  * [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
-   * まだ新しいHTTP/2等もある。
-   * ある程度の理解がある人は、この本で語彙が一気に広がる。
 * WWWW
   * URI
-  * Mime / Semantic Web / Web2.0
+  * MIMEタイプ / Semantic Web / Web2.0
 * HTTP
   * HTTP 非常にシンプルなテキストベースプロトコル (TCPとか比べると)
-  * HTTP/1.1 HTTP/2 WebSocket
   * HTTP Messagesの構造
+  * HTTP/1.1 HTTP/2 WebSocket
   * HTTP サーバー/apache/nginx
   * HTTPS SSL/TLS なぜいる？
 * Internet/Network
   * TCP/IP と レイヤ -> さらに詳しく 💼(OS/Networking)
   * DNS
   * How the Internet Works
+
+## 書籍がお勧め
+
+  * [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
+    * 少しだけ古い。HTTP/2無い
+    * microformats/Atom辺りは、もう飛ばしても
+  * [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
+   * 歴史と体系的で↑より新しめ。http/3もいる。sampleがgo
+   * ある程度の理解がある人は、この本で語彙が一気に広がる。
 
 ## Webブラウザはどう動くのか
 
@@ -86,8 +88,12 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 🌾 [[Frontend]]
 * HTML/CSS
 * ECMAScript/JavaScript/Typescript
-* DOM/Ajax/HTML5
-* SPA/View lib
+* DOM/HTML5
+* アプリケーション
+  * サーバーサイドレンダリング
+  * Ajax
+  * SPA
+  * VDOM View 
 * ビルドツール
   * Node.js/NPM
 * Next
