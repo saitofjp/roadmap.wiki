@@ -107,7 +107,7 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * 基礎
   * DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
-　* Modern CSS
+  * Modern CSS
 * Ajax/SPA
   * XHR/FetchApi
   * SPA
