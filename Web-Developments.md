@@ -54,7 +54,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * 名前解決はいつ？
 * CSS/JS/Imageの取得は?
 * HTMLの解釈は
-* スタイルの決定
+* スタイルの適用のループ
 
 
 ## Web Application
@@ -110,7 +110,7 @@ OAS/gRPC/GraphQL 等の新しい変化も。
 ## Frontend
 
 * HTML
-  * DOM/HTML5/Windowオブジェクト
+  * Event駆動/DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
 * CSS
   * マージン/ブロック
