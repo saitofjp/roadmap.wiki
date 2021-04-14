@@ -41,6 +41,11 @@
 
 ## サーバレス
 
+## ネットワーク構成
+
+サブネット
+ゲートウェイ
+
 ## 📜 Resources
 
 * [Lv1から始めるWebサービスのインフラ構築](https://www.slideshare.net/itoyusaku/lv1web)
