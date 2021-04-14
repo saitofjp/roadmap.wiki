@@ -16,6 +16,8 @@
 * 情報処理技術者
 * なぜnullはだめなのか
 * オブジェクト指向エクササイズ
+* 監査
+* https://docs.google.com/presentation/d/1Xwqm7og2m2YZCN3ZXWEpQmxra4a32wVpXSTrd0W0sak
 
 ## コンピュータサイエンス
 * JIT
