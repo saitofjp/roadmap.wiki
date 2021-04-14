@@ -14,9 +14,13 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## WWW/HTTP
 
-* [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 読むで可
-  * 少しだけ古い。HTTP/2無い OASとかその辺りも欲しくなる。
-  * microformats/Atom辺りは、もう飛ばしても
+* 網羅的には書籍がお勧め
+  * [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
+    * 少しだけ古い。HTTP/2無い
+    * microformats/Atom辺りは、もう飛ばしても
+  * [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
+   * まだ新しいHTTP/2等もある。
+   * ある程度の理解がある人は、この本で語彙が一気に広がる。
 * WWWW
   * URI
   * Mime / Semantic Web / Web2.0
@@ -115,6 +119,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## 📜 Resources
 
+* [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
 * https://github.com/kamranahmedse/developer-roadmap
 * https://www.youtube.com/watch?v=7_LPdttKXPc roadmapから拝借
 * 『RESTful Java with JAX-RS』
