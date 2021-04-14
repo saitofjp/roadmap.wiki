@@ -29,14 +29,14 @@
   * 自動テスト/デバッグ/リファクタリング
   * ブランチモデル/コードレビュー/PR
   * パッケージマネージャ/ビルドツール
-* ⛏️ [[Web Developments]]
+* [[Web Developments]]
   * WWW/HTTP
   * Web Application
   * Web API/RESTful
   * Web Design/Direction
   * Frontend/Backend
   * Android/iPhone
-* 🚧 [[Quality/Security]]
+* ⛏️ [[Quality/Security]]
   * 品質属性/非機能要件
   * リーダブルコード
   * セキュリティ
