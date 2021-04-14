@@ -87,7 +87,8 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。Web
 
 OAS/gRPC/GraphQL 等の新しい変化も。
 
-* JSON
+* データフォーマット
+  * JSON 
 * Rest/RESTful
   * Method / Status / Headersが重要
   * HATEOAS
