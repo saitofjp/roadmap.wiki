@@ -30,7 +30,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * Internet/Network
   * TCP/IP と レイヤ -> さらに詳しく 💼(OS/Networking)
   * DNS
-  * [How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXP)
+  * [How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXPc)
 
 ## 書籍がお勧め
 
