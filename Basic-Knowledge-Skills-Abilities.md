@@ -91,6 +91,7 @@ svnはgitより簡単でめんどいだけ
     * 1.怠慢(Laziness) 2.短気(Impatience) 3.傲慢(Hubris)
   * HRT with OMOTENASHI
     * 謙虚（Humility）尊敬（Respect）信頼（Trust）
+    * 📜 [Team Geek](https://www.oreilly.co.jp/books/9784873116303/)
   *ボーイスカウト・ルール/割れ窓理論
   * リーナスおじさんと行動規範
 
