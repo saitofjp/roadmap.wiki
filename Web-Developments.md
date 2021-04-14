@@ -77,13 +77,13 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。Web
 ## Web API/RESTful
 
 まずは📜[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) または、📜[Web API: The Good Parts](https://www.oreilly.co.jp/books/9784873116860/)。
-📜[RESTful Webサービス](https://www.oreilly.co.jp/books/9784873113531/) で、RESTFullまで知っておくと、設計にも役立つがハードルも高い。
+📜[RESTful Webサービス](https://www.oreilly.co.jp/books/9784873113531/) で、RESTFullまで知っておくと設計にも役立つが深さも相応。
 
-さらにOAS/gRPC/GraphQL 等の変化も起きてる。
+OAS/gRPC/GraphQL 等の新しい変化も。
 
 * JSON
 * Rest/RESTful
-　* Method / Status / Headersが重要
+  * Method / Status / Headersが重要
   * HATEOAS
   * 冪等性/ステートレス 
 * 栄枯盛衰(SOAP/XML-RPC/REST/OAS)
@@ -93,10 +93,9 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。Web
 
 ## Web Design/Direction
 
-* Web Design
-  * 三大要素
-    * レイアウト(と配置)/タイポグラフィ/Color
-  * レスポンシブ/SEO/Webアクセシビリティ
+* Web Design　三大要素
+  * レイアウト(と配置)/タイポグラフィ/Color
+* レスポンシブ/SEO/Webアクセシビリティ
 * UI/UX
 * Web Direction
   * 情報設計/サイトマップ/ワイヤーフレーム
@@ -104,12 +103,13 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。Web
 
 ## Frontend
 
-* HTML/CSS
+* HTML
   * 基礎
   * DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
 * CSS
-  * 基礎/マージン/ブロック
+  * 基礎
+  * マージン/ブロック
   * Modern CSS
 * Ajax/SPA
   * XHR/FetchApi
