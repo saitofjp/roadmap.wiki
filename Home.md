@@ -50,6 +50,7 @@
   * ウォーターフォール
   * テストプロセス
   * CI/CD
+  * ステージング環境
   * Production Readiness
 * 🚧 [[Runtime Environments]]
   * Linux/サーバー構築
