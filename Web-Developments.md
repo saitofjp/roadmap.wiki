@@ -20,8 +20,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTTP
   * HTTP 非常にシンプルなテキストベースプロトコル (TCPとか比べると)
     * HTTP Messagesの構造
+    * HTTP サーバー/apache/nginx
   * HTTP/1.1 HTTP/2 WebSocket
-  * HTTP サーバー/apache/nginx
   * HTTPS SSL/TLS なぜいる？
 * HTML
   * HTMLの構造
