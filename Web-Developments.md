@@ -7,7 +7,7 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)  WWW/HTTP
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 書籍がお勧め
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 書籍がお勧め。読もう。
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Web Application
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Frontend/Backend/Mobileどれか
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Webブラウザはどう動くのか
