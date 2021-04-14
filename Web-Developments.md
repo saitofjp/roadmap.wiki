@@ -129,13 +129,22 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 * Web Framework
   * Web MVC
   * 📜[JavaによるRESTfulシステム構築](https://www.oreilly.co.jp/books/9784873114675/) javaでやるならとりあえずこれ
+* トランザクション/排他制御
+  * トランザクション
+  * 悲観ロック/楽観ロック
 * セッションと認証/認可
   * 非公開URL/ワンタイムURL
+* バッチ処理
 * セキュリティと暗号化
   * ハッシュ
   * 🗺 Quality/Security
-* 負荷分散/分散システム
-  * Cache/NoSQL/Queue/Micorporifle OAS
+* パフォーマンス/分散システム
+  * クエリの最適化
+  * Cache
+  * NoSQL
+  * ロードバランサー
+  * Job/Queue
+  * 分散システム Micorporifle OAS
 
 ## Android/iPhone
 
