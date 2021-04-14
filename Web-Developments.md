@@ -90,9 +90,11 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 
 ## Web Design/Direction
 
-* Web Dseign三大要素
-  * レイアウト(と配置)/タイポグラフィ/Color
-* レスポンシブ/SEO/Webアクセシビリティ
+* Web Design
+  * 三大要素
+    * レイアウト(と配置)/タイポグラフィ/Color
+  * レスポンシブ/SEO/Webアクセシビリティ
+  * CSS3
 * UI/UX
 * Web Direction
   * 情報設計/サイトマップ/ワイヤーフレーム
@@ -105,7 +107,7 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * 基礎
   * DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
-　* Modern CSS/CSS3
+　* Modern CSS
 * Ajax/SPA
   * XHR/FetchApi
   * SPA
