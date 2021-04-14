@@ -23,12 +23,12 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
     * HTTP サーバー/apache/nginx
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTPS SSL/TLS なぜいる？
-* HTML
+* HTML/CSS
   * HTMLの構造
   * XHML(構造/参照)
   * HTML5
 * Internet/Network
-  * [How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXPc)
+  * 📜[How the Internet Works](https://www.youtube.com/watch?v=7_LPdttKXPc)
   * TCP/IP と レイヤ -> さらに詳しく 💼(OS/Networking)
   * DNS
 
@@ -43,10 +43,12 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## Webブラウザはどう動くのか
 
-[How Browsers Work: Behind the scenes of modern web browsers \- HTML5 Rocks](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+📜[How Browsers Work: Behind the scenes of modern web browsers \- HTML5 Rocks](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+
 * 名前解決はいつ？
 * CSS/JS/Imageの取得は?
 * HTMLの解釈は
+* スタイルの決定
 
 
 ## Web Application
@@ -94,7 +96,6 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * 三大要素
     * レイアウト(と配置)/タイポグラフィ/Color
   * レスポンシブ/SEO/Webアクセシビリティ
-  * CSS3
 * UI/UX
 * Web Direction
   * 情報設計/サイトマップ/ワイヤーフレーム
@@ -107,6 +108,8 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * 基礎
   * DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
+* CSS
+  * 基礎/マージン/ブロック
   * Modern CSS
 * Ajax/SPA
   * XHR/FetchApi
