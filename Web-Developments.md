@@ -14,15 +14,19 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## WWW/HTTP
 
-* WWWW
+* WWW
   * URI
   * MIMEタイプ / Semantic Web / Web2.0
 * HTTP
   * HTTP 非常にシンプルなテキストベースプロトコル (TCPとか比べると)
-  * HTTP Messagesの構造
+    * HTTP Messagesの構造
   * HTTP/1.1 HTTP/2 WebSocket
   * HTTP サーバー/apache/nginx
   * HTTPS SSL/TLS なぜいる？
+* HTML
+  * HTMLの構造
+  * XHML(構造/参照)
+  * HTML5
 * Internet/Network
   * TCP/IP と レイヤ -> さらに詳しく 💼(OS/Networking)
   * DNS
@@ -34,8 +38,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
     * 少しだけ古い。HTTP/2無い
     * microformats/Atom辺りは、もう飛ばしても
   * [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
-   * 歴史と体系的で↑より新しめ。http/3もいる。sampleがgo
-   * ある程度の理解がある人は、この本で語彙が一気に広がる。
+    * 歴史と体系的で↑より新しめ。http/3もいる。sampleがgo
+    * ある程度の理解がある人は、この本で語彙が一気に広がる。
 
 ## Webブラウザはどう動くのか
 
@@ -47,26 +51,37 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## Web Application
 
-様々な技術の集合体。明確な仕様が固まってないとこ多し。CGIでFormベースのアプリケーションが作られ、HTML5でやっとFrontend系が明確化された。
+様々な技術の集合体。明確な仕様が固まってないとこ多し。
+
+CGIでFormベースのアプリケーションが作られることでアプリとしての利用が始まる。だいだいサーバーサイドレンダリングだった。
+AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。クライアントサイドのMVCライブラリの登場で、SPAなどの形態が普及し、Frontendという概念も落ち着く。
 
 * 仕様としてのCGI
 * クッキー
   * セッション
 * Web Formベースのアプリ
-  * POST/GETしかない
+  * POST/GET
   * multipart/form-data 
   * submitとbrowser.back
+* アプリケーションの進化
+  * サーバーサイドレンダリング
+  * Ajax
+  * SPA /MVC
 * Webセキュリティ
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
   * OWASP
 
-## Web API/Rest
+## Web API/RESTful
 
-まずは[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 。さらにOAS/GraphQL
+まずは[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) または、[Web API: The Good Parts](https://www.oreilly.co.jp/books/9784873116860/)。
+[RESTful Webサービス](https://www.oreilly.co.jp/books/9784873113531/) でRESTFull知っておくと、設計にも役立つ。
 
-* Rest/Restful
+さらにOAS/gRPC/GraphQL 等の変化も起きてる。
+
+* JSON
+* Rest/RESTful
+　* Method / Status / Headersが重要
   * HATEOAS
-* Method / Status / Headersが重要に
   * 冪等性/ステートレス 
 * 栄枯盛衰(SOAP/XML-RPC/REST/OAS)
   * [WebAPIのこれまでとこれから](https://www.slideshare.net/yohei/webapi-36871915) その後OASが流行る
@@ -89,11 +104,8 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 * HTML/CSS
 * ECMAScript/JavaScript/Typescript
 * DOM/HTML5
-* アプリケーション
-  * サーバーサイドレンダリング
-  * Ajax
-  * SPA
-  * VDOM View 
+* Ajax/spa
+  * vdom/components base View 
 * ビルドツール
   * Node.js/NPM
 * Next
