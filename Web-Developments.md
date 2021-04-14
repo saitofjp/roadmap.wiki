@@ -70,8 +70,8 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * Ajax
   * SPA
 * Webセキュリティ
-  * Same-origin policy/Content Security Policy/CORS/XSS/CRF
-  * 🗺 [[Quality/Security]]
+  * CORS/XSS/CRF
+  * さらに詳しく 🗺 [[Quality/Security]]
 
 ## Web API/RESTful
 
@@ -103,7 +103,6 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 
 ## Frontend
 
-🌾 [[Frontend]]
 * HTML/CSS
   * 基礎
   * DOM/HTML5/Windowオブジェクト
@@ -124,9 +123,10 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * PWA
   * WebComponets
 
+breakdown 🌾 [[Frontend]]
+
 ## Backend
 
-🌾 [[Backend]]
 * Web三層システム
   * Web+DBアプリケーション
 * Web Framework
@@ -149,7 +149,9 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * Job/Queue
   * 分散システム Micorporifle OAS
 
-## Android/iPhone
+breakdown 🌾 [[Backend]]
+
+## ⛏️ Android/iPhone
 
 * Android
   * 基本/JVM
@@ -164,7 +166,6 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 ## 📜 Resources
 
 * https://github.com/kamranahmedse/developer-roadmap
-* [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
 * [リソースモデリングパターン](http://rest-pattern.hatenablog.com/)
 * [UI Design patterns](http://ui-patterns.com/patterns)
 * [色彩センスのいらない配色講座](https://www.slideshare.net/marippe/ss-9003317)
