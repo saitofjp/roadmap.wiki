@@ -146,7 +146,6 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 ## 📜 Resources
 
 * https://github.com/kamranahmedse/developer-roadmap
-
 * [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
 * [リソースモデリングパターン](http://rest-pattern.hatenablog.com/)
 * [UI Design patterns](http://ui-patterns.com/patterns)
