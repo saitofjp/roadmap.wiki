@@ -34,10 +34,10 @@ HTTP/1は、非常にシンプルな仕様です。ですが、ブラウザで�
 
 ## 書籍がお勧め
 
-  * [Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
+  * 📜[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) 
     * 少しだけ古い。HTTP/2無い
     * microformats/Atom辺りは、もう飛ばしても
-  * [Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
+  * 📜[Real World HTTP 第2版](https://www.oreilly.co.jp/books/9784873119038/)
     * 歴史と体系的で↑より新しめ。http/3もいる。sampleがgo
     * ある程度の理解がある人は、この本で語彙が一気に広がる。
 
@@ -73,8 +73,8 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 
 ## Web API/RESTful
 
-まずは[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) または、[Web API: The Good Parts](https://www.oreilly.co.jp/books/9784873116860/)。
-[RESTful Webサービス](https://www.oreilly.co.jp/books/9784873113531/) でRESTFull知っておくと、設計にも役立つ。
+まずは📜[Webを支える技術](https://gihyo.jp/book/2010/978-4-7741-4204-3) または、📜[Web API: The Good Parts](https://www.oreilly.co.jp/books/9784873116860/)。
+📜[RESTful Webサービス](https://www.oreilly.co.jp/books/9784873113531/) で、RESTFullまで知っておくと、設計にも役立つがハードルも高い。
 
 さらにOAS/gRPC/GraphQL 等の変化も起きてる。
 
@@ -102,12 +102,14 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 
 🌾 [[Frontend]]
 * HTML/CSS
-* ECMAScript/JavaScript/Typescript
-* DOM/HTML5
-* Ajax/spa
+  * 基礎
+  * DOM/HTML5/Windowオブジェクト
+  * ECMAScript/JavaScript/Typescript
+* Ajax/SPA
   * vdom/components base View 
 * ビルドツール
   * Node.js/NPM
+  * Webpack/トランスコンパイラ
 * Next
   * JIT
   * PWA
