@@ -129,8 +129,9 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * 📜[JavaによるRESTfulシステム構築](https://www.oreilly.co.jp/books/9784873114675/) javaでやるならとりあえずこれ
 * セッションと認証/認可
   * 非公開URL/ワンタイムURL
-* セキュリティ
+* セキュリティと暗号化
   * ハッシュ
+  * 🗺 Quality/Security
 * 負荷分散/分散システム
   * Cache/NoSQL/Queue/Micorporifle OAS
 
