@@ -37,6 +37,9 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 ## CI/CD
 
   * Jenkins
+　* アーティファクト(成果物)管理
+  * ワークフロー管理(本番適用..ステージ)
+  * Brue Green
 
 ## プロダクションやQA環境
 
