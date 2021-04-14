@@ -14,7 +14,7 @@
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) フレームワーク/ライブラリ
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) パッケージマネージャとビルドツール
-* ![Possibility](https://shields.io/badge/-Possibility-informational) アプリケーション基盤を作るには 🌱[[Architectures]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) アプリケーション基盤を作るには 💼[[Architectures]]
 
 ## Communication
 
