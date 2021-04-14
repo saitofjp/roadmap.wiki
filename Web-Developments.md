@@ -66,7 +66,8 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
 * アプリケーションの進化
   * サーバーサイドレンダリング
   * Ajax
-  * SPA /MVC
+  * SPA
+  * MVC/vdom
 * Webセキュリティ
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
   * OWASP
