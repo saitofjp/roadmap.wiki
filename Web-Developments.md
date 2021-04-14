@@ -70,7 +70,7 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。ク
   * MVC/vdom
 * Webセキュリティ
   * Same-origin policy/Content Security Policy/CORS/XSS/CRF
-  * OWASP
+  * 🗺 [[Quality/Security]]
 
 ## Web API/RESTful
 
