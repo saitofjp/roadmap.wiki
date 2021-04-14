@@ -97,7 +97,7 @@
 * 🚧 [[Project/Product Management]]
   * Project/Product
   * PMBOK
-* 🚧 [[Culture]]
+* 🚧 [[Team/Culture]]
   * Team
   * 学習
   * ファシリテーション
