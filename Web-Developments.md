@@ -90,7 +90,9 @@ OAS/gRPC/GraphQL 等の新しい変化も。
 * データフォーマット
   * JSON 
 * Rest/RESTful
-  * Method / Status / Headersが重要
+  * POST/GET 以外のMethod 
+  * Status による表現
+  * Http Headerに準拠した動作
   * HATEOAS
   * 冪等性/ステートレス 
 * 栄枯盛衰(SOAP/XML-RPC/REST/OAS)
