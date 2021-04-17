@@ -9,6 +9,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Communication
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) タスク/Issues管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) プログラミングスタイル/コーディングスタイル
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 自動テスト/デバッグ/リファクタリング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
@@ -87,6 +88,12 @@
   * 拡張ツール
 * ローカル開発環境
   * Vagrant/Docker
+
+## コーディングスタイル /　プログラミングスタイル
+
+プログラム言語は時代によって変化するもので、その記述方法も変わっていきます。
+for-iループしてるなよてめー
+
 * コーディングスタイル
   * コード解析/lint/pep8/findbugs/SonarQube
   * フォーマッタ/コーディング標準
