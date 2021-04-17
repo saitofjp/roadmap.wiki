@@ -63,7 +63,7 @@
   * 監視
   * インシデント
   * DevOps/SRE
-  * サービスマネジメント/SLA
+  * SLA/SLO
 
 ## 💼 Roadmp2
 
@@ -106,6 +106,7 @@
   * Project/Product
   * PMBOK
 * 🚧 [[Audit/Strategy]]
+  * サービスマネジメント
   * システム監査
   * システム戦略
 * 🚧 [[Team/Culture]]
