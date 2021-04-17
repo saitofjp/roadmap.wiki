@@ -24,6 +24,7 @@
 * [[Distributed Systems]]
 * [[Requirements]]
 * [[Project/Product Management]]
+* [[Audit/Strategy/Law]]
 * [[Team/Culture]]
 * [[AWS]]
 * [[Cloud Providers]]
