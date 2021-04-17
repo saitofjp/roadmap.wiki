@@ -9,7 +9,7 @@
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) Communication
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) タスク/Issues管理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発環境
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー/PR
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) ブランチモデル/コードレビュー
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 自動テスト/デバッグ/リファクタリング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Documentation
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) フレームワーク/ライブラリ
@@ -129,7 +129,7 @@
   * Fat Controller / Fat model
   * さらに詳しく 💼[[Architectures]] 技術的負債, 凝集度
 
-## ブランチモデル/コードレビュー/PR/ペアプロ
+## ブランチモデル/コードレビュー
 
 コンフリクトは発生するモノだと認識しながら減らすことを心がけましょう。
 
@@ -148,6 +148,7 @@
 * コミットの単位とメッセージ
   * 作業ログではない。と面倒さ
 * ペアプロ/モブプロ
+
 ## パッケージマネージャ/ビルドツール
 
 利用するだけではなく、プロジェクト構造を合わせることで、様々なエコシステムの恩恵を受けることが出来ます。
