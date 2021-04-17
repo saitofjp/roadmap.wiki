@@ -36,13 +36,6 @@
   * Web Design/Direction
   * Frontend/Backend
   * Android/iPhone
-* ⛏️ [[Quality/Security]]
-  * 品質属性/非機能要件
-  * リーダブルコード
-  * セキュリティ
-  * 認証/認可
-  * Scalability/Availability
-  * 性能/負荷
 * 🚧 [[Development Process]]
   * 方法論
   * アジャイル開発
@@ -51,12 +44,22 @@
   * CI/CD
   * ステージング環境
   * Production Readiness
+* 🚧 [[Team/Culture]]
+  * Team Building
+  * 学習
 * 🚧 [[Runtime Environments]]
   * Linux/サーバー構築
   * 冗⻑化/クラスタ
   * コンテナ/オーケストレーション
   * サーバレス
   * クラウド/オンプレミス
+* ⛏️ [[Quality/Security]]
+  * 品質属性/非機能要件
+  * リーダブルコード
+  * セキュリティ
+  * 認証/認可
+  * Scalability/Availability
+  * 性能/負荷
 * 🚧 [[Operations]]
   * 構成管理/IaC
   * 変更/リリース管理
@@ -106,9 +109,6 @@
   * Project/Product
   * PMBOK
   * ファシリテーション
-* 🚧 [[Team/Culture]]
-  * Team Building
-  * 学習
 * 🚧 [[Audit/Strategy/Law]]
   * サービスマネジメント
   * システム監査
