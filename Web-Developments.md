@@ -68,12 +68,12 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。Web
 * 仕様としてのCGI
 * クッキー
   * セッション
-* Web Formベースのアプリ
+* HTML フォームベースのアプリ
   * POST/GET
   * multipart/form-data 
   * submitとbrowser.back
 * アプリケーションの進化
-  * サーバーサイドレンダリング(旧)
+  * サーバーサイドレンダリング(旧)とフォーム
   * Ajax
   * SPA
   * SSR/JAM
