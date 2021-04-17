@@ -150,7 +150,7 @@ breakdown 🌾 [[Frontend]]
 * セキュリティと暗号化
   * ハッシュ
   * 🗺 Quality/Security
-* パフォーマンス/分散システム
+* 大規模/分散システム
   * クエリの最適化
   * Cache
   * NoSQL
