@@ -108,6 +108,7 @@
   * ファシリテーション
 * 🚧 [[Team/Culture]]
   * Team Building
+  * 協調型組織/クロスファンクショナル
   * 学習
 * 🚧 [[Audit/Strategy/Law]]
   * サービスマネジメント
