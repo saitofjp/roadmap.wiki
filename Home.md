@@ -43,7 +43,6 @@
   * 認証/認可
   * Scalability/Availability
   * 性能/負荷
-  * SLA/SLO
 * 🚧 [[Development Process]]
   * 方法論
   * アジャイル開発
@@ -64,6 +63,7 @@
   * 監視
   * インシデント
   * DevOps/SRE
+  * サービスマネジメント/SLA/SLO
 
 ## 💼 Roadmp2
 
@@ -105,6 +105,9 @@
 * 🚧 [[Project/Product Management]]
   * Project/Product
   * PMBOK
+* 🚧 [[Audit/Strategy]]
+  * システム監査
+  * システム戦略
 * 🚧 [[Team/Culture]]
   * Team
   * 学習
