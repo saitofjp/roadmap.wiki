@@ -94,6 +94,7 @@
   * BigData
 * 🚧 [[Distributed Systems]]
   * Microservices/SOA
+  * Base/結果整合
   * CloudNative 
   * Batch/Stream Processing
   * NoSQL
