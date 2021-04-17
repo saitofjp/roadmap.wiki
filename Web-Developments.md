@@ -117,7 +117,7 @@ OAS/gRPC/GraphQL 等の新しい変化も。
   * Event駆動/DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
 * CSS
-  * マージン/ブロック
+  * マージン/ブロック/Collapsing Margins
   * Modern CSS
 * Ajax/SPA
   * XHR/FetchApi
