@@ -26,6 +26,7 @@
 * 同期コミュニケーションと非同期コミュニケーション
   * メールのオーバーヘッド
 * チャットツール
+  * 📜 [nohello](https://sbmueller.github.io/nohello/)
   * 個人よりもチャンネル
   * リアクションの多め
 * アジャイル開発のコミュニケーション
@@ -134,7 +135,7 @@ for-iループしてるなよてめー
   * スレッド/ヒープダンプ/プロファイラ
   * メモリリーク/デッドロック
 * リファクタリング
-  * [リファクタリング：プログラムの体質改善テクニック](https://www.ogis-ri.co.jp/otc/hiroba/OoBook/Refactoring/Refactoring.html)をとりあえず
+  * 📜 [リファクタリング：プログラムの体質改善テクニック](https://www.ogis-ri.co.jp/otc/hiroba/OoBook/Refactoring/Refactoring.html)をとりあえず
   * コードのにおい
   * Fat Controller / Fat model
   * さらに詳しく 💼[[Architectures]] 技術的負債, 凝集度
@@ -181,8 +182,6 @@ for-iループしてるなよてめー
 
 ## 📜 Resources
 
-* [nohello](https://sbmueller.github.io/nohello/)
 * [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）](https://techracho.bpsinc.jp/hachi8833/2021_01_07/14738)
 * [Git チームワークフロー: マージ \(merge\)、それともリベース \(rebase\) ? \- Atlassian Japan 公式ブログ \| アトラシアン株式会社](https://www.atlassian.com/ja/blog/author/npaolucci)
 * [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/)
-* [リファクタリング：プログラムの体質改善テクニック](https://www.ogis-ri.co.jp/otc/hiroba/OoBook/Refactoring/Refactoring.html)
