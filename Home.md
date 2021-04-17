@@ -83,8 +83,14 @@
 * 🚧 [[Architectures]]
   * Software Architecture
   * Enterprise Architecture
-  * System Design
   * Development Methodology/Principles 
+* 🚧 [[Large-scale Systems]]
+  * ロードバランサー
+  * レプリケーション/シャーディング/フェデレーション
+  * キャッシング
+  * チューニング
+  * 非同期
+  * BigData
 * 🚧 [[Distributed Systems]]
   * Microservices/SOA
   * CloudNative 
