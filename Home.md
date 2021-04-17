@@ -85,11 +85,12 @@
   * Enterprise Architecture
   * Development Methodology/Principles 
 * 🚧 [[Large-scale Systems]]
+  * CAP理論/スケーリング
   * ロードバランサー
-  * レプリケーション/シャーディング/フェデレーション
+  * レプリケーション/パーティショニング
   * キャッシング
+  * 非同期/メッセージング
   * チューニング
-  * 非同期
   * BigData
 * 🚧 [[Distributed Systems]]
   * Microservices/SOA
