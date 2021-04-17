@@ -105,10 +105,12 @@
 * 🚧 [[Project/Product Management]]
   * Project/Product
   * PMBOK
-* 🚧 [[Audit/Strategy]]
+* 🚧 [[Audit/Strategy/Law]]
   * サービスマネジメント
   * システム監査
   * システム戦略
+  * 経営戦略
+  * 企業と法務
 * 🚧 [[Team/Culture]]
   * Team
   * 学習
