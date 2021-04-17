@@ -105,11 +105,13 @@ OAS/gRPC/GraphQL 等の新しい変化も。
 
 * Web Design　三大要素
   * レイアウト(と配置)/タイポグラフィ/Color
-* レスポンシブ/SEO/Webアクセシビリティ
 * UI/UX
+  * レスポンシブ/アクセシビリティ
+  * ペルソナ/パーソナライズ/ドッグフーディング
 * Web Direction
   * 情報設計/サイトマップ/ワイヤーフレーム
   * [［図解］Webサイト構築プロジェクト・ワークフロー ](https://xtech.nikkei.com/it/article/COLUMN/20090612/331860/)
+  * SEO
 
 ## Frontend
 
