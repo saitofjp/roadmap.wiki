@@ -117,7 +117,7 @@ OAS/gRPC/GraphQL 等の新しい変化も。
   * Event駆動/DOM/HTML5/Windowオブジェクト
   * ECMAScript/JavaScript/Typescript
 * CSS
-  * ボックスモデル/Collapsing Margins
+  * ボックスモデル/Collapsing Margins 📜[CSS 基本ボックスモデル| MDN](https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Box_Model)
   * Modern CSS
 * Ajax/SPA
   * XHR/FetchApi
