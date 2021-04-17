@@ -44,9 +44,6 @@
   * CI/CD
   * ステージング環境
   * Production Readiness
-* 🚧 [[Team/Culture]]
-  * Team Building
-  * 学習
 * 🚧 [[Runtime Environments]]
   * Linux/サーバー構築
   * 冗⻑化/クラスタ
@@ -109,6 +106,9 @@
   * Project/Product
   * PMBOK
   * ファシリテーション
+* 🚧 [[Team/Culture]]
+  * Team Building
+  * 学習
 * 🚧 [[Audit/Strategy/Law]]
   * サービスマネジメント
   * システム監査
