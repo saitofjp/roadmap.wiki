@@ -127,8 +127,8 @@
   * DWH / Data Lake
   * Image processing
 * 🚧 [[IT/Business]]
-  * IOT
+  * IOT/Robot
+  * Blockchain
   * RPA
   * DX
-  * Blockchain
 * 🚧 [[Toy Box]]
