@@ -105,16 +105,16 @@
 * 🚧 [[Project/Product Management]]
   * Project/Product
   * PMBOK
+  * ファシリテーション
+* 🚧 [[Team/Culture]]
+  * Team Building
+  * 学習
 * 🚧 [[Audit/Strategy/Law]]
   * サービスマネジメント
   * システム監査
   * システム戦略
   * 経営戦略
   * 企業と法務
-* 🚧 [[Team/Culture]]
-  * Team
-  * 学習
-  * ファシリテーション
 * 🚧 [[AWS]]
   * 学習の仕方 
   * Well-Architected
