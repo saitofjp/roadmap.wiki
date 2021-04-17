@@ -73,9 +73,10 @@ AjaxによりJavaScript/DOMが重要になり、HTML5で仕様が明確化。Web
   * multipart/form-data 
   * submitとbrowser.back
 * アプリケーションの進化
-  * サーバーサイドレンダリング
+  * サーバーサイドレンダリング(旧)
   * Ajax
   * SPA
+  * SSR/JAM
 * Webセキュリティ
   * CORS/XSS/CRF
   * さらに詳しく 🗺 [[Quality/Security]]
