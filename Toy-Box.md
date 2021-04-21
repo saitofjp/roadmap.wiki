@@ -1,4 +1,9 @@
 * Team/Practices
+* Saga
+* oidc
+* 分散トレーシング
+* user/kernel
+* マルチクラウド
 
 
 ## 要件定義
