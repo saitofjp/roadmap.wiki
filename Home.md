@@ -98,7 +98,7 @@
   * BASE/結果整合
   * CloudNative 
   * Batch/Stream Processing
-  * NoSQL
+  * NoSQL/列指向
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
