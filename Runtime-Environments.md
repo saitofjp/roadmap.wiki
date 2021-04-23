@@ -9,6 +9,10 @@
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱 [[Computer Science]]
 
 ## Linux/サーバー構築
+
+	
+	WindowsServer
+
 ## 冗⻑化/クラスタ
 
 * ⼆重化
@@ -24,7 +28,14 @@
 
 
 ## コンテナ
+
+* docker
+
 ## コンテナオーケストレーション
+
+
+	k8s
+
 ## クラウド / オンプレミス
 
 * オンプレミス
@@ -46,14 +57,3 @@
 
 * [Lv1から始めるWebサービスのインフラ構築](https://www.slideshare.net/itoyusaku/lv1web)
 
-
-
-
-
-```
-コンテナ管理	docker
-	k8s
-	
-	WindowsServer
-
-```
