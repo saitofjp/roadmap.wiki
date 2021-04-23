@@ -107,6 +107,7 @@
   * Project/Product
   * PMBOK
   * ファシリテーション
+  * 思考法
 * 🚧 [[Team/Culture]]
   * Team Building
   * 協調型組織/クロスファンクショナル
