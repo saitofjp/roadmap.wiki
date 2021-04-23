@@ -1,5 +1,6 @@
 * Team/Practices
 * user/kernel
+* PKI / Keroberos認証
 
 ## 要件定義
 
@@ -10,23 +11,7 @@
 
 * コンピュータグラフィックス
 
-## コンピュータサイエンス
-* JIT
-* オートマトンと正規言語
-* 計算モデル
-* コンピューターサイエンス 計算と戦略
 
-## アーキ
-* dci
-* Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
-* https://higayasuo.hatenablog.com/entry/20080519/1211183826
-* 技術的負債
-* 凝集度
-* CQRS/イベントソーシング//ドメイン駆動/OAuth/宣言的API/イベント駆動/サービスメッシュ
-* crdt
-* 契約的プログラミング
-* PKI / Keroberos認証
-* BDD
 
 
 ## 人物
