@@ -19,3 +19,6 @@
 * 分散トレーシング
 
 [Cloud Native Computing Foundation \- Wikipedia](https://ja.wikipedia.org/wiki/Cloud_Native_Computing_Foundation)
+
+* CQRS/イベントソーシング//ドメイン駆動/OAuth/宣言的API/イベント駆動/サービスメッシュ
+* crdt
