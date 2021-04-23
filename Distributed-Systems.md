@@ -13,5 +13,9 @@
 * サーキットブレイカ
 
 分散システムのパターンのあれ
+* サービスメッシュ
+* Saga
+* oidc
+* 分散トレーシング
 
 [Cloud Native Computing Foundation \- Wikipedia](https://ja.wikipedia.org/wiki/Cloud_Native_Computing_Foundation)
