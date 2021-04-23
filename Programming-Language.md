@@ -60,7 +60,7 @@ SVGは画像であり画像じゃない。
 * 例外/エラー処理
 * お勧め
   * 📜 [コンピュータプログラミングの概念・技法・モデル](https://www.shoeisha.co.jp/book/detail/9784798113463) が欲しい。
-  * 📜 実装パターン
+  * 📜 [実装パターン ケント・ベック](https://www.amazon.co.jp/dp/4894712873) JUnitの人が書いた本１ 
 
 ## パラダイム ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
@@ -68,12 +68,14 @@ SVGは画像であり画像じゃない。
 
   * 構造化プログラミング/構造化定理
   * オブジェクト指向プログラミング
+    * 📜 [Head Firstオブジェクト指向分析設計](https://www.oreilly.co.jp/books/9784873113494/) 読みやすく面白いのに飛躍的に理解できた本
   * デザインパターン
     * ソフトウェパターン/オブジェクト指向設計 💼[[Architectures]] 
   * 軽量プログラミング言語
     * 実行形態(インタプリタとコンパイラ)
   * 関数型プログラミング
     * クロージャ/高階関数
+    * 📜 [Javaによる関数型プログラミング](https://www.oreilly.co.jp/books/9784873117041/) JavaerならStreamの勉強にもなりお勧め
   * 宣言型/命令型プログラミング
 
 ## パラダイム  ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
@@ -90,3 +92,7 @@ SVGは画像であり画像じゃない。
 
 * [新人プログラマに知っておいてもらいたい人類がオブジェクト指向を手に入れるまでの軌跡 \- Qiita](https://qiita.com/hirokidaichi/items/591ad96ab12938878fe1)
 * [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
+* [Scala関数型デザイン＆プログラミング](https://book.impress.co.jp/books/1114101091)　Scalaでガチの関数型言語出来る本。個人的におすすめ
+* [なぜNullはダメか \| To Be Decided](https://www.kaitoy.xyz/2015/07/26/why-null-is-bad/) nullは犯罪
+* [オブジェクト指向エクササイズのススメ](https://www.slideshare.net/yojik/ss-1033616) オブジェクト指向プログラミングが飛躍的にレベル上がるやつ
+
