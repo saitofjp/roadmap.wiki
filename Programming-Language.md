@@ -58,6 +58,9 @@ SVGは画像であり画像じゃない。
 * 参照/スコープ
 * マルチスレッド/プロセス
 * 例外/エラー処理
+* お勧め
+  * 📜 [コンピュータプログラミングの概念・技法・モデル](https://www.shoeisha.co.jp/book/detail/9784798113463)
+  * 📜 実装パターン
 
 ## パラダイム ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
