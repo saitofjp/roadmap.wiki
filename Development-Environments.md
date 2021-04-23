@@ -184,6 +184,7 @@ for-iループしてるなよてめー
 
 ## 📜 Resources
 
+* [『Team Geek』読んだ ~HRT\(謙虚/尊敬/信頼\)の精神を知り会社でサバイブしていく方法~ \- Hack Your Design\!](https://blog.toshimaru.net/team-geek/)
 * [肥大化したActiveRecordモデルをリファクタリングする7つの方法（翻訳）](https://techracho.bpsinc.jp/hachi8833/2021_01_07/14738)
 * [Git チームワークフロー: マージ \(merge\)、それともリベース \(rebase\) ? \- Atlassian Japan 公式ブログ \| アトラシアン株式会社](https://www.atlassian.com/ja/blog/author/npaolucci)
 * [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/)
