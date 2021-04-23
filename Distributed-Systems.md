@@ -13,3 +13,5 @@
 * サーキットブレイカ
 
 分散システムのパターンのあれ
+
+[Cloud Native Computing Foundation \- Wikipedia](https://ja.wikipedia.org/wiki/Cloud_Native_Computing_Foundation)
