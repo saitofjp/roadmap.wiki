@@ -77,3 +77,5 @@ Scalability
 Availability
 
 ## 📜 Resources
+
+* システムパフォーマンス
