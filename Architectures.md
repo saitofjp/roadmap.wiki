@@ -34,6 +34,14 @@
 
 ## toy box
 
+* dci
+* Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
+* https://higayasuo.hatenablog.com/entry/20080519/1211183826
+* 技術的負債
+* 凝集度
+* 契約的プログラミング
+* BDD
+
 * アスペクト志向
 
 * プレゼンテーションパターン MVM
