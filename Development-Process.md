@@ -29,6 +29,11 @@ Production Readinessは、最近使われ始めました。まあ意味的には
   * kanban
   * lean
 
+
+## アジャイル開発Practices
+
+ペアプロ/モブプロ
+
 ## ウォーターフォール
 
 * 工程
