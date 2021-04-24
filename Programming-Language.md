@@ -81,7 +81,7 @@ SVGは画像であり画像じゃない。
   * Modenなあれそれ
     * [null安全でない言語は、もはやレガシー言語だ \- Qiita](https://qiita.com/koher/items/e4835bd429b88809ab33)
     * [getter/setterとはなんだったのか \- プログラマーの脳みそ](https://nagise.hatenablog.jp/entry/20141010/1412930502)
-　  * 宣言型/命令型プログラミング
+　  * 宣言的
     * Immutable object
 
 ## パラダイム  ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
