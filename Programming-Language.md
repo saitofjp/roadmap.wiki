@@ -32,6 +32,8 @@
 * Scala(永遠の次世代w)
 * Rust
 
+* 📜 [イマドキと言われる言語機能について](https://keens.github.io/slide/imadokitoiwarerugengokinounitsuite/)
+
 ## その他の言語
 
 SVGは画像であり画像じゃない。
