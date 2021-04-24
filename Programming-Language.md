@@ -78,7 +78,11 @@ SVGは画像であり画像じゃない。
   * 関数型プログラミング
     * クロージャ/高階関数
     * 📜 [Javaによる関数型プログラミング](https://www.oreilly.co.jp/books/9784873117041/) JavaerならStreamの勉強にもなりお勧め
-  * 宣言型/命令型プログラミング
+  * Modenなあれそれ
+    * [null安全でない言語は、もはやレガシー言語だ \- Qiita](https://qiita.com/koher/items/e4835bd429b88809ab33)
+    * [getter/setterとはなんだったのか \- プログラマーの脳みそ](https://nagise.hatenablog.jp/entry/20141010/1412930502)
+　  * 宣言型/命令型プログラミング
+    * Immutable object
 
 ## パラダイム  ![Good to know](https://shields.io/badge/-Good%20to%20know-success)
 
@@ -97,5 +101,3 @@ SVGは画像であり画像じゃない。
 * [Scala関数型デザイン＆プログラミング](https://book.impress.co.jp/books/1114101091)　Scalaでガチの関数型言語出来る本。個人的におすすめ
 * [なぜNullはダメか \| To Be Decided](https://www.kaitoy.xyz/2015/07/26/why-null-is-bad/) nullは犯罪
 * [オブジェクト指向エクササイズのススメ](https://www.slideshare.net/yojik/ss-1033616) オブジェクト指向プログラミングが飛躍的にレベル上がるやつ
-* [null安全でない言語は、もはやレガシー言語だ \- Qiita](https://qiita.com/koher/items/e4835bd429b88809ab33)
-* [getter/setterとはなんだったのか \- プログラマーの脳みそ](https://nagise.hatenablog.jp/entry/20141010/1412930502)
