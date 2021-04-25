@@ -34,7 +34,7 @@
 ## toy box
 
 * dci
-* Comparison of Architecture presentation patterns MVP(SC),MVP(PV),PM,MVVM and MVC - CodeProject.pdf
+[Comparison of Architecture presentation patterns MVP\(SC\),MVP\(PV\),PM,MVVM and MVC \- CodeProject](https://www.codeproject.com/Articles/66585/Comparison-of-Architecture-presentation-patterns-M)
 * https://higayasuo.hatenablog.com/entry/20080519/1211183826
 * 技術的負債
 * 凝集度
