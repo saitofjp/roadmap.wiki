@@ -64,3 +64,6 @@ AWS他
 ```
 
 エンタープライズAWS導入ガイド
+
+
+* [普通のプログラマーがAWSをゼロから勉強するためにやったことと現在の勉強方法 \| DevelopersIO](https://dev.classmethod.jp/articles/aws-how-to-study-for-beginner/)
