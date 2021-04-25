@@ -57,4 +57,4 @@
 ## 📜 Resources
 
 * [Lv1から始めるWebサービスのインフラ構築](https://www.slideshare.net/itoyusaku/lv1web)
-
+* [クラスタシステムとは？概要や目的、歴史、種類を解説 \| ビジネス継続とITについて考える](https://bcblog.sios.jp/drbd-what-is-clustersystem/)
