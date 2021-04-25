@@ -14,3 +14,6 @@ UML
 DOA データ中心アプローチ
 MDA 
 * 業務分析と業務フロ
+
+
+[Technical Writing  \|  Google Developers](https://developers.google.com/tech-writing)
