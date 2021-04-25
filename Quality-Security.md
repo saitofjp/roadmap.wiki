@@ -81,4 +81,5 @@ Availability
 ## 📜 Resources
 
 * システムパフォーマンス
-[JSON Web Token の効用 \- Qiita](https://qiita.com/kaiinui/items/21ec7cc8a1130a1a103a)
+* [JSON Web Token の効用 \- Qiita](https://qiita.com/kaiinui/items/21ec7cc8a1130a1a103a)
+* MFA
