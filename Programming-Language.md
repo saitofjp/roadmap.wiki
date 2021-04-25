@@ -62,6 +62,8 @@ SVGは画像であり画像じゃない。
 * お勧め
   * 📜 [コンピュータプログラミングの概念・技法・モデル](https://www.shoeisha.co.jp/book/detail/9784798113463) が欲しい。
   * 📜 [実装パターン ケント・ベック](https://www.amazon.co.jp/dp/4894712873) JUnitの人が書いた本１ 
+  * * [新人プログラマに知ってもらいたいメソッドを読みやすく維持するいくつかの原則 \- Qiita](https://qiita.com/hirokidaichi/items/c9a76191216f3cc6c4b2)
+
 
 ## パラダイム ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important)
 
@@ -95,7 +97,6 @@ SVGは画像であり画像じゃない。
 
 ## 📜 Resources
 
-* [新人プログラマに知ってもらいたいメソッドを読みやすく維持するいくつかの原則 \- Qiita](https://qiita.com/hirokidaichi/items/c9a76191216f3cc6c4b2)
 * [新人プログラマに知っておいてもらいたい人類がオブジェクト指向を手に入れるまでの軌跡 \- Qiita](https://qiita.com/hirokidaichi/items/591ad96ab12938878fe1)
 * [例外設計における大罪](https://www.slideshare.net/t_wada/exception-design-by-contract)
 * [Scala関数型デザイン＆プログラミング](https://book.impress.co.jp/books/1114101091)　Scalaでガチの関数型言語出来る本。個人的におすすめ
