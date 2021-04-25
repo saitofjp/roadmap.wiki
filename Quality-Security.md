@@ -55,6 +55,8 @@
 OWASP
 Same-origin policy/Content Security Policy/
 
+HTML5時代のsecurity [Webアプリ開発者のためのHTML5セキュリティ入門](https://www.slideshare.net/muneakinishimura/webhtml5-31749532)
+
 ## 認証/認可
 
 OAuth2/OIDC
