@@ -48,3 +48,6 @@ OS	Windows
 	Linux
 	WindowsServer
 	CPU/メモリ/スレッド
+
+
+[コンピューター ネットワークの基礎 \- Learn \| Microsoft Docs](https://docs.microsoft.com/ja-jp/learn/modules/network-fundamentals/)
