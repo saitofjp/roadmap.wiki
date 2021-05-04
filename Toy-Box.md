@@ -5,7 +5,7 @@
 * レイテンシ/スループット/可用性 -> SLO
 * コンシステントハッシング
 * https://cio.go.jp/guides#guidebook
-
+https://github.com/jwasham/coding-interview-university
 ## 要件定義
 
 * kj法
