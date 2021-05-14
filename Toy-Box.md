@@ -1,3 +1,5 @@
+* https://cs50.jp/
+
 * Team/Practices
 * user/kernel
 * PKI / Keroberos認証
