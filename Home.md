@@ -91,16 +91,16 @@
   * ロードバランシング
   * レプリケーション/パーティショニング
   * キャッシング
+  * NoSQL
   * 非同期/メッセージング
   * チューニング
-  * BigData
 * 🚧 [[Distributed Systems]]
   * Microservices/SOA
   * BASE/結果整合
   * オブザーバビリティ
   * CloudNative 
   * Batch/Stream Processing
-  * NoSQL/列指向
+  * BigData/列指向
 * 🚧 [[Requirements]]
   * 要求/要件
   * 設計/仕様
