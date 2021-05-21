@@ -28,7 +28,7 @@
 特徴は、シンプル,モダンなオブジェクト指向プログラミング,関数型言語との記述レベルでの統合, 並行並列処理時のメモリ管理の安全性と信頼性。
 
 * GO
-* Kotolin
+* Kotlin
 * Scala(永遠の次世代w)
 * Rust
 * 📜 [イマドキと言われる言語機能について](https://keens.github.io/slide/imadokitoiwarerugengokinounitsuite/)
