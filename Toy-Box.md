@@ -5,9 +5,9 @@
 * PKI / Keroberos認証
 * [ソフトウェアアーキテクチャの歴史 \- tasuwo's notes](https://scrapbox.io/tasuwo/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%81%AE%E6%AD%B4%E5%8F%B2)
 * SLO
-* コンシステントハッシング
 * https://cio.go.jp/guides#guidebook
 https://github.com/jwasham/coding-interview-university
+
 ## 要件定義
 
 * kj法
@@ -37,22 +37,22 @@ https://github.com/jwasham/coding-interview-university
 * マスタリングTCP/IP 入門編 第5版
 * Infrastructure as Code
 * コンピュータはなぜ動くのか　知っておきたいハードウエア＆ソフトウエアの基礎知識のレビュー
-* アジャイルな本
 * Effective
 * チームジャーニー
-* アジャイルサムライ
+
 * 人工知能は人間を超えるか 
 * レガシーコード改善ガイド
 * ノンデザイナーズ・デザインブック
 
 ## 移動する
 
-* アジャイルソフトウェ要求
 * ネットワークはなぜつながるのか 
-* 開発プロセス ipa
 * SRE
 * 分散デザインパターン
 * データ指向アプリケーションデザイン
 * プロダクションレディマイクロサービス
 * モノリスからマイクロサービスへ ――モノリスを進化させる実践移行ガイド
 * マイクロサービスパターン［実践的システムデザインのためのコード解説］
+
+
+
