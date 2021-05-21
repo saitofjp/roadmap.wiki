@@ -86,7 +86,7 @@
   * Enterprise Architecture
   * Development Methodology/Principles 
 * 🚧 [[Large-scale Systems]]
-  * CAP理論/スケーリング
+  * スケーラビリティ/アベイラビリティ
   * ロードバランサー
   * レプリケーション/パーティショニング
   * キャッシング
