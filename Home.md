@@ -45,12 +45,6 @@
   * CI/CD
   * ステージング環境
   * Production Readiness
-* 🚧 [[Runtime Environments]]
-  * Linux/サーバー構築
-  * 冗⻑化/クラスタ
-  * コンテナ/オーケストレーション
-  * クラウド/オンプレミス
-  * サーバレス/クラウドネイティブ
 * ⛏️ [[Quality/Security]]
   * 品質属性/非機能要件
   * リーダブルコード
@@ -58,6 +52,12 @@
   * 認証/認可
   * Scalability/Availability
   * 性能/負荷
+* 🚧 [[Runtime Environments]]
+  * Linux/サーバー構築
+  * 冗⻑化/クラスタ
+  * コンテナ/オーケストレーション
+  * クラウド/オンプレミス
+  * サーバレス/クラウドネイティブ
 * 🚧 [[Operations]]
   * 構成管理/IaC
   * 変更/リリース管理
