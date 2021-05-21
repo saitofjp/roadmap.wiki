@@ -85,7 +85,7 @@
   * Software Architecture
   * Enterprise Architecture
   * Development Methodology/Principles 
-* 🚧 [[Large-scale Systems]]
+* [[Large-scale Systems]]
   * スケーラビリティ/レイテンシ
   * アベイラビリティ/CAP理論
   * ロードバランシング
