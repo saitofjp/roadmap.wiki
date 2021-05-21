@@ -11,6 +11,7 @@ BtoCの隆盛により、ラージスケールではないサービスが難し�
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) レプリケーション/パーティショニング
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 非同期処理
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) NoSQL
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 💼[[Distributed Systems]] マイクロサービス
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) キャッシング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) メッセージパッシング
 * ![Good to know](https://shields.io/badge/-Good%20to%20know-success) チューニング　
@@ -211,3 +212,4 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 ## 📜 Resources
 
 * [［Web開発者のための］大規模サービス技術入門](https://gihyo.jp/book/2010/978-4-7741-4307-1)　はてなのサービスが大規模化の事例。少し古いがラージスケールの勘所の歴史書感
+* [O'Reilly Japan \- データ指向アプリケーションデザイン](https://www.oreilly.co.jp/books/9784873118703/) スケーラビリティのボトルネックはストレージ。ストレージを再考して、分散システム化
