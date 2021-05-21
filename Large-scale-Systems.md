@@ -106,7 +106,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 なぜ非同期処理が必要か？APIで例えるとリクエストのレスポンスの一貫性が失われたり、単純な話ではない。
 ていうか、バッチ処理も非同期処理だよね。
 
-* C10K問題
+
 * 非同期処理をステムの基本アーキテクチャ
   * キュー
   * ワーカー
@@ -121,8 +121,9 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
   * 設計時の注意
     * キューの溢れ
     * バックプレッシャー
-* 平行/並列/非同期 の違い
-  * BIO/NIO
+* NIO/BIO
+  * C10K問題
+  * 平行/並列/非同期 の違い
   * マルチスレッド
 
 ## メッセージパッシング
