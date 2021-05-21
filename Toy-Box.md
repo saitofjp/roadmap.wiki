@@ -4,7 +4,7 @@
 * user/kernel
 * PKI / Keroberos認証
 * [ソフトウェアアーキテクチャの歴史 \- tasuwo's notes](https://scrapbox.io/tasuwo/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%81%AE%E6%AD%B4%E5%8F%B2)
-* レイテンシ/スループット/可用性 -> SLO
+* SLO
 * コンシステントハッシング
 * https://cio.go.jp/guides#guidebook
 https://github.com/jwasham/coding-interview-university
