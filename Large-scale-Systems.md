@@ -19,13 +19,12 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
   * レイテンシが悪いとスループットは下がる 
   * HTTPのチューニングに必須
 
-## アベイラビリティ　と　CAP理論
+## アベイラビリティ(Availability)とCAP理論
 
 正常に継続的に処理できる能力
 
 * 可用性とも
   * 冗長化との関係
-　* 
 * CAP理論
   * 一貫性
   * RDBMSが担保してるもの
