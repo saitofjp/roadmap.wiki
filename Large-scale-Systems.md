@@ -50,6 +50,11 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
   * クライアントに適した場所に配置してしまう。
 
 ## レプリケーション/シャーディング/フェデレーション
+
+## シャーディング
+
+コンシステントハッシング
+
 ## キャッシング
 ## チューニング
 ## 非同期
