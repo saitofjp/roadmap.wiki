@@ -1,17 +1,35 @@
-[［Web開発者のための］大規模サービス技術入門](https://gihyo.jp/book/2010/978-4-7741-4307-1)
+BtoCの隆盛により、ラージスケールではないサービスが難しく。洗練されたアーキテクチャは、アプリケーション構築そのものへフィードバックも始まっています。そのため、アクセス数が低いので関係ない。と言い難くなったのが昨今の状況です。
 
+また、近年はSNSの話題等で、急激にアクセスが増える状況が増え、それに対処する仕組みも重要になってきています。
+
+単純に大規模にするというイメージですが、トレードオフの関係が非常に多いのも特徴です。採用するアーキテクチャは、何を獲得して何を失ってるか理解することが重要です。CAP定理等などが象徴的でしょう。
+
+
+## 🗺 Roadmap
+
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) スケーラビリティとアベイラビリティ
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) レプリケーション/パーティショニング
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 非同期処理
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) NoSQL
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) キャッシング
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) メッセージパッシング
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) チューニング　
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) 別視点からまとめただけ 💼[[Runtime Environments]]
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) OSとかネットワークも基礎 💼[[OS/Networking]]
+
+## お勧め
+
+ぶっちゃけ元ネタ。
 https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
-## スケーラビリティとアベイラビリティ
-
-トレードオフの関係が多い。採用するアーキテクチャは、何を獲得して何を失ってるかが大事。CAP定理理解するのが一番。
 
 ## スケーラビリティ（Scalability）と　レイテンシ
 
-処理量の増大に適応できる能力
+処理量の増大に適応できる能力。
 
 * 捌ける量を増やす
   * スケールアウト
+   * スケールアウトと急激な負荷
   * スケールアップ
 * 捌ける性能
   * レイテンシ
@@ -21,7 +39,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 ## アベイラビリティ(Availability)とCAP理論
 
-正常に継続的に処理できる能力
+正常に継続的に処理できる能力。
 
 * アベイラビリティとは可用性とも
   * 冗長化との関係
@@ -29,23 +47,25 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
   * 一貫性
   * RDBMSが担保してるもの
 
-## ロードバランシング
+## ロードバランシング(負荷分散)
 
-台数を増やしても1台にリクエストが集中したら意味がない。
-リクエストの集中をホットノードと呼んだり。
+台数を増やしても1台にリクエストが集中したら意味がない。リクエストの集中をホットノードと呼ぶことも。
 
-経路を意識することで、層によって方法が異なる。
+経路を意識することが大事。層によって方法が異なる。
 
-* DNS
-  * クライアントの経路をそもそも分ける。
+* DNSラウンドロビン
+  * クライアントの経路を分ける。
 * ロードバランサー
-  * 後続への経路を分ける。
-  * どのように分けるかで機能が異なる。
-    * ユーザーのセッションになるとレイヤ7
-    * レイヤが高いほど高機能低パフォーマンス。だったが近年パフォーマンスはほぼほぼ気にしない。。
+  * 後続の経路を分ける。
+    * FWなどの機能拡張も
+  * 振り分けの方法
+    * ラウンドロビン/リースト
+    * セッションの維持
+    * レイヤによって機能違う。高いほど高機能/低パフォーマンス。近年パフォーマンスはほぼほぼ気にしない。。
 * リバースプロキシ
-  * ロードバランシング目的ではないことが多いがここに
-  * アプリケーションの直前
+  * ロードバランシング目的ではないことも
+　* アプリケーションの手前
+  * HTTPDサーバーなどの機能が多い
 * アプリケーションの分散システム化
   * マイクロサービス...
 * CDN
@@ -53,7 +73,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 ## レプリケーション/パーティショニング
 
-ストレージのスケーラビリティは難しい。CAP定理が突き刺さる
+ストレージのスケーラビリティは難しい。CAP定理が突き刺さる。
 
 * レプリケーション
   * 複製
@@ -83,7 +103,8 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 ## キャッシング
 
 キャッシュは、パフォーマンス改善に絶大な効果を発揮することが多いです。
-ただし、データの不整合等の致命的な問題も
+
+ただし、データの不整合等の致命的な問題が身近になる。安易なキャッシュは身を亡ぼす。
 
 * 箇所
   * クライアント
@@ -164,14 +185,29 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 ## チューニング
 
-レイテンシの9割は、IO問題。ディスクIO。ネットワークIO。
-安易に処理を見直すのがよろしくない理由
+レイテンシの9割は、IO問題。ディスクIO。ネットワークIO。Javaコード数千行 vs API一回では、勝負にならないぐらいAPIが遅い。
+安易に処理を見直すのよろしくない。モニタリングが大事。
 
-* HTTPDチューニング
-  * レイテンシと同時接続
-* DBレベル
-  * SQLチューニング
+* モニタリング
+  * ロードアベレージ/メモリ関連/CPU関連
+* RDBMS
+  * バッファプーリング
+  * SQLチューニング/インデックス/Explain
+  * N+1/Eager loading
   * 非正規化
-* OSレベル
+* HTTPD
+  * レイテンシと同時接続
+* OS/Network
   * Disk IO と メモリ
-  * 大きく沢山になればなるほど、小さいチューニングが効く
+  * 大規模になればなるほど、小さいチューニングが効く
+  * ネットワーク帯域/IP渇水
+* アプリケーション
+  * 処理/データアルゴリズムの変更
+    * 計算量
+  * リアーキテクチャ
+    * インデックスサービスの導入
+    * 非同期処理 
+
+## 📜 Resources
+
+* [［Web開発者のための］大規模サービス技術入門](https://gihyo.jp/book/2010/978-4-7741-4307-1)　はてなのサービスが大規模化の事例。少し古いがラージスケールの勘所の歴史書感
