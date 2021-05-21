@@ -72,7 +72,7 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 * https://en.wikipedia.org/wiki/Software_development_process
 
 * [「アジャイルな組織」の理想形とは？ \- Graat（グラーツ）](https://www.graat.co.jp/blogs/cjurncd942v4u083076vhd3ih)
-
+* アジャイルサムライ
 
 ## ToyBox
 
