@@ -117,3 +117,4 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
   * 非正規化
 * OSレベル
   * Disk IO と メモリ
+  * 大きく沢山になればなるほど、小さいチューニングが効く
