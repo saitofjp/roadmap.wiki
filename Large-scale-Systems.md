@@ -44,6 +44,8 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 * リバースプロキシ
   * ロードバランシング目的ではないことが多いがここに
   * アプリケーションの直前
+* アプリケーションの分散システム化
+  * マイクロサービス...
 * CDN
   * クライアントに適した場所に配置してしまう。
 
