@@ -4,7 +4,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 ## スケーラビリティとアベイラビリティ
 
-トレードオフの関係が多い。採用するアーキテクチャは、何を獲得して何を失ってるかが大事。
+トレードオフの関係が多い。採用するアーキテクチャは、何を獲得して何を失ってるかが大事。CAP定理理解するのが一番。
 
 ## スケーラビリティ（Scalability）と　レイテンシ
 
@@ -81,6 +81,9 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 * NoSQL を選ぶ理由
 
 ## キャッシング
+
+キャッシュは、パフォーマンス改善に絶大な効果を発揮することが多いです。
+ただし、データの不整合等の致命的な問題も
 
 * 箇所
   * クライアント
