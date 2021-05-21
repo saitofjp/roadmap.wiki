@@ -61,3 +61,8 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 * ポーリング
 
 ## BigData
+
+キャッシング
+NoSQL
+非同期/メッセージング
+チューニング
