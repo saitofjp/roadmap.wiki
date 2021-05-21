@@ -49,9 +49,9 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 * CDN
   * クライアントに適した場所に配置してしまう。
 
-## レプリケーション/シャーディング/フェデレーション
+## レプリケーション/パーティショニング
 
-## シャーディング
+## シャーディング/ フェデレーション
 
 コンシステントハッシング
 
