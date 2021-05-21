@@ -112,6 +112,9 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 ## チューニング
 
+レイテンシの9割は、IO問題。ディスクIO。ネットワークIO。
+安易に処理を見直すのがよろしくない理由
+
 * DBレベル
   * SQLチューニング
   * 非正規化
