@@ -96,6 +96,7 @@
 * 🚧 [[Distributed Systems]]
   * Microservices/SOA
   * BASE/結果整合
+  * オブザーバビリティ（可観測性）
   * CloudNative 
   * Batch/Stream Processing
   * NoSQL/列指向
