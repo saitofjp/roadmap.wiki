@@ -4,13 +4,17 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 
 
-## スケーラビリティと CAP理論
+## スケーラビリティ（scalability）と CAP理論
 
 * スケーラビリティ
 * レイテンシー vs スループット
 * CAP理論
   * 一貫性
   * RDBMSが担保してるもの
+
+## 可用性 (Availability)
+
+
 
 ## ロードバランサー
 ## レプリケーション/シャーディング/フェデレーション
