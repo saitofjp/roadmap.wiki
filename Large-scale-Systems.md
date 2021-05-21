@@ -30,8 +30,9 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 * 捌ける量を増やす
   * スケールアウト
-   * スケールアウトと急激な負荷
+   * オートスケールとタイムラグ
   * スケールアップ
+   * スケールアップに頼れない理由 
 * 捌ける性能
   * レイテンシ
   * スループット
