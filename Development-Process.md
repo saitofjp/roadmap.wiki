@@ -76,4 +76,5 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 ## ToyBox
 
-開発プロセス ipa
+* 開発プロセス ipa
+* アジャイルソフトウェ要求
