@@ -81,7 +81,7 @@
 * 🚧 [[OS/Networking]]
   * OSの機能
   * コンピュータネットワーク
-* 🚧 [[Architectures]]
+* ⛏️ [[Architectures]]
   * Software Architecture
   * Enterprise Architecture
   * Development Methodology/Principles 
