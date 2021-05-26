@@ -2,6 +2,8 @@
 
 Production Readinessは、最近使われ始めました。まあ意味的には、そのままです。従来開発者が立ち入らない世界
 
+[システム開発ライフサイクル \- Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%96%8B%E7%99%BA%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB)
+
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
