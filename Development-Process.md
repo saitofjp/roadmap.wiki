@@ -82,3 +82,13 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 * 開発プロセス ipa
 * アジャイルソフトウェ要求
+* チームジャーニー
+* アジャイルな見積もり　https://www.amazon.co.jp/dp/B00IR1HYGW
+[エッセンシャルスクラム（和智 右桂 和智 右桂 髙木 正弘 髙木 正弘 Kenneth S\. Rubin 岡澤 裕二 岡澤 裕二 角 征典 角 征典）｜翔泳社の本](https://www.shoeisha.co.jp/book/detail/9784798130507)
+
+
+アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣
+スクラムブートキャンプ
+Being Geek
+アイデアを組織に広めるための
+
