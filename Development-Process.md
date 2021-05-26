@@ -93,4 +93,4 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 スクラムブートキャンプ
 Being Geek
 アイデアを組織に広めるための
-
+[アジャイルソフトウェア開発の奥義 第2版 オブジェクト指向開発の神髄と匠の技 \| ロバート・C・マーチン, Robert C\. Martin, 瀬谷 啓介 \|本 \| 通販 \| Amazon](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
