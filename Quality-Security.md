@@ -60,7 +60,7 @@ HTML5時代のsecurity [Webアプリ開発者のためのHTML5セキュリティ
 ## 認証/認可
 
 OAuth2/OIDC
-
+[はじめに｜認証と認可の超サマリ　OAuth とか OpenID Connect とか SAML とかをまとめてざっと把握する本](https://zenn.dev/suzuki_hoge/books/2021-05-authentication-and-authorization-0259d3f/viewer/opening)
 ## Scalability/Availability
 
 
