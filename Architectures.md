@@ -65,3 +65,4 @@
 
 * [The Twelve\-Factor App （日本語訳）](https://12factor.net/ja/)
 [契約による設計の紹介 \- Hatena Developer Blog](https://developer.hatenastaff.com/entry/2016/09/01/163542)
+[Microsoftアプリケーションアーキテクチャガイド、第2版\| Microsoft Docs](https://docs.microsoft.com/ja-jp/previous-versions/msp-n-p/ff650706(v=pandp.10))
