@@ -38,11 +38,10 @@ https://github.com/jwasham/coding-interview-university
 * Infrastructure as Code
 * コンピュータはなぜ動くのか　知っておきたいハードウエア＆ソフトウエアの基礎知識のレビュー
 * Effective
-* チームジャーニー
-
 * 人工知能は人間を超えるか 
 * レガシーコード改善ガイド
 * ノンデザイナーズ・デザインブック
+* 絵で見てわかるインフラ
 
 ## 移動する
 
