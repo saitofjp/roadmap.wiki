@@ -35,9 +35,9 @@ Production Readinessは、最近使われ始めました。まあ意味的には
   * kanban トヨタ略
    * lean トヨタ略
 
-##　アジャイル開発のポイント
+## アジャイル宣言の背後にある原則
 
-いうてもマニュフェストに集約されておる
+[アジャイル宣言の背後にある原則](http://agilemanifesto.org/iso/ja/principles.html)
 
 ## アジャイル開発Practices
 
