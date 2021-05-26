@@ -17,3 +17,5 @@ MDA
 
 
 [Technical Writing  \|  Google Developers](https://developers.google.com/tech-writing)
+
+[ITシステム開発徹底攻略：書籍案内｜技術評論社](https://gihyo.jp/book/2013/978-4-7741-5615-6)
