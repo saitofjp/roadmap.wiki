@@ -101,6 +101,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
   * トランザクション(ACID特性) RDBMSが優れすぎてるだけ
   * 結合や検索
 * NoSQL を選ぶ理由
+* 📜 [NoSQLデータモデリング技法](https://gist.github.com/matope/2396234)
 
 ## キャッシング
 
