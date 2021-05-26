@@ -44,3 +44,4 @@ Fortran
 * オートマトンと正規言語
 * 計算モデル
 * コンピューターサイエンス 計算と戦略
+[（概要）コンピュータ・システム　～プログラマの視点から～](http://www.nts-book.co.jp/item/detail/summary/it/20190200_48.html)
