@@ -92,3 +92,4 @@ Availability
 * [JSON Web Token の効用 \- Qiita](https://qiita.com/kaiinui/items/21ec7cc8a1130a1a103a)
 * MFA
 [徳丸本に載っていないWebアプリケーションセキュリティ](https://www.slideshare.net/ockeghem/phpcondo)
+https://www.ogis-ri.co.jp/otc/hiroba/technical/JavaPress_ISO9126/index.html
