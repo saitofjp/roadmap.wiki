@@ -37,6 +37,11 @@
  * 管理者に連絡が必要なエラー
 * ログ
 
+## 技術的負債
+
+https://note.com/cyberz_cto/n/n26f535d6c575#HPZ6C
+技術的負債/凝集/結合度/Clean Architecture 
+
 ## リーダブルコード
 
 とりあえず読め。
