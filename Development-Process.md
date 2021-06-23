@@ -2,8 +2,6 @@
 
 Production Readinessは、最近使われ始めました。まあ意味的には、そのままです。従来開発者が立ち入らない世界
 
-[システム開発ライフサイクル \- Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%96%8B%E7%99%BA%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB)
-
 ## 🗺 Roadmap
 
 * ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
@@ -11,6 +9,10 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 * ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
 * ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
 
+## お勧め
+
+📜 [Application Development Oveview](https://www.slideshare.net/Yanagi/application-development-oveview)
+16P～ここで扱ってることが、ほぼ網羅して、丁寧にまとめてあって勧め。
 
 ## 方法論
 
@@ -65,10 +67,12 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 * アジャイルな見積もり　https://www.amazon.co.jp/dp/B00IR1HYGW
 
-## ウォーターフォールとソフトウエア開発工程
+## チームマネジメントとしての一般化
 
-ソフトウエア開発工程は16p～45p辺りが非常に分かりやすくまとまっててお勧め。別のページもすばらしいけど。
-[Application Development Oveview](https://www.slideshare.net/Yanagi/application-development-oveview)
+* スクラム
+* フィードバック
+
+## ウォーターフォールとソフトウエア開発工程
 
 * ウォーターフォールの問題点
   * 後戻りできない。と誤解されがちですが、変更管理を含めれば可能です。
@@ -125,10 +129,13 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 ## CI/CD
 
-CI/CDの違いはテストに出ます。
+CI/CDの違いはテストに出ます。語りつくして飽きてるので雑ｗ
+絵で分かるやつ
 
 * CI
+  * 継続してbuild/テストする
 * CD 
+  * 継続してdeployする
 * 構成要素
   * CIツール Jenkins
 　* アーティファクト(成果物)管理
@@ -153,14 +160,12 @@ CI/CDの違いはテストに出ます。
 * アジャイルサムライ
 スクラムブートキャンプ
 [アジャイルソフトウェア開発の奥義 第2版 オブジェクト指向開発の神髄と匠の技 \| ロバート・C・マーチン, Robert C\. Martin, 瀬谷 啓介 \|本 \| 通販 \| Amazon](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
-
-Being Geek
+* チームジャーニー
+* アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣
+* Being Geek
 アイデアを組織に広めるための
 
 ## ToyBox
 
 * アジャイルソフトウェ要求
-* チームジャーニー
-
-アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣
 
