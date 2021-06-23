@@ -59,6 +59,12 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 * ペアプロ/モブプロ
 * スゥオーミング
 
+## アジャイル開発は計画しないんでしょ
+
+読んどけ
+
+* アジャイルな見積もり　https://www.amazon.co.jp/dp/B00IR1HYGW
+
 ## ウォーターフォールとソフトウエア開発工程
 
 * ウォーターフォールの問題点
@@ -82,12 +88,37 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 * プロジェクトマネジメントの関係性
   * PMBOK
 
-## テスト
+## テストとQA
 
-* 単体テスト/結合テスト/システムテスト
-* 受入テスト/負荷テスト/運用テスト
-* テストエンジニア
-* BBD(テストじゃないが)
+実は深い世界。
+
+* IEEE Std 829
+  * テスト計画
+  * テスト設計仕様書
+  * テストケース仕様書
+  * テストAudit
+  * テストレポート 
+  * テストインシデント管理
+* QA(品質保証)
+  * ソフトウェアテストは、品質保証プロセスの一つ
+  * コードレビューや変更構成管理も品質保証の一部
+* 性能テスト/機能テスト
+* 検証/妥当性
+  * 検証 設計の仕様通り
+  * 妥当性 エンドユーザーの意図通り
+  * 受入テスト
+* トップダウンとボトムアップ
+* ホワイトボックス/ブラックボックス
+* 単体テスト/結合テスト(システムテスト)
+* 回帰テスト
+* 指標
+  * 信頼度成長曲線/バグ収束曲線
+* データベーステスト/セキュリティテスト
+* 方法論
+  * BBD(テストじゃないが)
+  * テスト自動化
+  * 静的解析
+  * [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/)
 
 ## CI/CD
 
@@ -113,21 +144,21 @@ CI/CDの違いはテストに出ます。
 
 * https://en.wikipedia.org/wiki/Software_development_process
 
+[エッセンシャルスクラム（和智 右桂 和智 右桂 髙木 正弘 髙木 正弘 Kenneth S\. Rubin 岡澤 裕二 岡澤 裕二 角 征典 角 征典）｜翔泳社の本](https://www.shoeisha.co.jp/book/detail/9784798130507)
+
 * [「アジャイルな組織」の理想形とは？ \- Graat（グラーツ）](https://www.graat.co.jp/blogs/cjurncd942v4u083076vhd3ih)
 * アジャイルサムライ
+スクラムブートキャンプ
+[アジャイルソフトウェア開発の奥義 第2版 オブジェクト指向開発の神髄と匠の技 \| ロバート・C・マーチン, Robert C\. Martin, 瀬谷 啓介 \|本 \| 通販 \| Amazon](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
+
+Being Geek
+アイデアを組織に広めるための
 
 ## ToyBox
 
-* 開発プロセス ipa
 * アジャイルソフトウェ要求
 * チームジャーニー
-* アジャイルな見積もり　https://www.amazon.co.jp/dp/B00IR1HYGW
-[エッセンシャルスクラム（和智 右桂 和智 右桂 髙木 正弘 髙木 正弘 Kenneth S\. Rubin 岡澤 裕二 岡澤 裕二 角 征典 角 征典）｜翔泳社の本](https://www.shoeisha.co.jp/book/detail/9784798130507)
-* [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/)
 
 [Application Development Oveview](https://www.slideshare.net/Yanagi/application-development-oveview)
 アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣
-スクラムブートキャンプ
-Being Geek
-アイデアを組織に広めるための
-[アジャイルソフトウェア開発の奥義 第2版 オブジェクト指向開発の神髄と匠の技 \| ロバート・C・マーチン, Robert C\. Martin, 瀬谷 啓介 \|本 \| 通販 \| Amazon](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
+
