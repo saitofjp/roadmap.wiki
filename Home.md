@@ -138,6 +138,8 @@
   * Machine Learning
   * DWH / Data Lake
   * Image processing
+* 🚧 [[Data Science]]
+  * 統計解析
 * 🚧 [[IT/Business]]
   * IOT/Robot
   * Blockchain
