@@ -67,6 +67,9 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 ## ウォーターフォールとソフトウエア開発工程
 
+ソフトウエア開発工程は16p～45p辺りが非常に分かりやすくまとまっててお勧め。別のページもすばらしいけど。
+[Application Development Oveview](https://www.slideshare.net/Yanagi/application-development-oveview)
+
 * ウォーターフォールの問題点
   * 後戻りできない。と誤解されがちですが、変更管理を含めれば可能です。
   * 「間違わない」を前提として、重厚なモデルをくみ上げて、プロセスを遂行するための柔軟性の低さ。
@@ -159,6 +162,5 @@ Being Geek
 * アジャイルソフトウェ要求
 * チームジャーニー
 
-[Application Development Oveview](https://www.slideshare.net/Yanagi/application-development-oveview)
 アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣
 
