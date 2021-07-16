@@ -205,9 +205,8 @@ ConfigrationやIaaCは、最低でもこのために役立ちます。
 
 ### 実践
 
-* [アジャイルソフトウェア開発の奥義 第2版 オブジェクト指向開発の神髄と匠の技 \| ロバート・C・マーチン, Robert C\. Martin, 瀬谷 啓介 \|本 \| 通販 \| Amazon](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
-* [アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣](https://shop.ohmsha.co.jp/shopdetail/000000001769/)
 * [アジャイルな見積もり](https://www.amazon.co.jp/dp/B00IR1HYGW)
+* [アジャイルソフトウェア開発の奥義](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
 
 ### 大規模/SM/他
 
@@ -216,5 +215,5 @@ ConfigrationやIaaCは、最低でもこのために役立ちます。
 * [チーム・ジャーニー 逆境を越える、変化に強いチームをつくりあげるまで](https://www.shoeisha.co.jp/book/detail/9784798163635 )
 * [O'Reilly Japan - Being Geek](https://www.oreilly.co.jp/books/9784873114996/)なんかここじゃないｋも
 * [アジャイルに効く アイデアを組織に広めるための48のパターン](https://www.amazon.co.jp/dp/B09992LW3H)
-
+* [アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣](https://shop.ohmsha.co.jp/shopdetail/000000001769/)
 
