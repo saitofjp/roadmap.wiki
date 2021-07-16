@@ -213,7 +213,6 @@ ConfigrationやIaaCは、最低でもこのために役立ちます。
 * [「アジャイルな組織」の理想形とは？ \- Graat（グラーツ）](https://www.graat.co.jp/blogs/cjurncd942v4u083076vhd3ih) Spotifyモデル
 * [エッセンシャルスクラム](https://www.shoeisha.co.jp/book/detail/9784798130507)
 * [チーム・ジャーニー 逆境を越える、変化に強いチームをつくりあげるまで](https://www.shoeisha.co.jp/book/detail/9784798163635 )
-* [O'Reilly Japan - Being Geek](https://www.oreilly.co.jp/books/9784873114996/)なんかここじゃないｋも
 * [アジャイルに効く アイデアを組織に広めるための48のパターン](https://www.amazon.co.jp/dp/B09992LW3H)
 
 
