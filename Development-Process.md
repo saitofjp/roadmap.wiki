@@ -4,10 +4,14 @@ Production Readinessは、最近使われ始めました。まあ意味的には
 
 ## 🗺 Roadmap
 
-* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) hogehoge
-* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) sageage
-* ![Possibility](https://shields.io/badge/-Possibility-informational) ソフトウェアアーキテクチャを知る 🌱[[Architectures]]
-* ![Possibility](https://shields.io/badge/-Possibility-informational) プログラムはなぜ動くか 🌱[[Computer Science]]
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) アジャイル開発
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) CI/CD
+* ![Personal must know](https://shields.io/badge/-Personal%20must%20know-important) 開発"展開"環境
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) テストとQA
+* ![Good to know](https://shields.io/badge/-Good%20to%20know-success) Production Readiness
+* ![Possibility](https://shields.io/badge/-Possibility-informational) DevOpsに繋がっていく 🌱[[Operations]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) PMとプロダクト 🌱[[Project/Product Management]]
+* ![Possibility](https://shields.io/badge/-Possibility-informational) 組織文化 🌱[[Team/Culture]]
 
 ## お勧め
 
