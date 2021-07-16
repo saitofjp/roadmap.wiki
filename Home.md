@@ -37,7 +37,7 @@
   * Web Design/Direction
   * Frontend/Backend
   * Android/iPhone
-* ⛏️ [[Development Process]]
+* [[Development Process]]
   * 方法論
   * アジャイル開発
   * ウォーターフォール
