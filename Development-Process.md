@@ -201,20 +201,19 @@ ConfigrationやIaaCは、最低でもこのために役立ちます。
 ### アジャイル入門
 
 * [SCRUM BOOT CAMP THE BOOK】 スクラムチームではじめるアジャイル開発 電子書籍｜翔泳社の本](https://www.shoeisha.co.jp/book/detail/9784798167282)
-* [https://shop.ohmsha.co.jp/shopdetail/000000001901/ アジャイルサムライ――達人開発者への道 | コンピュータ・一般書,プログラミング・開発,開発技法 | Ohmsha]
+* [アジャイルサムライ――達人開発者への道](https://shop.ohmsha.co.jp/shopdetail/000000001901/)
 
 ### 実践
 
 * [アジャイルソフトウェア開発の奥義 第2版 オブジェクト指向開発の神髄と匠の技 \| ロバート・C・マーチン, Robert C\. Martin, 瀬谷 啓介 \|本 \| 通販 \| Amazon](https://www.amazon.co.jp/dp/4797347783/ref=cm_sw_r_cp_ep_dp_mqO0BbG0ZK7BR)
-* アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣
-* [https://shop.ohmsha.co.jp/shopdetail/000000001769/ アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣 | コンピュータ・一般書,プログラミング・開発,開発技法 | Ohmsha]
+* [アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣](https://shop.ohmsha.co.jp/shopdetail/000000001769/)
 * [アジャイルな見積もり](https://www.amazon.co.jp/dp/B00IR1HYGW)
 
 ### 大規模/SM/他
 
-* [エッセンシャルスクラム（和智 右桂 和智 右桂 髙木 正弘 髙木 正弘 Kenneth S\. Rubin 岡澤 裕二 岡澤 裕二 角 征典 角 征典）｜翔泳社の本](https://www.shoeisha.co.jp/book/detail/9784798130507)
+* [エッセンシャルスクラム](https://www.shoeisha.co.jp/book/detail/9784798130507)
 * [「アジャイルな組織」の理想形とは？ \- Graat（グラーツ）](https://www.graat.co.jp/blogs/cjurncd942v4u083076vhd3ih) Spotifyモデル
-* [https://www.shoeisha.co.jp/book/detail/9784798163635 チーム・ジャーニー 逆境を越える、変化に強いチームをつくりあげるまで（市谷 聡啓）｜翔泳社の本]
+* [チーム・ジャーニー 逆境を越える、変化に強いチームをつくりあげるまで](https://www.shoeisha.co.jp/book/detail/9784798163635 )
 * [O'Reilly Japan - Being Geek](https://www.oreilly.co.jp/books/9784873114996/)なんかここじゃないｋも
 * [アジャイルに効く アイデアを組織に広めるための48のパターン](https://www.amazon.co.jp/dp/B09992LW3H)
 
