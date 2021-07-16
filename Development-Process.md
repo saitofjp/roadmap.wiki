@@ -200,7 +200,7 @@ ConfigrationやIaaCは、最低でもこのために役立ちます。
 
 ### アジャイル入門
 
-* [SCRUM BOOT CAMP THE BOOK】 スクラムチームではじめるアジャイル開発 電子書籍｜翔泳社の本](https://www.shoeisha.co.jp/book/detail/9784798167282)
+* [SCRUM BOOT CAMP THE BOOK](https://www.shoeisha.co.jp/book/detail/9784798167282)
 * [アジャイルサムライ――達人開発者への道](https://shop.ohmsha.co.jp/shopdetail/000000001901/)
 
 ### 実践
@@ -210,10 +210,10 @@ ConfigrationやIaaCは、最低でもこのために役立ちます。
 
 ### 大規模/SM/他
 
-* [エッセンシャルスクラム](https://www.shoeisha.co.jp/book/detail/9784798130507)
 * [「アジャイルな組織」の理想形とは？ \- Graat（グラーツ）](https://www.graat.co.jp/blogs/cjurncd942v4u083076vhd3ih) Spotifyモデル
+* [エッセンシャルスクラム](https://www.shoeisha.co.jp/book/detail/9784798130507)
 * [チーム・ジャーニー 逆境を越える、変化に強いチームをつくりあげるまで](https://www.shoeisha.co.jp/book/detail/9784798163635 )
 * [O'Reilly Japan - Being Geek](https://www.oreilly.co.jp/books/9784873114996/)なんかここじゃないｋも
 * [アジャイルに効く アイデアを組織に広めるための48のパターン](https://www.amazon.co.jp/dp/B09992LW3H)
-* [アジャイルプラクティス　達人プログラマに学ぶ現場開発者の習慣](https://shop.ohmsha.co.jp/shopdetail/000000001769/)
+
 
