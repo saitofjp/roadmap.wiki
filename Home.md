@@ -93,7 +93,7 @@
   * NoSQL/キャッシング
   * 非同期/メッセージング
   * チューニング
-* 🚧 [[Distributed Systems]]
+* ⛏️ [[Distributed Systems]]
   * 分散システムスタイル
   * Microservices/SOA
   * BASE/結果整合
