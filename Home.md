@@ -97,8 +97,8 @@
   * 分散システムスタイル
   * Microservices/SOA
   * BASE/結果整合
-  * イベント駆動/分散データ
   * オブザーバビリティ
+  * イベント駆動/分散データ
   * CloudNative 
   * Batch/Stream Processing
   * BigData/列指向
