@@ -12,11 +12,10 @@
 ## 分散ん アーキテク茶
 
 * 構成
-  CQRS
+    * CQRS
+    * サーキットブレイカ
 * メッセージング
 * データ
-
-* サーキットブレイカ
 
 [クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
 
