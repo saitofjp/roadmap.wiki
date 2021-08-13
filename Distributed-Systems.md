@@ -10,18 +10,21 @@
 
 ## BASE/結果整合
 
-## Microservices Aarch
+## Microservices Rady
 
 /ドメイン駆動/OAuth/宣言的API/
-* サービスメッシュ
 * oidc
 * 分散トレーシング
-
-* バックプレッシャー
 * サーキットブレイカ
+
+## Microservices Patterns
+
 
 ### イベント駆動
 
+* Reacticve
+
+* バックプレッシャー
 * CQRS/イベントソーシング/
 
 ### サービスメッシュ
