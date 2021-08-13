@@ -96,6 +96,7 @@
 * 🚧 [[Distributed Systems]]
   * Microservices/SOA
   * BASE/結果整合
+　* 分散データ
   * オブザーバビリティ
   * CloudNative 
   * Batch/Stream Processing
