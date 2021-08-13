@@ -16,7 +16,8 @@
     * ApiGaatway
 * メッセージング
 * データ
-* オブザーバビリティ/Resiliency 
+* 耐障害性
+    * オブザーバビリティ/Resiliency 
 
 [クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
 
