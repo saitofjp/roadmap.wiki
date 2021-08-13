@@ -28,6 +28,13 @@
 
 ## Microservices アーキテク茶
 
+* 構成
+  CQRS
+* メッセージング
+* データ
+
+[クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
+
 ### サービスメッシュ
 
 ## イベント駆動
@@ -35,7 +42,7 @@
 * Reacticve
 
 * バックプレッシャー
-* CQRS/イベントソーシング/
+イベントソーシング/
 
 ## 分散データ
 
@@ -62,4 +69,3 @@
 [データ整合性入門書| Microsoft Docs](https://docs.microsoft.com/ja-jp/previous-versions/msp-n-p/dn589800(v=pandp.10))
 オブザーバビリティ（可観測性）
 [なぜマイクロサービスは失敗するのか? \- kawasima](https://gyazo.com/938f9dae920773a72886e03c1e17766c/thumb/1000)
-[クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
