@@ -13,11 +13,6 @@
 
 * 構成
     * CQRS
-* 調整
-  * Retry
-  * サーキットブレイカ
-  * throttling
-  * rate limit
 * メッセージング
 * データ
 
@@ -42,7 +37,14 @@
 
 ## BASE/結果整合
 
-## オブザーバビリティ/回復性
+## オブザーバビリティ/Resiliency 
+
+* Resiliency Patterns
+  * Retry
+  * サーキットブレイカ
+  * throttling
+  * rate limit
+
 
 ## イベント駆動
 
