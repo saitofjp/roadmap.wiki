@@ -13,9 +13,10 @@
 
 * 構成
     * CQRS
-* コミュニケーション
+　　* ApiGaatway
 * メッセージング
 * データ
+* オブザーバビリティ/Resiliency 
 
 [クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
 
