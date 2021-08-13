@@ -35,7 +35,7 @@
 
 /ドメイン駆動/OAuth/宣言的API/
 * oidc
-* 分散トレーシング
+
 
 ## BASE/結果整合
 
@@ -47,6 +47,7 @@
   * throttling
   * rate limit
 
+* 分散トレーシング
 
 ## イベント駆動
 
