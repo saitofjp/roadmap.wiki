@@ -7,6 +7,7 @@
 
 * Software-Design-2020年1号_00.pdfで学ぶマイクロサービス
 すごく良い 
+* 同期/非同期
 
 ## Microservices Rady
 
@@ -17,17 +18,16 @@
 
 ## BASE/結果整合
 
-## Microservices Patterns
+## Microservices アーキテク茶
 
+### サービスメッシュ
 
-### イベント駆動
+## イベント駆動
 
 * Reacticve
 
 * バックプレッシャー
 * CQRS/イベントソーシング/
-
-### サービスメッシュ
 
 ## 分散データ
 
