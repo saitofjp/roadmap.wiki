@@ -8,14 +8,14 @@
 * Software-Design-2020年1号_00.pdfで学ぶマイクロサービス
 すごく良い 
 
-## BASE/結果整合
-
 ## Microservices Rady
 
 /ドメイン駆動/OAuth/宣言的API/
 * oidc
 * 分散トレーシング
 * サーキットブレイカ
+
+## BASE/結果整合
 
 ## Microservices Patterns
 
@@ -42,12 +42,6 @@
 ## Batch/Stream Processing
 
 ## BigData/列指向
-
-
-
-
-
-
 
 
 
