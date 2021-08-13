@@ -13,7 +13,7 @@
 
 * 構成
     * CQRS
-　　* ApiGaatway
+    * ApiGaatway
 * メッセージング
 * データ
 * オブザーバビリティ/Resiliency 
