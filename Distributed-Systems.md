@@ -13,8 +13,11 @@
 
 * 構成
     * CQRS
-* オーケストレーション
+* 調整
+  * Retry
   * サーキットブレイカ
+  * throttling
+  * rate limit
 * メッセージング
 * データ
 
