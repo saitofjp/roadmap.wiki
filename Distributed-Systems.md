@@ -9,6 +9,17 @@
 * マイクロサービス
 * イベントドリブン
 
+## 分散ん アーキテク茶
+
+* 構成
+  CQRS
+* メッセージング
+* データ
+
+* サーキットブレイカ
+
+[クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
+
 ## SOA
 
 ## Microservices
@@ -17,25 +28,18 @@
 すごく良い 
 * 同期/非同期
 
-## Microservices Rady
+
+### サービスメッシュ
+
+### Microservices Rady
 
 /ドメイン駆動/OAuth/宣言的API/
 * oidc
 * 分散トレーシング
-* サーキットブレイカ
 
 ## BASE/結果整合
 
-## Microservices アーキテク茶
-
-* 構成
-  CQRS
-* メッセージング
-* データ
-
-[クラウド設計パターン \- Azure Architecture Center \| Microsoft Docs](https://docs.microsoft.com/ja-jp/azure/architecture/patterns/)
-
-### サービスメッシュ
+## オブザーバビリティ/回復性
 
 ## イベント駆動
 
@@ -50,7 +54,7 @@
 * Saga
 * crdt
 
-## オブザーバビリティ/回復性
+
 
 ## CloudNative
 
