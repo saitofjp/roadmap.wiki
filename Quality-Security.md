@@ -79,8 +79,10 @@ OAuth2/OIDC
 
 ## Scalability/Availability
 
+ScalabilityとAvailabilityは、セットで考えることになる。
+
 詳細はこちら
-https://github.com/saitofjp/roadmap/wiki/Quality-Security
+https://github.com/saitofjp/roadmap/wiki/Large-scale-Systems
 
 システムアーキテクチャそのものにインパクトも
 
