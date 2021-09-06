@@ -37,6 +37,8 @@
  * 管理者に連絡が必要なエラー
 * ログ
 
+## 作りこみではなく設計
+
 ## 技術的負債
 
 https://note.com/cyberz_cto/n/n26f535d6c575#HPZ6C
@@ -77,7 +79,10 @@ OAuth2/OIDC
 
 ## Scalability/Availability
 
+詳細はこちら
+https://github.com/saitofjp/roadmap/wiki/Quality-Security
 
+システムアーキテクチャそのものにインパクトも
 
 ## 性能/負荷テスト
 
