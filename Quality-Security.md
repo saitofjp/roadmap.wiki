@@ -74,12 +74,12 @@ HTML5時代のsecurity [Webアプリ開発者のためのHTML5セキュリティ
 
 OAuth2/OIDC
 [はじめに｜認証と認可の超サマリ　OAuth とか OpenID Connect とか SAML とかをまとめてざっと把握する本](https://zenn.dev/suzuki_hoge/books/2021-05-authentication-and-authorization-0259d3f/viewer/opening)
+
 ## Scalability/Availability
 
 
-## 性能/負荷テスト
 
-Scalability
+## 性能/負荷テスト
 
 * スループット
 * 応答時間
@@ -89,7 +89,7 @@ Scalability
 詳解パフォーマンス
 
 ## SLI/SLA/SLO
-Availability
+
 
 ## 📜 Resources
 
