@@ -41,7 +41,7 @@ https://github.com/donnemartin/system-design-primer/blob/master/README-ja.md
 
 ## アベイラビリティ(Availability)とCAP理論
 
-正常に継続的に処理できる能力。
+Aは、正常に継続的に処理できる能力。
 
 * アベイラビリティとは可用性とも
   * 冗長化との関係
