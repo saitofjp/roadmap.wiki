@@ -49,6 +49,7 @@ Aは、正常に継続的に処理できる能力。
 * CAP理論
   * 一貫性
   * RDBMSが担保してるもの
+  * [[Distributed Systems]] 世代はBASEと結果整合のモデル
 
 ## ScalabilityとAvailabilityの関係
 
