@@ -48,7 +48,7 @@ Aは、正常に継続的に処理できる能力。
   * HA hogehogeとは、だいたい High Availabilityの略
 * CAP理論
   * 一貫性
-  * RDBMSが担保してるもの
+  * RDBMSが担保してるACID
   * 💼[[Distributed Systems]] 世代はBASEと結果整合のモデル
 
 ## ScalabilityとAvailabilityの関係
@@ -56,7 +56,10 @@ Aは、正常に継続的に処理できる能力。
 スケールアウトによってScalabilityを担保すると、マシン障害も起きやすくなる。
 障害も常に起きる前提で冗長化することで、Availabilityも担保する。
 
-両者は密接に関係する。所謂クラウドと呼ばれるものは、だいたいこの戦略のアーキテクチャになる。
+両者は密接に関係する。所謂クラウドと呼ばれるものは、だいたいこの戦略のアーキテクチャに。
+
+もちろんトレードオフが発生していて、一貫性（Consistency）を引き換えにすることが多く、結果整合モデルが採用される。
+これらの特性をまとめてBASE（Basically Available, Soft state, Eventual consistency）と呼ぶ。AWSで言えば、DynamoDB/S3....諸々。
 
 ## ロードバランシング(負荷分散)
 
