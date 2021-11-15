@@ -84,3 +84,4 @@
 [なぜマイクロサービスは失敗するのか? \- kawasima](https://gyazo.com/938f9dae920773a72886e03c1e17766c/thumb/1000)
 
 https://www.oreilly.co.jp/books/9784873119311/
+https://deeeet.com/posts/cse-138/
