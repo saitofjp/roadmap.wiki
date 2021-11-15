@@ -8,7 +8,8 @@
 * https://cio.go.jp/guides#guidebook
 https://github.com/jwasham/coding-interview-university
 https://martinfowler.com/articles/refactoring-external-service.html
-## 要件定義
+
+https://aws.amazon.com/jp/builders-flash/202104/serverless-idempotency/?awsf.filter-name=*all## 要件定義
 
 * kj法
 * ブレインストーミング
