@@ -9,7 +9,7 @@
 https://github.com/jwasham/coding-interview-university
 https://martinfowler.com/articles/refactoring-external-service.html
 https://www.slideshare.net/uedayo/firstselforganization
-
+https://github.com/SuperPaintman/the-evolution-of-a-go-programmer
 https://aws.amazon.com/jp/builders-flash/202104/serverless-idempotency/?awsf.filter-name=*all## 要件定義
 
 * kj法
