@@ -1,5 +1,5 @@
 * https://cs50.jp/
-
+* https://github.com/mercari/production-readiness-checklist
 * Team/Practices
 * user/kernel
 * PKI / Keroberos認証
@@ -7,7 +7,7 @@
 * SLO
 * https://cio.go.jp/guides#guidebook
 https://github.com/jwasham/coding-interview-university
-
+https://martinfowler.com/articles/refactoring-external-service.html
 ## 要件定義
 
 * kj法
