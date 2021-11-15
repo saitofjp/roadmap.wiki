@@ -11,7 +11,7 @@ https://martinfowler.com/articles/refactoring-external-service.html
 https://www.slideshare.net/uedayo/firstselforganization
 https://github.com/SuperPaintman/the-evolution-of-a-go-programmer
 https://aws.amazon.com/jp/builders-flash/202104/serverless-idempotency/?awsf.filter-name=*all
-
+https://atmarkit.itmedia.co.jp/ait/articles/2110/07/news038.html
 
 https://www.amazon.co.jp/%E3%83%8E%E3%83%B3%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%96%E3%83%83%E3%82%AF-%E7%AC%AC4%E7%89%88-Robin-Williams/dp/4839955557
 
