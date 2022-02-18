@@ -1,3 +1,8 @@
+# 必要なモノ
+
+* Chrome ぶらうざ
+* Cloud9が使えるAWS アカウント
+
 # 流れ
 1. [🐠 cloud9 のセットアップ](#-1-cloud9-のセットアップ)
 2. [🐠 code-serverのセットアップ](#-2-code-serverのセットアップ)
