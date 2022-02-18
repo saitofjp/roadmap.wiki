@@ -3,7 +3,7 @@
 2. [🐠 code-serverのセットアップ](#-2-code-serverのセットアップ)
 3. [🐠 Visual Studio Code を開く](#-3--visual-studio-code-を開く)
 4. [🐠 Visual Studio Code の最小設定](#-4-visual-studio-code-の最小設定)
-5. 🐠 利用時の操作
+5. [🐠 利用時の注意](#-5-利用時の注意)
 
 
 # 🐠 1. cloud9 のセットアップ
@@ -169,11 +169,12 @@ sudo systemctl start code-server@$USER
 * Ctrl+@ -> ターミナルが開きます。ec2まんま使えます。
 * Ctrl+Shift+p -> とりあえずコマンドが検索できます。
 
-# 🐠 5. 利用時の操作
+# 🐠 5. 利用時の注意
 
 * 別windowでcloud9が開いてないと止まってしまいます。
   * cloud9のプレビュー機能で動かしてるため
-  * cloud9のセッションに依存するため安全です。
+  * そのためcloud9のセッションに依存するためauth:falseでも安全です。
+  * 他の人にはアクセスできません
 
 * VS Codeの起動は↓からできます
 
