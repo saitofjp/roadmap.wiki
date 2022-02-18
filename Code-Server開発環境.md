@@ -1,11 +1,11 @@
 # 流れ
-1. [cloud9 のセットアップ](#1-cloud9-のセットアップ)
-2. code-serverのセットアップ
-3. Visual Studio Code の最小設定
-4. 利用時の操作
+1. [🐠 cloud9 のセットアップ](#1-cloud9-のセットアップ)
+2. [🐠 code-serverのセットアップ](#2-code-serverのセットアップ)
+3. 🐠 Visual Studio Code の最小設定
+4. 🐠 利用時の操作
 
 
-# 1. cloud9 のセットアップ
+# 🐠 1. cloud9 のセットアップ
 
 ## cloud9のホームから”Create enviroment”で作成開始
 ![image6](https://user-images.githubusercontent.com/1540573/154610789-0a083eea-db56-400f-85ff-d5e960206cad.png)
