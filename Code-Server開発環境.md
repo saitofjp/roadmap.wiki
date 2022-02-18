@@ -1,8 +1,9 @@
 # 流れ
 1. [🐠 cloud9 のセットアップ](#-1-cloud9-のセットアップ)
 2. [🐠 code-serverのセットアップ](#-2-code-serverのセットアップ)
-3. 🐠 Visual Studio Code の最小設定
-4. 🐠 利用時の操作
+3. 🐠 Visual Studio Code を開く
+4. 🐠 Visual Studio Code の最小設定
+5. 🐠 利用時の操作
 
 
 # 🐠 1. cloud9 のセットアップ
