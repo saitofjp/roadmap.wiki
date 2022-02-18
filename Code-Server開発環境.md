@@ -147,6 +147,7 @@ sudo systemctl start code-server@$USER
 
 ![image](https://user-images.githubusercontent.com/1540573/154613928-edf77bdb-8708-4eec-b9f1-6996c9d3ccb5.png)
 
+貼り付け用
 ```
 {
     "terminal.integrated.shellArgs.linux": [
@@ -154,6 +155,7 @@ sudo systemctl start code-server@$USER
       ]
 }
 ```
+(これが無いと、ターミナルが.bashprofile読んでくれない)
 
 ## "Get Started"のタブに戻って、「Darkカラー」にする!!
 
