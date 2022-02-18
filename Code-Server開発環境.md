@@ -48,7 +48,7 @@ Next Step
 
 ![image](https://user-images.githubusercontent.com/1540573/154614696-32c12a41-a84b-4541-92ae-16c82ee99bd3.png)
 
-# 2. code-serverのセットアップ
+# 🐠 2. code-serverのセットアップ
 
 ## cloud9上でTerminalを開く
 
@@ -111,7 +111,7 @@ sudo systemctl start code-server@$USER
  sudo systemctl start code-server@$USER
 ```
 
-# 3.  Visual Studio Code を開く
+# 🐠 3.  Visual Studio Code を開く
 
 ## **cloud9**からPreiveを開く
 ![image](https://user-images.githubusercontent.com/1540573/154612933-9eaaf1e3-3ffd-430c-8a65-e8b29146e37e.png)
@@ -132,7 +132,7 @@ sudo systemctl start code-server@$USER
 
 ![image](https://user-images.githubusercontent.com/1540573/154613632-feb6d1c5-b560-4140-93e9-e6203e5792a3.png)
 
-# 3. Visual Studio Code の最小設定
+# 🐠 4. Visual Studio Code の最小設定
 
 ## settingsを開く
 
@@ -168,7 +168,7 @@ sudo systemctl start code-server@$USER
 * Ctrl+@ -> ターミナルが開きます。ec2まんま使えます。
 * Ctrl+Shift+p -> とりあえずコマンドが検索できます。
 
-# 4. 利用時の操作
+# 🐠 5. 利用時の操作
 
 * 別windowでcloud9が開いてないと止まってしまいます。
   * cloud9のプレビュー機能で動かしてるため
