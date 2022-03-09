@@ -1,4 +1,4 @@
-## アーキテクチャ選定
+## Architecture Decisions​
 https://github.com/joelparkerhenderson/architecture-decision-record
 
 ## Software Architecture
