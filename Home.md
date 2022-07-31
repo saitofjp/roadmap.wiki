@@ -68,6 +68,8 @@
 
 ## 💼 Roadmp2
 
+おすすめ:[[Large-scale Systems]]
+
 * 🚧 [[Modern 👶 in 2021]]
   * マイクロサービス (祝10周年)
 * 🚧 [[Computer Science]]
