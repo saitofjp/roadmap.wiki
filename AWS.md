@@ -73,3 +73,5 @@ AWS他
 
 
 * [普通のプログラマーがAWSをゼロから勉強するためにやったことと現在の勉強方法 \| DevelopersIO](https://dev.classmethod.jp/articles/aws-how-to-study-for-beginner/)
+
+* [VPC] (https://qiita.com/c60evaporator/items/2f24d4796202e8b06a77)
