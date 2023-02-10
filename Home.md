@@ -47,7 +47,7 @@
   * Production Readiness
 * ⛏️ [[Quality/Security]]
   * 品質属性/非機能要件
-  * 技術的負債/リーダブルコード
+  * 技術的負債/コード品質
   * セキュリティ
   * 認証/認可
   * Scalability/Availability
